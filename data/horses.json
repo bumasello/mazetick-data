@@ -1,6 +1,6 @@
 {
  "schema": "horses_v5",
- "generated_at": "2026-11-29T12:00:03Z",
+ "generated_at": "2026-11-29T16:00:03Z",
  "source": "Historical race results",
  "note": "Every figure is computed using only races run STRICTLY BEFORE the race it describes — the `as_of` date on each horse. Groups with fewer than two runs are omitted rather than shown as a rate, because a 100% strike rate over one run is noise wearing the clothes of a finding. Our archive runs to 2026-11-28: a horse that ran after that date has those runs missing here, so read `career` as what we hold, not as a complete record.",
  "history_depth": {
@@ -19,7 +19,7 @@
   "still_missing": 915,
   "note": "Sire totals count the progeny we hold. Breeding is complete for races up to 2026-07-22. After that date our live source carries it for about half of runners; we recover most of the rest from the same horse's other races, but not all. Recent races are therefore under-counted in sire totals."
  },
- "collected_through": "2026-11-29T11:00:02Z",
+ "collected_through": "2026-11-29T15:00:02Z",
  "distance_bands": [
   {
    "key": "sprint",
@@ -7143,12 +7143,12 @@
    "by_course": [],
    "by_distance": [],
    "jockey": {
-    "name": "Ben Jones",
-    "runs": 2128,
-    "wins": 340,
-    "places": 927,
-    "win_pct": 16.0,
-    "place_pct": 43.6
+    "name": "Callum Pritchard",
+    "runs": 564,
+    "wins": 64,
+    "places": 222,
+    "win_pct": 11.3,
+    "place_pct": 39.4
    },
    "trainer": {
     "name": "Ben Pauling",
@@ -7175,31 +7175,31 @@
     "place_pct": 35.0
    },
    "jockey_trainer": {
-    "jockey": "Ben Jones",
+    "jockey": "Callum Pritchard",
     "trainer": "Ben Pauling",
-    "runs": 602,
-    "wins": 119,
-    "places": 287,
-    "win_pct": 19.8,
-    "place_pct": 47.7
+    "runs": 113,
+    "wins": 14,
+    "places": 45,
+    "win_pct": 12.4,
+    "place_pct": 39.8
    },
    "jockey_at_course": {
-    "name": "Ben Jones",
+    "name": "Callum Pritchard",
     "key": "Ffos Las",
-    "runs": 198,
-    "wins": 35,
-    "places": 82,
-    "win_pct": 17.7,
-    "place_pct": 41.4
+    "runs": 34,
+    "wins": 2,
+    "places": 10,
+    "win_pct": 5.9,
+    "place_pct": 29.4
    },
    "jockey_at_distance": {
-    "name": "Ben Jones",
+    "name": "Callum Pritchard",
     "key": "staying",
-    "runs": 2127,
-    "wins": 340,
-    "places": 927,
-    "win_pct": 16.0,
-    "place_pct": 43.6
+    "runs": 564,
+    "wins": 64,
+    "places": 222,
+    "win_pct": 11.3,
+    "place_pct": 39.4
    },
    "trainer_at_course": {
     "name": "Ben Pauling",
@@ -9233,7 +9233,7 @@
     "off_utc": "2026-11-29T13:00:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-11-29",
    "status": "has_history",
@@ -9698,12 +9698,12 @@
     }
    ],
    "jockey": {
-    "name": "Keith Donoghue",
-    "runs": 2499,
-    "wins": 293,
-    "places": 831,
-    "win_pct": 11.7,
-    "place_pct": 33.3
+    "name": "Jack Kennedy",
+    "runs": 2428,
+    "wins": 459,
+    "places": 1162,
+    "win_pct": 18.9,
+    "place_pct": 47.9
    },
    "trainer": {
     "name": "Gordon Elliott",
@@ -9730,13 +9730,21 @@
     "place_pct": 42.1
    },
    "jockey_trainer": {
-    "jockey": "Keith Donoghue",
+    "jockey": "Jack Kennedy",
     "trainer": "Gordon Elliott",
-    "runs": 329,
-    "wins": 34,
-    "places": 107,
-    "win_pct": 10.3,
-    "place_pct": 32.5
+    "runs": 2082,
+    "wins": 405,
+    "places": 1022,
+    "win_pct": 19.5,
+    "place_pct": 49.1
+   },
+   "jockey_here": {
+    "name": "Jack Kennedy",
+    "runs": 8,
+    "wins": 5,
+    "places": 7,
+    "win_pct": 62.5,
+    "place_pct": 87.5
    },
    "trainer_here": {
     "name": "Gordon Elliott",
@@ -9747,22 +9755,22 @@
     "place_pct": 59.1
    },
    "jockey_at_course": {
-    "name": "Keith Donoghue",
+    "name": "Jack Kennedy",
     "key": "Fairyhouse",
-    "runs": 285,
-    "wins": 23,
-    "places": 86,
-    "win_pct": 8.1,
-    "place_pct": 30.2
+    "runs": 281,
+    "wins": 55,
+    "places": 130,
+    "win_pct": 19.6,
+    "place_pct": 46.3
    },
    "jockey_at_distance": {
-    "name": "Keith Donoghue",
+    "name": "Jack Kennedy",
     "key": "staying",
-    "runs": 2499,
-    "wins": 293,
-    "places": 831,
-    "win_pct": 11.7,
-    "place_pct": 33.3
+    "runs": 2424,
+    "wins": 459,
+    "places": 1162,
+    "win_pct": 18.9,
+    "place_pct": 47.9
    },
    "trainer_at_course": {
     "name": "Gordon Elliott",
@@ -11950,7 +11958,7 @@
     "off_utc": "2026-11-29T13:00:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-11-29",
    "status": "has_history",
@@ -18301,7 +18309,7 @@
     "off_utc": "2026-11-29T13:40:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-11-29",
    "status": "has_history",
@@ -19998,12 +20006,12 @@
     }
    ],
    "jockey": {
-    "name": "Ben Jones",
-    "runs": 2128,
-    "wins": 340,
-    "places": 927,
-    "win_pct": 16.0,
-    "place_pct": 43.6
+    "name": "Callum Pritchard",
+    "runs": 564,
+    "wins": 64,
+    "places": 222,
+    "win_pct": 11.3,
+    "place_pct": 39.4
    },
    "trainer": {
     "name": "Ben Pauling",
@@ -20030,13 +20038,13 @@
     "place_pct": 38.6
    },
    "jockey_trainer": {
-    "jockey": "Ben Jones",
+    "jockey": "Callum Pritchard",
     "trainer": "Ben Pauling",
-    "runs": 602,
-    "wins": 119,
-    "places": 287,
-    "win_pct": 19.8,
-    "place_pct": 47.7
+    "runs": 113,
+    "wins": 14,
+    "places": 45,
+    "win_pct": 12.4,
+    "place_pct": 39.8
    },
    "trainer_here": {
     "name": "Ben Pauling",
@@ -20047,22 +20055,22 @@
     "place_pct": 0.0
    },
    "jockey_at_course": {
-    "name": "Ben Jones",
+    "name": "Callum Pritchard",
     "key": "Ffos Las",
-    "runs": 198,
-    "wins": 35,
-    "places": 82,
-    "win_pct": 17.7,
-    "place_pct": 41.4
+    "runs": 34,
+    "wins": 2,
+    "places": 10,
+    "win_pct": 5.9,
+    "place_pct": 29.4
    },
    "jockey_at_distance": {
-    "name": "Ben Jones",
+    "name": "Callum Pritchard",
     "key": "staying",
-    "runs": 2127,
-    "wins": 340,
-    "places": 927,
-    "win_pct": 16.0,
-    "place_pct": 43.6
+    "runs": 564,
+    "wins": 64,
+    "places": 222,
+    "win_pct": 11.3,
+    "place_pct": 39.4
    },
    "trainer_at_course": {
     "name": "Ben Pauling",
@@ -22816,12 +22824,12 @@
     }
    ],
    "jockey": {
-    "name": "Jack Hogan",
-    "runs": 803,
-    "wins": 89,
-    "places": 269,
-    "win_pct": 11.1,
-    "place_pct": 33.5
+    "name": "Kielan Woods",
+    "runs": 2193,
+    "wins": 277,
+    "places": 886,
+    "win_pct": 12.6,
+    "place_pct": 40.4
    },
    "trainer": {
     "name": "Fergal O'Brien",
@@ -22848,21 +22856,13 @@
     "place_pct": 34.1
    },
    "jockey_trainer": {
-    "jockey": "Jack Hogan",
+    "jockey": "Kielan Woods",
     "trainer": "Fergal O'Brien",
-    "runs": 337,
-    "wins": 54,
-    "places": 147,
-    "win_pct": 16.0,
-    "place_pct": 43.6
-   },
-   "jockey_here": {
-    "name": "Jack Hogan",
-    "runs": 5,
-    "wins": 1,
-    "places": 4,
-    "win_pct": 20.0,
-    "place_pct": 80.0
+    "runs": 98,
+    "wins": 23,
+    "places": 47,
+    "win_pct": 23.5,
+    "place_pct": 48.0
    },
    "trainer_here": {
     "name": "Fergal O'Brien",
@@ -22873,22 +22873,22 @@
     "place_pct": 66.7
    },
    "jockey_at_course": {
-    "name": "Jack Hogan",
+    "name": "Kielan Woods",
     "key": "Carlisle",
-    "runs": 19,
-    "wins": 3,
-    "places": 9,
-    "win_pct": 15.8,
-    "place_pct": 47.4
+    "runs": 25,
+    "wins": 5,
+    "places": 12,
+    "win_pct": 20.0,
+    "place_pct": 48.0
    },
    "jockey_at_distance": {
-    "name": "Jack Hogan",
+    "name": "Kielan Woods",
     "key": "staying",
-    "runs": 802,
-    "wins": 89,
-    "places": 268,
-    "win_pct": 11.1,
-    "place_pct": 33.4
+    "runs": 2193,
+    "wins": 277,
+    "places": 886,
+    "win_pct": 12.6,
+    "place_pct": 40.4
    },
    "trainer_at_course": {
     "name": "Fergal O'Brien",
@@ -28174,7 +28174,7 @@
     "off_utc": "2026-11-29T14:43:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-11-29",
    "status": "has_history",
@@ -30779,12 +30779,12 @@
     }
    ],
    "jockey": {
-    "name": "Ben Jones",
-    "runs": 2128,
-    "wins": 340,
-    "places": 927,
-    "win_pct": 16.0,
-    "place_pct": 43.6
+    "name": "Joe Anderson(3)",
+    "runs": 553,
+    "wins": 62,
+    "places": 205,
+    "win_pct": 11.2,
+    "place_pct": 37.1
    },
    "trainer": {
     "name": "Oliver Signy",
@@ -30810,15 +30810,6 @@
     "win_pct": 9.8,
     "place_pct": 28.0
    },
-   "jockey_trainer": {
-    "jockey": "Ben Jones",
-    "trainer": "Oliver Signy",
-    "runs": 32,
-    "wins": 9,
-    "places": 14,
-    "win_pct": 28.1,
-    "place_pct": 43.8
-   },
    "trainer_here": {
     "name": "Oliver Signy",
     "runs": 8,
@@ -30828,22 +30819,22 @@
     "place_pct": 37.5
    },
    "jockey_at_course": {
-    "name": "Ben Jones",
+    "name": "Joe Anderson(3)",
     "key": "Ffos Las",
-    "runs": 198,
-    "wins": 35,
-    "places": 82,
-    "win_pct": 17.7,
-    "place_pct": 41.4
+    "runs": 27,
+    "wins": 6,
+    "places": 13,
+    "win_pct": 22.2,
+    "place_pct": 48.1
    },
    "jockey_at_distance": {
-    "name": "Ben Jones",
+    "name": "Joe Anderson(3)",
     "key": "staying",
-    "runs": 2127,
-    "wins": 340,
-    "places": 927,
-    "win_pct": 16.0,
-    "place_pct": 43.6
+    "runs": 552,
+    "wins": 62,
+    "places": 204,
+    "win_pct": 11.2,
+    "place_pct": 37.0
    },
    "trainer_at_course": {
     "name": "Oliver Signy",
@@ -37121,12 +37112,12 @@
     }
    ],
    "jockey": {
-    "name": "Rian Corcoran(5)",
-    "runs": 213,
-    "wins": 29,
-    "places": 86,
-    "win_pct": 13.6,
-    "place_pct": 40.4
+    "name": "David Noonan",
+    "runs": 2246,
+    "wins": 149,
+    "places": 578,
+    "win_pct": 6.6,
+    "place_pct": 25.7
    },
    "trainer": {
     "name": "David Pipe",
@@ -37153,21 +37144,13 @@
     "place_pct": 31.4
    },
    "jockey_trainer": {
-    "jockey": "Rian Corcoran(5)",
+    "jockey": "David Noonan",
     "trainer": "David Pipe",
-    "runs": 111,
-    "wins": 19,
-    "places": 47,
-    "win_pct": 17.1,
-    "place_pct": 42.3
-   },
-   "jockey_here": {
-    "name": "Rian Corcoran(5)",
-    "runs": 10,
-    "wins": 1,
-    "places": 4,
-    "win_pct": 10.0,
-    "place_pct": 40.0
+    "runs": 253,
+    "wins": 22,
+    "places": 80,
+    "win_pct": 8.7,
+    "place_pct": 31.6
    },
    "trainer_here": {
     "name": "David Pipe",
@@ -37178,22 +37161,22 @@
     "place_pct": 50.0
    },
    "jockey_at_course": {
-    "name": "Rian Corcoran(5)",
+    "name": "David Noonan",
     "key": "Ffos Las",
-    "runs": 11,
-    "wins": 1,
-    "places": 7,
-    "win_pct": 9.1,
-    "place_pct": 63.6
+    "runs": 110,
+    "wins": 7,
+    "places": 29,
+    "win_pct": 6.4,
+    "place_pct": 26.4
    },
    "jockey_at_distance": {
-    "name": "Rian Corcoran(5)",
+    "name": "David Noonan",
     "key": "staying",
-    "runs": 213,
-    "wins": 29,
-    "places": 86,
-    "win_pct": 13.6,
-    "place_pct": 40.4
+    "runs": 2242,
+    "wins": 148,
+    "places": 576,
+    "win_pct": 6.6,
+    "place_pct": 25.7
    },
    "trainer_at_course": {
     "name": "David Pipe",
@@ -40986,7 +40969,7 @@
     "off_utc": "2026-11-29T15:41:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-11-29",
    "status": "no_record",
