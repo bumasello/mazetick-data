@@ -1,6 +1,6 @@
 {
  "schema": "horses_v5",
- "generated_at": "2026-11-30T07:00:03Z",
+ "generated_at": "2026-11-30T12:00:03Z",
  "source": "Historical race results",
  "note": "Every figure is computed using only races run STRICTLY BEFORE the race it describes — the `as_of` date on each horse. Groups with fewer than two runs are omitted rather than shown as a rate, because a 100% strike rate over one run is noise wearing the clothes of a finding. Our archive runs to 2026-11-29: a horse that ran after that date has those runs missing here, so read `career` as what we hold, not as a complete record.",
  "history_depth": {
@@ -12,14 +12,14 @@
   "complete_through": "2026-07-22",
   "partial_from": "2026-07-23",
   "runners_in_window": 45763,
-  "with_breeding": 44851,
+  "with_breeding": 44852,
   "pct": 98.0,
   "from_source": 22287,
-  "backfilled": 22564,
-  "still_missing": 912,
+  "backfilled": 22565,
+  "still_missing": 911,
   "note": "Sire totals count the progeny we hold. Breeding is complete for races up to 2026-07-22. After that date our live source carries it for about half of runners; we recover most of the rest from the same horse's other races, but not all. Recent races are therefore under-counted in sire totals."
  },
- "collected_through": "2026-11-30T06:00:02Z",
+ "collected_through": "2026-11-30T11:00:01Z",
  "distance_bands": [
   {
    "key": "sprint",
@@ -69,7 +69,7 @@
   "label": "first, second or third, whatever the number of runners. Not the each-way place terms of the race, which depend on the field and the bookmaker"
  },
  "debutants": 30,
- "no_record": 11,
+ "no_record": 10,
  "name_collisions": {
   "horses": 0,
   "runs_removed": 0
@@ -10009,7 +10009,7 @@
     "off_utc": "2026-11-30T13:45:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-11-30",
    "status": "has_history",
@@ -13010,7 +13010,7 @@
     "off_utc": "2026-11-30T14:12:00+00:00",
     "going": "soft",
     "distance": "mile",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-11-30",
    "status": "has_history",
@@ -26367,7 +26367,7 @@
     "off_utc": "2026-11-30T15:42:00+00:00",
     "going": "soft",
     "distance": "mile",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-11-30",
    "status": "has_history",
@@ -26775,8 +26775,8 @@
    }
   },
   {
-   "slug": "sultan-hamid",
-   "name": "Sultan Hamid",
+   "slug": "rock-show",
+   "name": "Rock Show",
    "race": {
     "venue": "Kempton (AW)",
     "off_utc": "2026-11-30T15:42:00+00:00",
@@ -26785,13 +26785,13 @@
     "runner_status": "runner"
    },
    "as_of": "2026-11-30",
-   "status": "no_record",
+   "status": "has_history",
    "career": {
-    "runs": 0,
+    "runs": 1,
     "wins": 0,
     "places": 0,
-    "win_pct": null,
-    "place_pct": null
+    "win_pct": 0.0,
+    "place_pct": 0.0
    },
    "by_going": [],
    "by_course": [],
@@ -26814,7 +26814,7 @@
    },
    "sire": {
     "name": "Showcasing",
-    "runs": 6398,
+    "runs": 6399,
     "wins": 636,
     "places": 1879,
     "win_pct": 9.9,
@@ -26822,7 +26822,7 @@
    },
    "sire_at_distance": {
     "key": "mile",
-    "runs": 2444,
+    "runs": 2445,
     "wins": 221,
     "places": 651,
     "win_pct": 9.0,
@@ -26873,6 +26873,15 @@
     "win_pct": 10.1,
     "place_pct": 31.1
    },
+   "recent_90d": {
+    "days": 90,
+    "runs": 1,
+    "wins": 0,
+    "places": 0,
+    "win_pct": 0.0,
+    "place_pct": 0.0
+   },
+   "days_since_last_run": 87,
    "ident": {
     "age": "2",
     "sex": "colt",
@@ -26922,7 +26931,7 @@
    },
    "sire": {
     "name": "Showcasing",
-    "runs": 6398,
+    "runs": 6399,
     "wins": 636,
     "places": 1879,
     "win_pct": 9.9,
@@ -26930,7 +26939,7 @@
    },
    "sire_at_distance": {
     "key": "mile",
-    "runs": 2444,
+    "runs": 2445,
     "wins": 221,
     "places": 651,
     "win_pct": 9.0,
@@ -28882,7 +28891,7 @@
    },
    "sire": {
     "name": "Showcasing",
-    "runs": 6398,
+    "runs": 6399,
     "wins": 636,
     "places": 1879,
     "win_pct": 9.9,
@@ -28958,7 +28967,7 @@
     "off_utc": "2026-11-30T16:30:00+00:00",
     "going": "good",
     "distance": "sprint",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-11-30",
    "status": "has_history",
@@ -33703,7 +33712,7 @@
    },
    "sire": {
     "name": "Showcasing",
-    "runs": 6398,
+    "runs": 6399,
     "wins": 636,
     "places": 1879,
     "win_pct": 9.9,
@@ -38011,7 +38020,7 @@
    },
    "sire": {
     "name": "Showcasing",
-    "runs": 6398,
+    "runs": 6399,
     "wins": 636,
     "places": 1879,
     "win_pct": 9.9,
@@ -40230,7 +40239,7 @@
    },
    "sire": {
     "name": "Showcasing",
-    "runs": 6398,
+    "runs": 6399,
     "wins": 636,
     "places": 1879,
     "win_pct": 9.9,
@@ -40563,7 +40572,7 @@
     "off_utc": "2026-11-30T18:15:00+00:00",
     "going": "soft",
     "distance": "sprint",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-11-30",
    "status": "has_history",
@@ -41043,7 +41052,7 @@
     "off_utc": "2026-11-30T18:15:00+00:00",
     "going": "soft",
     "distance": "sprint",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-11-30",
    "status": "has_history",
@@ -51697,7 +51706,7 @@
     "off_utc": "2026-11-30T20:30:00+00:00",
     "going": "good",
     "distance": "middle",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-11-30",
    "status": "has_history",
