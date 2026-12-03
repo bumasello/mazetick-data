@@ -1,6 +1,6 @@
 {
  "schema": "horses_v5",
- "generated_at": "2026-12-03T07:00:03Z",
+ "generated_at": "2026-12-03T12:00:02Z",
  "source": "Historical race results",
  "note": "Every figure is computed using only races run STRICTLY BEFORE the race it describes — the `as_of` date on each horse. Groups with fewer than two runs are omitted rather than shown as a rate, because a 100% strike rate over one run is noise wearing the clothes of a finding. Our archive runs to 2026-12-02: a horse that ran after that date has those runs missing here, so read `career` as what we hold, not as a complete record.",
  "history_depth": {
@@ -19,7 +19,7 @@
   "still_missing": 903,
   "note": "Sire totals count the progeny we hold. Breeding is complete for races up to 2026-07-22. After that date our live source carries it for about half of runners; we recover most of the rest from the same horse's other races, but not all. Recent races are therefore under-counted in sire totals."
  },
- "collected_through": "2026-12-03T06:00:02Z",
+ "collected_through": "2026-12-03T11:00:02Z",
  "distance_bands": [
   {
    "key": "sprint",
@@ -520,7 +520,7 @@
     "off_utc": "2026-12-03T11:30:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-03",
    "status": "has_history",
@@ -1194,12 +1194,12 @@
     }
    ],
    "jockey": {
-    "name": "Mr A P Ryan(3)",
-    "runs": 347,
-    "wins": 26,
-    "places": 108,
-    "win_pct": 7.5,
-    "place_pct": 31.1
+    "name": "Cian Quirke",
+    "runs": 940,
+    "wins": 76,
+    "places": 234,
+    "win_pct": 8.1,
+    "place_pct": 24.9
    },
    "trainer": {
     "name": "A. Slattery",
@@ -1226,21 +1226,13 @@
     "place_pct": 25.4
    },
    "jockey_trainer": {
-    "jockey": "Mr A P Ryan(3)",
+    "jockey": "Cian Quirke",
     "trainer": "A. Slattery",
-    "runs": 113,
-    "wins": 12,
-    "places": 53,
-    "win_pct": 10.6,
-    "place_pct": 46.9
-   },
-   "jockey_here": {
-    "name": "Mr A P Ryan(3)",
-    "runs": 3,
-    "wins": 0,
-    "places": 2,
-    "win_pct": 0.0,
-    "place_pct": 66.7
+    "runs": 183,
+    "wins": 28,
+    "places": 72,
+    "win_pct": 15.3,
+    "place_pct": 39.3
    },
    "trainer_here": {
     "name": "A. Slattery",
@@ -1251,22 +1243,22 @@
     "place_pct": 50.0
    },
    "jockey_at_course": {
-    "name": "Mr A P Ryan(3)",
+    "name": "Cian Quirke",
     "key": "Thurles",
-    "runs": 22,
-    "wins": 0,
-    "places": 1,
-    "win_pct": 0.0,
-    "place_pct": 4.5
+    "runs": 50,
+    "wins": 2,
+    "places": 8,
+    "win_pct": 4.0,
+    "place_pct": 16.0
    },
    "jockey_at_distance": {
-    "name": "Mr A P Ryan(3)",
+    "name": "Cian Quirke",
     "key": "staying",
-    "runs": 339,
-    "wins": 26,
-    "places": 106,
-    "win_pct": 7.7,
-    "place_pct": 31.3
+    "runs": 940,
+    "wins": 76,
+    "places": 234,
+    "win_pct": 8.1,
+    "place_pct": 24.9
    },
    "trainer_at_course": {
     "name": "A. Slattery",
@@ -5450,7 +5442,7 @@
     "off_utc": "2026-12-03T12:05:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-03",
    "status": "has_history",
@@ -6024,7 +6016,7 @@
     "off_utc": "2026-12-03T12:05:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "reserve"
+    "runner_status": "runner"
    },
    "as_of": "2026-12-03",
    "status": "has_history",
@@ -6113,6 +6105,14 @@
      "place_pct": 46.2
     }
    ],
+   "jockey": {
+    "name": "James Smith(3)",
+    "runs": 424,
+    "wins": 43,
+    "places": 109,
+    "win_pct": 10.1,
+    "place_pct": 25.7
+   },
    "trainer": {
     "name": "A. McCann",
     "runs": 963,
@@ -6137,6 +6137,23 @@
     "win_pct": 10.1,
     "place_pct": 30.3
    },
+   "jockey_trainer": {
+    "jockey": "James Smith(3)",
+    "trainer": "A. McCann",
+    "runs": 35,
+    "wins": 3,
+    "places": 12,
+    "win_pct": 8.6,
+    "place_pct": 34.3
+   },
+   "jockey_here": {
+    "name": "James Smith(3)",
+    "runs": 8,
+    "wins": 1,
+    "places": 5,
+    "win_pct": 12.5,
+    "place_pct": 62.5
+   },
    "trainer_here": {
     "name": "A. McCann",
     "runs": 26,
@@ -6144,6 +6161,15 @@
     "places": 12,
     "win_pct": 15.4,
     "place_pct": 46.2
+   },
+   "jockey_at_distance": {
+    "name": "James Smith(3)",
+    "key": "staying",
+    "runs": 424,
+    "wins": 43,
+    "places": 109,
+    "win_pct": 10.1,
+    "place_pct": 25.7
    },
    "trainer_at_course": {
     "name": "A. McCann",
@@ -6565,7 +6591,7 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T12:14:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -6724,7 +6750,7 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T12:14:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -6876,7 +6902,7 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T12:14:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -9752,7 +9778,7 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T12:49:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -9868,7 +9894,7 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T12:49:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "non_runner"
    },
@@ -9994,7 +10020,7 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T12:49:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -10120,7 +10146,7 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T12:49:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -14235,7 +14261,7 @@
     "off_utc": "2026-12-03T13:15:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-03",
    "status": "has_history",
@@ -15222,7 +15248,7 @@
     "off_utc": "2026-12-03T13:15:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "reserve"
+    "runner_status": "runner"
    },
    "as_of": "2026-12-03",
    "status": "no_record",
@@ -15236,6 +15262,14 @@
    "by_going": [],
    "by_course": [],
    "by_distance": [],
+   "jockey": {
+    "name": "Mr B J Walsh(7)",
+    "runs": 81,
+    "wins": 5,
+    "places": 14,
+    "win_pct": 6.2,
+    "place_pct": 17.3
+   },
    "trainer": {
     "name": "Barry John Walsh",
     "runs": 38,
@@ -15259,6 +15293,24 @@
     "places": 46,
     "win_pct": 12.6,
     "place_pct": 32.2
+   },
+   "jockey_trainer": {
+    "jockey": "Mr B J Walsh(7)",
+    "trainer": "Barry John Walsh",
+    "runs": 37,
+    "wins": 2,
+    "places": 5,
+    "win_pct": 5.4,
+    "place_pct": 13.5
+   },
+   "jockey_at_distance": {
+    "name": "Mr B J Walsh(7)",
+    "key": "staying",
+    "runs": 81,
+    "wins": 5,
+    "places": 14,
+    "win_pct": 6.2,
+    "place_pct": 17.3
    },
    "trainer_at_distance": {
     "name": "Barry John Walsh",
@@ -15464,7 +15516,7 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T13:24:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -15606,7 +15658,7 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T13:24:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -15814,7 +15866,7 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T13:24:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -19672,7 +19724,7 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T13:59:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -19864,7 +19916,7 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T13:59:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -20071,7 +20123,7 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T13:59:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -20230,7 +20282,7 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T13:59:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -20436,7 +20488,7 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T13:59:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -20715,9 +20767,9 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T13:59:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-03",
    "status": "has_history",
@@ -26498,7 +26550,7 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T14:34:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -26666,7 +26718,7 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T14:34:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -26857,7 +26909,7 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T14:34:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -27025,7 +27077,7 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T14:34:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -27176,7 +27228,7 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T14:34:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -27334,7 +27386,7 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T14:34:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -27523,7 +27575,7 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T14:34:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -32715,7 +32767,7 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T15:08:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -32866,7 +32918,7 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T15:08:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -33098,7 +33150,7 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T15:08:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "non_runner"
    },
@@ -33239,7 +33291,7 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T15:08:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -33429,7 +33481,7 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T15:08:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -33578,9 +33630,9 @@
    "race": {
     "venue": "Leicester",
     "off_utc": "2026-12-03T15:08:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-03",
    "status": "has_history",
@@ -34459,7 +34511,7 @@
     "off_utc": "2026-12-03T15:16:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-03",
    "status": "has_history",
@@ -36205,6 +36257,14 @@
      "place_pct": 25.0
     }
    ],
+   "jockey": {
+    "name": "James Duggan(7)",
+    "runs": 96,
+    "wins": 1,
+    "places": 5,
+    "win_pct": 1.0,
+    "place_pct": 5.2
+   },
    "trainer": {
     "name": "Oliver McKiernan",
     "runs": 1043,
@@ -36229,6 +36289,23 @@
     "win_pct": 10.5,
     "place_pct": 29.3
    },
+   "jockey_trainer": {
+    "jockey": "James Duggan(7)",
+    "trainer": "Oliver McKiernan",
+    "runs": 53,
+    "wins": 1,
+    "places": 5,
+    "win_pct": 1.9,
+    "place_pct": 9.4
+   },
+   "jockey_here": {
+    "name": "James Duggan(7)",
+    "runs": 6,
+    "wins": 0,
+    "places": 1,
+    "win_pct": 0.0,
+    "place_pct": 16.7
+   },
    "trainer_here": {
     "name": "Oliver McKiernan",
     "runs": 20,
@@ -36236,6 +36313,15 @@
     "places": 5,
     "win_pct": 10.0,
     "place_pct": 25.0
+   },
+   "jockey_at_distance": {
+    "name": "James Duggan(7)",
+    "key": "staying",
+    "runs": 96,
+    "wins": 1,
+    "places": 5,
+    "win_pct": 1.0,
+    "place_pct": 5.2
    },
    "trainer_at_course": {
     "name": "Oliver McKiernan",
@@ -36496,7 +36582,7 @@
     "off_utc": "2026-12-03T15:33:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-03",
    "status": "has_history",
@@ -37021,7 +37107,7 @@
     "off_utc": "2026-12-03T15:33:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-03",
    "status": "has_history",
@@ -38273,7 +38359,7 @@
     "off_utc": "2026-12-03T15:33:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "reserve"
+    "runner_status": "runner"
    },
    "as_of": "2026-12-03",
    "status": "has_history",
@@ -38313,6 +38399,14 @@
      "place_pct": 12.5
     }
    ],
+   "jockey": {
+    "name": "Shane O'Callaghan(3)",
+    "runs": 820,
+    "wins": 52,
+    "places": 187,
+    "win_pct": 6.3,
+    "place_pct": 22.8
+   },
    "trainer": {
     "name": "Ross O'Sullivan",
     "runs": 1746,
@@ -38337,6 +38431,15 @@
     "win_pct": 14.3,
     "place_pct": 38.1
    },
+   "jockey_trainer": {
+    "jockey": "Shane O'Callaghan(3)",
+    "trainer": "Ross O'Sullivan",
+    "runs": 86,
+    "wins": 5,
+    "places": 23,
+    "win_pct": 5.8,
+    "place_pct": 26.7
+   },
    "trainer_here": {
     "name": "Ross O'Sullivan",
     "runs": 8,
@@ -38344,6 +38447,24 @@
     "places": 1,
     "win_pct": 0.0,
     "place_pct": 12.5
+   },
+   "jockey_at_course": {
+    "name": "Shane O'Callaghan(3)",
+    "key": "Thurles",
+    "runs": 30,
+    "wins": 2,
+    "places": 7,
+    "win_pct": 6.7,
+    "place_pct": 23.3
+   },
+   "jockey_at_distance": {
+    "name": "Shane O'Callaghan(3)",
+    "key": "staying",
+    "runs": 819,
+    "wins": 52,
+    "places": 187,
+    "win_pct": 6.3,
+    "place_pct": 22.8
    },
    "trainer_at_course": {
     "name": "Ross O'Sullivan",
@@ -38389,7 +38510,7 @@
     "off_utc": "2026-12-03T15:33:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "reserve"
+    "runner_status": "runner"
    },
    "as_of": "2026-12-03",
    "status": "has_history",
@@ -38446,6 +38567,14 @@
      "place_pct": 0.0
     }
    ],
+   "jockey": {
+    "name": "Charlie O'Dwyer(3)",
+    "runs": 654,
+    "wins": 49,
+    "places": 133,
+    "win_pct": 7.5,
+    "place_pct": 20.3
+   },
    "trainer": {
     "name": "J A Berry",
     "runs": 165,
@@ -38477,6 +38606,24 @@
     "places": 0,
     "win_pct": 0.0,
     "place_pct": 0.0
+   },
+   "jockey_at_course": {
+    "name": "Charlie O'Dwyer(3)",
+    "key": "Thurles",
+    "runs": 31,
+    "wins": 2,
+    "places": 6,
+    "win_pct": 6.5,
+    "place_pct": 19.4
+   },
+   "jockey_at_distance": {
+    "name": "Charlie O'Dwyer(3)",
+    "key": "staying",
+    "runs": 556,
+    "wins": 47,
+    "places": 120,
+    "win_pct": 8.5,
+    "place_pct": 21.6
    },
    "trainer_at_distance": {
     "name": "J A Berry",
@@ -56016,7 +56163,7 @@
     "off_utc": "2026-12-03T19:00:00+00:00",
     "going": "good",
     "distance": "mile",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-03",
    "status": "has_history",
@@ -62434,7 +62581,7 @@
     "off_utc": "2026-12-03T20:00:00+00:00",
     "going": "good",
     "distance": "sprint",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-03",
    "status": "has_history",
