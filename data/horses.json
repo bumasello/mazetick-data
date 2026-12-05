@@ -1,6 +1,6 @@
 {
  "schema": "horses_v5",
- "generated_at": "2026-12-05T07:00:03Z",
+ "generated_at": "2026-12-05T12:00:03Z",
  "source": "Historical race results",
  "note": "Every figure is computed using only races run STRICTLY BEFORE the race it describes — the `as_of` date on each horse. Groups with fewer than two runs are omitted rather than shown as a rate, because a 100% strike rate over one run is noise wearing the clothes of a finding. Our archive runs to 2026-12-04: a horse that ran after that date has those runs missing here, so read `career` as what we hold, not as a complete record.",
  "history_depth": {
@@ -19,7 +19,7 @@
   "still_missing": 899,
   "note": "Sire totals count the progeny we hold. Breeding is complete for races up to 2026-07-22. After that date our live source carries it for about half of runners; we recover most of the rest from the same horse's other races, but not all. Recent races are therefore under-counted in sire totals."
  },
- "collected_through": "2026-12-05T06:00:02Z",
+ "collected_through": "2026-12-05T11:00:02Z",
  "distance_bands": [
   {
    "key": "sprint",
@@ -82,7 +82,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T11:31:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -258,9 +258,9 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T11:31:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-05",
    "status": "no_record",
@@ -366,7 +366,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T11:31:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -474,7 +474,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T11:31:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -591,7 +591,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T11:31:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -716,7 +716,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T11:31:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -858,7 +858,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T11:31:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -1001,7 +1001,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T11:31:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -1136,7 +1136,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T11:31:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -2138,12 +2138,12 @@
     }
    ],
    "jockey": {
-    "name": "Danny Mullins",
-    "runs": 3011,
-    "wins": 312,
-    "places": 922,
-    "win_pct": 10.4,
-    "place_pct": 30.6
+    "name": "Sean Flanagan",
+    "runs": 2890,
+    "wins": 264,
+    "places": 841,
+    "win_pct": 9.1,
+    "place_pct": 29.1
    },
    "trainer": {
     "name": "S. R. B. Crawford",
@@ -2170,31 +2170,31 @@
     "place_pct": 32.3
    },
    "jockey_trainer": {
-    "jockey": "Danny Mullins",
+    "jockey": "Sean Flanagan",
     "trainer": "S. R. B. Crawford",
-    "runs": 37,
-    "wins": 2,
-    "places": 12,
-    "win_pct": 5.4,
-    "place_pct": 32.4
+    "runs": 14,
+    "wins": 1,
+    "places": 4,
+    "win_pct": 7.1,
+    "place_pct": 28.6
    },
    "jockey_at_course": {
-    "name": "Danny Mullins",
+    "name": "Sean Flanagan",
     "key": "Navan",
-    "runs": 128,
-    "wins": 9,
-    "places": 32,
-    "win_pct": 7.0,
-    "place_pct": 25.0
+    "runs": 142,
+    "wins": 11,
+    "places": 35,
+    "win_pct": 7.7,
+    "place_pct": 24.6
    },
    "jockey_at_distance": {
-    "name": "Danny Mullins",
+    "name": "Sean Flanagan",
     "key": "staying",
-    "runs": 3001,
-    "wins": 312,
-    "places": 918,
-    "win_pct": 10.4,
-    "place_pct": 30.6
+    "runs": 2887,
+    "wins": 263,
+    "places": 840,
+    "win_pct": 9.1,
+    "place_pct": 29.1
    },
    "trainer_at_course": {
     "name": "S. R. B. Crawford",
@@ -2625,7 +2625,7 @@
     "off_utc": "2026-12-05T11:37:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-05",
    "status": "has_history",
@@ -3591,7 +3591,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T11:50:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -3733,7 +3733,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T11:50:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -3868,7 +3868,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T11:50:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -4019,7 +4019,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T11:50:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -4127,7 +4127,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T11:50:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -4243,7 +4243,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T11:50:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -4411,7 +4411,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T12:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -4544,7 +4544,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T12:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -4695,7 +4695,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T12:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -4854,7 +4854,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T12:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -5005,7 +5005,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T12:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -5156,7 +5156,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T12:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -5307,7 +5307,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T12:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -5507,7 +5507,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T12:06:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -5666,7 +5666,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T12:06:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -5826,7 +5826,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T12:06:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -5969,7 +5969,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T12:06:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -6169,7 +6169,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T12:06:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -6345,9 +6345,9 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T12:06:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-05",
    "status": "has_history",
@@ -6505,7 +6505,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T12:06:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -6673,7 +6673,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T12:06:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -6824,7 +6824,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T12:06:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -7334,7 +7334,7 @@
     "off_utc": "2026-12-05T12:12:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-05",
    "status": "has_history",
@@ -10555,7 +10555,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T12:25:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -10714,7 +10714,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T12:25:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -10823,7 +10823,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T12:25:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -10957,7 +10957,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T12:25:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -11141,7 +11141,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T12:25:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -11292,7 +11292,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T12:25:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -11424,7 +11424,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T12:25:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -11693,7 +11693,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T12:25:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -11844,7 +11844,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T12:25:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -12090,7 +12090,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T12:35:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -12216,7 +12216,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T12:35:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -12373,7 +12373,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T12:35:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -12533,7 +12533,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T12:35:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -12692,7 +12692,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T12:35:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -12834,7 +12834,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T12:35:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -12976,7 +12976,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T12:35:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -13144,7 +13144,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T12:35:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -13279,7 +13279,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T12:35:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -13430,7 +13430,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T12:35:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -13589,7 +13589,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T12:35:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -13739,7 +13739,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T12:35:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -13881,7 +13881,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T12:40:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -14023,7 +14023,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T12:40:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -14139,7 +14139,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T12:40:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -14229,7 +14229,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T12:40:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -14379,7 +14379,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T12:40:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -14495,7 +14495,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T12:40:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -14585,7 +14585,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T12:40:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -14685,7 +14685,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T12:40:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -14844,7 +14844,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T12:40:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -15737,7 +15737,7 @@
     "off_utc": "2026-12-05T12:45:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-05",
    "status": "has_history",
@@ -15888,7 +15888,7 @@
     "off_utc": "2026-12-05T12:45:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-05",
    "status": "debut",
@@ -16404,12 +16404,12 @@
     }
    ],
    "jockey": {
-    "name": "Keith Donoghue",
-    "runs": 2507,
-    "wins": 295,
-    "places": 833,
-    "win_pct": 11.8,
-    "place_pct": 33.2
+    "name": "Jack Kennedy",
+    "runs": 2437,
+    "wins": 461,
+    "places": 1167,
+    "win_pct": 18.9,
+    "place_pct": 47.9
    },
    "trainer": {
     "name": "Gordon Elliott",
@@ -16436,13 +16436,13 @@
     "place_pct": 36.9
    },
    "jockey_trainer": {
-    "jockey": "Keith Donoghue",
+    "jockey": "Jack Kennedy",
     "trainer": "Gordon Elliott",
-    "runs": 330,
-    "wins": 34,
-    "places": 107,
-    "win_pct": 10.3,
-    "place_pct": 32.4
+    "runs": 2091,
+    "wins": 407,
+    "places": 1027,
+    "win_pct": 19.5,
+    "place_pct": 49.1
    },
    "trainer_here": {
     "name": "Gordon Elliott",
@@ -16453,22 +16453,22 @@
     "place_pct": 50.0
    },
    "jockey_at_course": {
-    "name": "Keith Donoghue",
+    "name": "Jack Kennedy",
     "key": "Navan",
-    "runs": 164,
-    "wins": 12,
-    "places": 44,
-    "win_pct": 7.3,
-    "place_pct": 26.8
+    "runs": 174,
+    "wins": 42,
+    "places": 96,
+    "win_pct": 24.1,
+    "place_pct": 55.2
    },
    "jockey_at_distance": {
-    "name": "Keith Donoghue",
+    "name": "Jack Kennedy",
     "key": "staying",
-    "runs": 2507,
-    "wins": 295,
-    "places": 833,
-    "win_pct": 11.8,
-    "place_pct": 33.2
+    "runs": 2433,
+    "wins": 461,
+    "places": 1167,
+    "win_pct": 18.9,
+    "place_pct": 48.0
    },
    "trainer_at_course": {
     "name": "Gordon Elliott",
@@ -18409,7 +18409,7 @@
     "off_utc": "2026-12-05T12:45:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "reserve"
+    "runner_status": "runner"
    },
    "as_of": "2026-12-05",
    "status": "has_history",
@@ -18450,6 +18450,14 @@
      "place_pct": 20.0
     }
    ],
+   "jockey": {
+    "name": "Shane O'Callaghan(3)",
+    "runs": 822,
+    "wins": 52,
+    "places": 187,
+    "win_pct": 6.3,
+    "place_pct": 22.7
+   },
    "trainer": {
     "name": "P. J. Rothwell",
     "runs": 2962,
@@ -18474,6 +18482,15 @@
     "win_pct": 12.4,
     "place_pct": 35.3
    },
+   "jockey_trainer": {
+    "jockey": "Shane O'Callaghan(3)",
+    "trainer": "P. J. Rothwell",
+    "runs": 96,
+    "wins": 9,
+    "places": 30,
+    "win_pct": 9.4,
+    "place_pct": 31.2
+   },
    "trainer_here": {
     "name": "P. J. Rothwell",
     "runs": 5,
@@ -18481,6 +18498,24 @@
     "places": 1,
     "win_pct": 0.0,
     "place_pct": 20.0
+   },
+   "jockey_at_course": {
+    "name": "Shane O'Callaghan(3)",
+    "key": "Navan",
+    "runs": 21,
+    "wins": 2,
+    "places": 4,
+    "win_pct": 9.5,
+    "place_pct": 19.0
+   },
+   "jockey_at_distance": {
+    "name": "Shane O'Callaghan(3)",
+    "key": "staying",
+    "runs": 821,
+    "wins": 52,
+    "places": 187,
+    "win_pct": 6.3,
+    "place_pct": 22.8
    },
    "trainer_at_course": {
     "name": "P. J. Rothwell",
@@ -18608,7 +18643,7 @@
     "off_utc": "2026-12-05T12:45:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "reserve"
+    "runner_status": "runner"
    },
    "as_of": "2026-12-05",
    "status": "has_history",
@@ -18640,6 +18675,14 @@
      "place_pct": 0.0
     }
    ],
+   "jockey": {
+    "name": "Keith Donoghue",
+    "runs": 2507,
+    "wins": 295,
+    "places": 833,
+    "win_pct": 11.8,
+    "place_pct": 33.2
+   },
    "trainer": {
     "name": "Mrs Gillian Callaghan",
     "runs": 93,
@@ -18664,6 +18707,15 @@
     "win_pct": 14.1,
     "place_pct": 39.8
    },
+   "jockey_trainer": {
+    "jockey": "Keith Donoghue",
+    "trainer": "Mrs Gillian Callaghan",
+    "runs": 35,
+    "wins": 3,
+    "places": 9,
+    "win_pct": 8.6,
+    "place_pct": 25.7
+   },
    "trainer_here": {
     "name": "Mrs Gillian Callaghan",
     "runs": 2,
@@ -18671,6 +18723,24 @@
     "places": 0,
     "win_pct": 0.0,
     "place_pct": 0.0
+   },
+   "jockey_at_course": {
+    "name": "Keith Donoghue",
+    "key": "Navan",
+    "runs": 164,
+    "wins": 12,
+    "places": 44,
+    "win_pct": 7.3,
+    "place_pct": 26.8
+   },
+   "jockey_at_distance": {
+    "name": "Keith Donoghue",
+    "key": "staying",
+    "runs": 2507,
+    "wins": 295,
+    "places": 833,
+    "win_pct": 11.8,
+    "place_pct": 33.2
    },
    "trainer_at_course": {
     "name": "Mrs Gillian Callaghan",
@@ -19866,7 +19936,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T12:55:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -20016,7 +20086,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T12:55:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -20208,7 +20278,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T12:55:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -20416,7 +20486,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T12:55:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -20525,7 +20595,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T12:55:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -20709,7 +20779,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T12:55:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -20893,7 +20963,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T12:55:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -21076,7 +21146,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T12:55:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -21268,7 +21338,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T12:55:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -21451,7 +21521,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T12:55:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -21659,7 +21729,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T12:55:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -21858,7 +21928,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T13:10:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -22009,7 +22079,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T13:10:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -22217,7 +22287,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T13:10:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -22377,7 +22447,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T13:10:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -22519,7 +22589,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T13:10:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -22686,7 +22756,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T13:10:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -22844,7 +22914,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T13:10:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -23020,7 +23090,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T13:10:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -23163,7 +23233,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T13:10:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -23363,7 +23433,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T13:10:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -23523,7 +23593,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T13:15:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -23621,7 +23691,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T13:15:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -23763,7 +23833,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T13:15:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -23906,7 +23976,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T13:15:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -24005,9 +24075,9 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T13:15:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-05",
    "status": "has_history",
@@ -24122,7 +24192,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T13:15:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -24231,7 +24301,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T13:15:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -24399,7 +24469,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T13:15:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -24567,7 +24637,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T13:15:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -25202,7 +25272,7 @@
     "off_utc": "2026-12-05T13:20:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-05",
    "status": "has_history",
@@ -26764,7 +26834,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T13:30:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -26947,7 +27017,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T13:30:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -27105,7 +27175,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T13:30:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -27231,7 +27301,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T13:30:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -27407,7 +27477,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T13:30:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -27591,7 +27661,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T13:30:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -27775,7 +27845,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T13:45:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -27900,7 +27970,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T13:45:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -28035,7 +28105,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T13:45:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -28195,7 +28265,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T13:45:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -28353,7 +28423,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T13:50:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -28521,7 +28591,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T13:50:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -28697,7 +28767,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T13:50:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -28857,7 +28927,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T13:50:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -29015,7 +29085,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T13:50:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -29207,7 +29277,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T13:50:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -29375,7 +29445,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T13:50:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -29526,7 +29596,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T13:50:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -30045,7 +30115,7 @@
     "off_utc": "2026-12-05T13:55:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-05",
    "status": "has_history",
@@ -34138,7 +34208,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T14:05:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -34305,7 +34375,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T14:05:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -34413,7 +34483,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T14:05:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -34588,7 +34658,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T14:05:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -34787,7 +34857,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T14:05:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -34947,7 +35017,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T14:20:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -35107,7 +35177,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T14:20:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -35283,7 +35353,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T14:20:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -35499,7 +35569,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T14:20:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -35666,7 +35736,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T14:20:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -35890,7 +35960,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T14:20:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -36074,7 +36144,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T14:25:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -36281,7 +36351,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T14:25:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -36464,7 +36534,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T14:25:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -36664,7 +36734,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T14:25:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -36823,7 +36893,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T14:25:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -36999,7 +37069,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T14:25:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -37190,9 +37260,9 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T14:25:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-05",
    "status": "has_history",
@@ -37349,7 +37419,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T14:25:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -40050,7 +40120,7 @@
     "off_utc": "2026-12-05T14:35:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-05",
    "status": "has_history",
@@ -40959,7 +41029,7 @@
     "off_utc": "2026-12-05T14:35:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-05",
    "status": "has_history",
@@ -41300,7 +41370,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T14:40:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -41484,7 +41554,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T14:40:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -41698,7 +41768,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T14:40:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -41922,7 +41992,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T14:40:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -42130,7 +42200,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T14:40:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -42322,7 +42392,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T14:40:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -42481,7 +42551,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T14:40:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -42672,7 +42742,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T14:40:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -42838,7 +42908,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T14:40:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -43006,7 +43076,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T14:40:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -43198,7 +43268,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T14:40:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -43372,7 +43442,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T14:40:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -43563,7 +43633,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T14:40:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -43810,7 +43880,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T14:55:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -44002,7 +44072,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T14:55:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -44146,7 +44216,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T14:55:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -44330,7 +44400,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T14:55:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -44498,7 +44568,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T14:55:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -44665,7 +44735,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T14:55:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "non_runner"
    },
@@ -44849,7 +44919,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T14:55:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -45031,7 +45101,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T14:55:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -45165,7 +45235,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T14:55:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -45291,7 +45361,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T14:55:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -45507,7 +45577,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T15:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -45673,7 +45743,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T15:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -45881,7 +45951,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T15:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -46008,7 +46078,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T15:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -46207,7 +46277,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T15:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -46431,7 +46501,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T15:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -46582,7 +46652,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T15:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -46717,7 +46787,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T15:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -46843,7 +46913,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T15:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -46969,7 +47039,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T15:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -47121,7 +47191,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T15:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -47271,7 +47341,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T15:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "non_runner"
    },
@@ -47440,7 +47510,7 @@
     "off_utc": "2026-12-05T15:05:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-05",
    "status": "has_history",
@@ -51371,7 +51441,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T15:15:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -51594,7 +51664,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T15:15:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -51745,7 +51815,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T15:15:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -51937,7 +52007,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T15:15:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -52145,7 +52215,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T15:15:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -52321,9 +52391,9 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T15:15:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-05",
    "status": "has_history",
@@ -52488,7 +52558,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T15:15:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -52671,7 +52741,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T15:15:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -52854,7 +52924,7 @@
    "race": {
     "venue": "Aintree",
     "off_utc": "2026-12-05T15:15:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -55121,7 +55191,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T15:27:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -55229,7 +55299,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T15:27:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -55337,7 +55407,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T15:27:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -55436,7 +55506,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T15:27:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -55535,7 +55605,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T15:27:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -55643,7 +55713,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T15:27:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -55752,7 +55822,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T15:27:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -55869,7 +55939,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T15:27:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -55986,7 +56056,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T15:27:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -56094,9 +56164,9 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-05T15:27:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-05",
    "status": "no_record",
@@ -56202,7 +56272,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T15:33:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -56432,7 +56502,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T15:33:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -56607,7 +56677,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T15:33:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -56798,7 +56868,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T15:33:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -56897,7 +56967,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T15:33:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -57102,7 +57172,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T15:33:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -57310,7 +57380,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T15:33:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -57550,7 +57620,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T15:33:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -57757,7 +57827,7 @@
    "race": {
     "venue": "Sandown",
     "off_utc": "2026-12-05T15:33:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -66041,7 +66111,7 @@
     "off_utc": "2026-12-05T17:50:00+00:00",
     "going": "good",
     "distance": "sprint",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-05",
    "status": "has_history",
@@ -66609,7 +66679,7 @@
     "off_utc": "2026-12-05T17:50:00+00:00",
     "going": "good",
     "distance": "sprint",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-05",
    "status": "has_history",
