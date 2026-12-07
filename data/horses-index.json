@@ -1,9 +1,2529 @@
 {
  "schema": "horses_index_v1",
- "generated_at": "2026-12-06T21:30:02Z",
+ "generated_at": "2026-12-07T07:00:03Z",
  "note": "Every horse we have seen declared, newest first. A record is true as of its `last_declared` date and is never deleted; a horse that stops running becomes dated, not wrong.",
- "count": 15193,
+ "count": 15253,
  "horses": [
+  {
+   "slug": "zorya",
+   "name": "Zorya",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "debut"
+  },
+  {
+   "slug": "zebra-star",
+   "name": "Zebra Star",
+   "last_declared": "2026-12-07",
+   "runs": 45,
+   "wins": 3,
+   "status": "has_history"
+  },
+  {
+   "slug": "youcancountonme",
+   "name": "Youcancountonme",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "yet-another-secret",
+   "name": "Yet Another Secret",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "debut"
+  },
+  {
+   "slug": "yankee-dude",
+   "name": "Yankee Dude",
+   "last_declared": "2026-12-07",
+   "runs": 8,
+   "wins": 3,
+   "status": "has_history"
+  },
+  {
+   "slug": "wopbopaloomop",
+   "name": "Wopbopaloomop",
+   "last_declared": "2026-12-07",
+   "runs": 5,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "wild-marys-rose",
+   "name": "Wild Mary's Rose",
+   "last_declared": "2026-12-07",
+   "runs": 2,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "wild-act",
+   "name": "Wild Act",
+   "last_declared": "2026-12-07",
+   "runs": 7,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "west-of-the-river",
+   "name": "West of The River",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "well-dick",
+   "name": "Well Dick",
+   "last_declared": "2026-12-07",
+   "runs": 12,
+   "wins": 4,
+   "status": "has_history"
+  },
+  {
+   "slug": "wedding",
+   "name": "Wedding",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "wearelongterm",
+   "name": "Wearelongterm",
+   "last_declared": "2026-12-07",
+   "runs": 21,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "watcha-snoop",
+   "name": "Watcha Snoop",
+   "last_declared": "2026-12-07",
+   "runs": 13,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "walking-on-clouds",
+   "name": "Walking On Clouds",
+   "last_declared": "2026-12-07",
+   "runs": 50,
+   "wins": 9,
+   "status": "has_history"
+  },
+  {
+   "slug": "venturing",
+   "name": "Venturing",
+   "last_declared": "2026-12-07",
+   "runs": 7,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "velvet-vulcan",
+   "name": "Velvet Vulcan",
+   "last_declared": "2026-12-07",
+   "runs": 28,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "veer",
+   "name": "Veer",
+   "last_declared": "2026-12-07",
+   "runs": 10,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "valenciaga",
+   "name": "Valenciaga",
+   "last_declared": "2026-12-07",
+   "runs": 2,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "urumita",
+   "name": "Urumita",
+   "last_declared": "2026-12-07",
+   "runs": 5,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "uptown-harry",
+   "name": "Uptown Harry",
+   "last_declared": "2026-12-07",
+   "runs": 39,
+   "wins": 5,
+   "status": "has_history"
+  },
+  {
+   "slug": "twistthenightaway",
+   "name": "Twistthenightaway",
+   "last_declared": "2026-12-07",
+   "runs": 5,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "twilight-madness",
+   "name": "Twilight Madness",
+   "last_declared": "2026-12-07",
+   "runs": 55,
+   "wins": 9,
+   "status": "has_history"
+  },
+  {
+   "slug": "tropiks",
+   "name": "Tropiks",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "debut"
+  },
+  {
+   "slug": "triple-crown-ted",
+   "name": "Triple Crown Ted",
+   "last_declared": "2026-12-07",
+   "runs": 6,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "top-magneto",
+   "name": "Top Magneto",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "debut"
+  },
+  {
+   "slug": "tobi-kanobee",
+   "name": "Tobi Kanobee",
+   "last_declared": "2026-12-07",
+   "runs": 6,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "timely-salute",
+   "name": "Timely Salute",
+   "last_declared": "2026-12-07",
+   "runs": 10,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "timefortom",
+   "name": "Timefortom",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "three-zambezis",
+   "name": "Three Zambezi's",
+   "last_declared": "2026-12-07",
+   "runs": 8,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "this-farh",
+   "name": "This Farh",
+   "last_declared": "2026-12-07",
+   "runs": 26,
+   "wins": 5,
+   "status": "has_history"
+  },
+  {
+   "slug": "thinthread",
+   "name": "Thinthread",
+   "last_declared": "2026-12-07",
+   "runs": 6,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "thestral",
+   "name": "Thestral",
+   "last_declared": "2026-12-07",
+   "runs": 11,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "the-watcher",
+   "name": "The Watcher",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "the-punter",
+   "name": "The Punter",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "the-flaggy-shore",
+   "name": "The Flaggy Shore",
+   "last_declared": "2026-12-07",
+   "runs": 4,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "the-fate-of-ovilia",
+   "name": "The Fate of Ovilia",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "the-childe-of-hale",
+   "name": "The Childe of Hale",
+   "last_declared": "2026-12-07",
+   "runs": 15,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "the-big-reveal",
+   "name": "The Big Reveal",
+   "last_declared": "2026-12-07",
+   "runs": 12,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "thatll-be-oxo",
+   "name": "That'll Be Oxo",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "tea-sea",
+   "name": "Tea Sea",
+   "last_declared": "2026-12-07",
+   "runs": 19,
+   "wins": 3,
+   "status": "has_history"
+  },
+  {
+   "slug": "tactician",
+   "name": "Tactician",
+   "last_declared": "2026-12-07",
+   "runs": 9,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "taaeqaa",
+   "name": "Taaeqaa",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "debut"
+  },
+  {
+   "slug": "sunshine-and-roses",
+   "name": "Sunshine And Roses",
+   "last_declared": "2026-12-07",
+   "runs": 19,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "storm-force-ten",
+   "name": "Storm Force Ten",
+   "last_declared": "2026-12-07",
+   "runs": 6,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "stock-market",
+   "name": "Stock Market",
+   "last_declared": "2026-12-07",
+   "runs": 13,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "steady-the-ship",
+   "name": "Steady The Ship",
+   "last_declared": "2026-12-07",
+   "runs": 22,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "stansfield-dream",
+   "name": "Stansfield Dream",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "spell-catcher",
+   "name": "Spell Catcher",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "spartan-army",
+   "name": "Spartan Army",
+   "last_declared": "2026-12-07",
+   "runs": 17,
+   "wins": 6,
+   "status": "has_history"
+  },
+  {
+   "slug": "sovereigns-high",
+   "name": "Sovereigns High",
+   "last_declared": "2026-12-07",
+   "runs": 7,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "sorted",
+   "name": "Sorted",
+   "last_declared": "2026-12-07",
+   "runs": 8,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "sonic-si",
+   "name": "Sonic Si",
+   "last_declared": "2026-12-07",
+   "runs": 14,
+   "wins": 3,
+   "status": "has_history"
+  },
+  {
+   "slug": "solid-bond",
+   "name": "Solid Bond",
+   "last_declared": "2026-12-07",
+   "runs": 18,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "solarize",
+   "name": "Solarize",
+   "last_declared": "2026-12-07",
+   "runs": 10,
+   "wins": 4,
+   "status": "has_history"
+  },
+  {
+   "slug": "solar-system",
+   "name": "Solar System",
+   "last_declared": "2026-12-07",
+   "runs": 18,
+   "wins": 4,
+   "status": "has_history"
+  },
+  {
+   "slug": "snaafy",
+   "name": "Snaafy",
+   "last_declared": "2026-12-07",
+   "runs": 18,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "slim-marvel",
+   "name": "Slim Marvel",
+   "last_declared": "2026-12-07",
+   "runs": 23,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "sirgreg",
+   "name": "Sirgreg",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "sir-rodneyredblood",
+   "name": "Sir Rodneyredblood",
+   "last_declared": "2026-12-07",
+   "runs": 95,
+   "wins": 15,
+   "status": "has_history"
+  },
+  {
+   "slug": "silent-strike",
+   "name": "Silent Strike",
+   "last_declared": "2026-12-07",
+   "runs": 7,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "sibling-rivelry",
+   "name": "Sibling Rivelry",
+   "last_declared": "2026-12-07",
+   "runs": 14,
+   "wins": 5,
+   "status": "has_history"
+  },
+  {
+   "slug": "she-commands",
+   "name": "She Commands",
+   "last_declared": "2026-12-07",
+   "runs": 6,
+   "wins": 3,
+   "status": "has_history"
+  },
+  {
+   "slug": "seven-questions",
+   "name": "Seven Questions",
+   "last_declared": "2026-12-07",
+   "runs": 29,
+   "wins": 5,
+   "status": "has_history"
+  },
+  {
+   "slug": "selhurst",
+   "name": "Selhurst",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "debut"
+  },
+  {
+   "slug": "seanchai",
+   "name": "Seanchai",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "scottish-dancer",
+   "name": "Scottish Dancer",
+   "last_declared": "2026-12-07",
+   "runs": 31,
+   "wins": 5,
+   "status": "has_history"
+  },
+  {
+   "slug": "scarletts-spell",
+   "name": "Scarlett's Spell",
+   "last_declared": "2026-12-07",
+   "runs": 2,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "sax-appeal",
+   "name": "Sax Appeal",
+   "last_declared": "2026-12-07",
+   "runs": 45,
+   "wins": 10,
+   "status": "has_history"
+  },
+  {
+   "slug": "salvador-lord",
+   "name": "Salvador Lord",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "no_record"
+  },
+  {
+   "slug": "saffron-bay",
+   "name": "Saffron Bay",
+   "last_declared": "2026-12-07",
+   "runs": 2,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "sacred-moment",
+   "name": "Sacred Moment",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "rupert-the-prince",
+   "name": "Rupert The Prince",
+   "last_declared": "2026-12-07",
+   "runs": 17,
+   "wins": 3,
+   "status": "has_history"
+  },
+  {
+   "slug": "romeo-guest",
+   "name": "Romeo Guest",
+   "last_declared": "2026-12-07",
+   "runs": 4,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "roman-spring",
+   "name": "Roman Spring",
+   "last_declared": "2026-12-07",
+   "runs": 51,
+   "wins": 6,
+   "status": "has_history"
+  },
+  {
+   "slug": "rogue-desire",
+   "name": "Rogue Desire",
+   "last_declared": "2026-12-07",
+   "runs": 8,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "robert-dores",
+   "name": "Robert d'Ores",
+   "last_declared": "2026-12-07",
+   "runs": 22,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "rob-roy-macgregor",
+   "name": "Rob Roy Macgregor",
+   "last_declared": "2026-12-07",
+   "runs": 18,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "road-to-destiny",
+   "name": "Road To Destiny",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "no_record"
+  },
+  {
+   "slug": "riseandcall",
+   "name": "Riseandcall",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "right-royal-rascal",
+   "name": "Right Royal Rascal",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "richmond-park",
+   "name": "Richmond Park",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "no_record"
+  },
+  {
+   "slug": "reliance-kid",
+   "name": "Reliance Kid",
+   "last_declared": "2026-12-07",
+   "runs": 7,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "reflection-of-you",
+   "name": "Reflection of You",
+   "last_declared": "2026-12-07",
+   "runs": 10,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "red-hat-eagle",
+   "name": "Red Hat Eagle",
+   "last_declared": "2026-12-07",
+   "runs": 27,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "recon-mission",
+   "name": "Recon Mission",
+   "last_declared": "2026-12-07",
+   "runs": 71,
+   "wins": 6,
+   "status": "has_history"
+  },
+  {
+   "slug": "ramblingamblinman",
+   "name": "Ramblingamblinman",
+   "last_declared": "2026-12-07",
+   "runs": 2,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "rajiba",
+   "name": "Rajiba",
+   "last_declared": "2026-12-07",
+   "runs": 6,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "raintown",
+   "name": "Raintown",
+   "last_declared": "2026-12-07",
+   "runs": 48,
+   "wins": 9,
+   "status": "has_history"
+  },
+  {
+   "slug": "queue-dos",
+   "name": "Queue Dos",
+   "last_declared": "2026-12-07",
+   "runs": 29,
+   "wins": 4,
+   "status": "has_history"
+  },
+  {
+   "slug": "prosewriter",
+   "name": "Prosewriter",
+   "last_declared": "2026-12-07",
+   "runs": 2,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "princess-lydia",
+   "name": "Princess Lydia",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "debut"
+  },
+  {
+   "slug": "presley",
+   "name": "Presley",
+   "last_declared": "2026-12-07",
+   "runs": 2,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "presenting-doy",
+   "name": "Presenting Doy",
+   "last_declared": "2026-12-07",
+   "runs": 6,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "petasus",
+   "name": "Petasus",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "debut"
+  },
+  {
+   "slug": "perola",
+   "name": "Perola",
+   "last_declared": "2026-12-07",
+   "runs": 5,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "patriotik",
+   "name": "Patriotik",
+   "last_declared": "2026-12-07",
+   "runs": 16,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "passerine",
+   "name": "Passerine",
+   "last_declared": "2026-12-07",
+   "runs": 6,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "parisienne-love",
+   "name": "Parisienne Love",
+   "last_declared": "2026-12-07",
+   "runs": 2,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "parish-star",
+   "name": "Parish Star",
+   "last_declared": "2026-12-07",
+   "runs": 21,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "paris-babe",
+   "name": "Paris Babe",
+   "last_declared": "2026-12-07",
+   "runs": 6,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "paragon",
+   "name": "Paragon",
+   "last_declared": "2026-12-07",
+   "runs": 17,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "palanova",
+   "name": "Palanova",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "debut"
+  },
+  {
+   "slug": "out-of-focus",
+   "name": "Out of Focus",
+   "last_declared": "2026-12-07",
+   "runs": 15,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "out-on-her-own",
+   "name": "Out On Her Own",
+   "last_declared": "2026-12-07",
+   "runs": 9,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "our-elaine",
+   "name": "Our Elaine",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "debut"
+  },
+  {
+   "slug": "one-more",
+   "name": "One More",
+   "last_declared": "2026-12-07",
+   "runs": 9,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "nuptown-girl",
+   "name": "Nuptown Girl",
+   "last_declared": "2026-12-07",
+   "runs": 20,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "nothinlikehim",
+   "name": "Nothinlikehim",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "no_record"
+  },
+  {
+   "slug": "nordic-glory",
+   "name": "Nordic Glory",
+   "last_declared": "2026-12-07",
+   "runs": 67,
+   "wins": 9,
+   "status": "has_history"
+  },
+  {
+   "slug": "no-walkover",
+   "name": "No Walkover",
+   "last_declared": "2026-12-07",
+   "runs": 2,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "new-bay-star",
+   "name": "New Bay Star",
+   "last_declared": "2026-12-07",
+   "runs": 13,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "never-in-question",
+   "name": "Never In Question",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "debut"
+  },
+  {
+   "slug": "neeps-and-tatties",
+   "name": "Neeps And Tatties",
+   "last_declared": "2026-12-07",
+   "runs": 7,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "naval-cop",
+   "name": "Naval Cop",
+   "last_declared": "2026-12-07",
+   "runs": 8,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "nancefordshore",
+   "name": "Nancefordshore",
+   "last_declared": "2026-12-07",
+   "runs": 5,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "nambiti",
+   "name": "Nambiti",
+   "last_declared": "2026-12-07",
+   "runs": 6,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "mythical-composer",
+   "name": "Mythical Composer",
+   "last_declared": "2026-12-07",
+   "runs": 21,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "mystic-shadow",
+   "name": "Mystic Shadow",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "mysteriosa",
+   "name": "Mysteriosa",
+   "last_declared": "2026-12-07",
+   "runs": 4,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "myfavourite-friend",
+   "name": "Myfavourite Friend",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "mybluesuedeshoes",
+   "name": "Mybluesuedeshoes",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "my-mate-mackley",
+   "name": "My Mate Mackley",
+   "last_declared": "2026-12-07",
+   "runs": 19,
+   "wins": 4,
+   "status": "has_history"
+  },
+  {
+   "slug": "mustered-chords",
+   "name": "Mustered Chords",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "debut"
+  },
+  {
+   "slug": "mumayaz",
+   "name": "Mumayaz",
+   "last_declared": "2026-12-07",
+   "runs": 76,
+   "wins": 10,
+   "status": "has_history"
+  },
+  {
+   "slug": "mr-ramoon",
+   "name": "Mr Ramoon",
+   "last_declared": "2026-12-07",
+   "runs": 4,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "moonlight-ballet",
+   "name": "Moonlight Ballet",
+   "last_declared": "2026-12-07",
+   "runs": 2,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "mooncoin",
+   "name": "Mooncoin",
+   "last_declared": "2026-12-07",
+   "runs": 4,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "monochromix",
+   "name": "Monochromix",
+   "last_declared": "2026-12-07",
+   "runs": 20,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "miss-arabella",
+   "name": "Miss Arabella",
+   "last_declared": "2026-12-07",
+   "runs": 9,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "miravis",
+   "name": "Miravis",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "minniemum",
+   "name": "Minniemum",
+   "last_declared": "2026-12-07",
+   "runs": 26,
+   "wins": 3,
+   "status": "has_history"
+  },
+  {
+   "slug": "minella-premier",
+   "name": "Minella Premier",
+   "last_declared": "2026-12-07",
+   "runs": 2,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "mighty-rhythm",
+   "name": "Mighty Rhythm",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "midnight-moonshine",
+   "name": "Midnight Moonshine",
+   "last_declared": "2026-12-07",
+   "runs": 11,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "micks-spirit",
+   "name": "Mick's Spirit",
+   "last_declared": "2026-12-07",
+   "runs": 63,
+   "wins": 10,
+   "status": "has_history"
+  },
+  {
+   "slug": "metallic",
+   "name": "Metallic",
+   "last_declared": "2026-12-07",
+   "runs": 5,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "mesolithic",
+   "name": "Mesolithic",
+   "last_declared": "2026-12-07",
+   "runs": 2,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "memphis-bel",
+   "name": "Memphis Bel",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "megatothemax",
+   "name": "Megatothemax",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "mary-carr",
+   "name": "Mary Carr",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "debut"
+  },
+  {
+   "slug": "marveling",
+   "name": "Marveling",
+   "last_declared": "2026-12-07",
+   "runs": 9,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "marks-queen",
+   "name": "Mark's Queen",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "debut"
+  },
+  {
+   "slug": "manxman",
+   "name": "Manxman",
+   "last_declared": "2026-12-07",
+   "runs": 20,
+   "wins": 6,
+   "status": "has_history"
+  },
+  {
+   "slug": "makerstoun",
+   "name": "Makerstoun",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "magna-moon",
+   "name": "Magna Moon",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "debut"
+  },
+  {
+   "slug": "madethempay",
+   "name": "Madethempay",
+   "last_declared": "2026-12-07",
+   "runs": 2,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "mac-j",
+   "name": "Mac J",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "lunar-contact",
+   "name": "Lunar Contact",
+   "last_declared": "2026-12-07",
+   "runs": 17,
+   "wins": 3,
+   "status": "has_history"
+  },
+  {
+   "slug": "luna-grace",
+   "name": "Luna Grace",
+   "last_declared": "2026-12-07",
+   "runs": 5,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "love-me",
+   "name": "Love Me",
+   "last_declared": "2026-12-07",
+   "runs": 11,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "lord-roco",
+   "name": "Lord Roco",
+   "last_declared": "2026-12-07",
+   "runs": 17,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "lopefernza",
+   "name": "Lopefernza",
+   "last_declared": "2026-12-07",
+   "runs": 6,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "local-derby",
+   "name": "Local Derby",
+   "last_declared": "2026-12-07",
+   "runs": 4,
+   "wins": 3,
+   "status": "has_history"
+  },
+  {
+   "slug": "littlecote",
+   "name": "Littlecote",
+   "last_declared": "2026-12-07",
+   "runs": 8,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "litaque",
+   "name": "Litaque",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "lil-fortune",
+   "name": "Lil Fortune",
+   "last_declared": "2026-12-07",
+   "runs": 2,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "letterston-lady",
+   "name": "Letterston Lady",
+   "last_declared": "2026-12-07",
+   "runs": 13,
+   "wins": 4,
+   "status": "has_history"
+  },
+  {
+   "slug": "lester-mail",
+   "name": "Lester Mail",
+   "last_declared": "2026-12-07",
+   "runs": 8,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "lecanvey-lady",
+   "name": "Lecanvey Lady",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "le-coup-denvoi",
+   "name": "Le Coup d'Envoi",
+   "last_declared": "2026-12-07",
+   "runs": 2,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "largy-silver",
+   "name": "Largy Silver",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "lapidarist",
+   "name": "Lapidarist",
+   "last_declared": "2026-12-07",
+   "runs": 16,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "lahina-bay",
+   "name": "Lahina Bay",
+   "last_declared": "2026-12-07",
+   "runs": 53,
+   "wins": 6,
+   "status": "has_history"
+  },
+  {
+   "slug": "lady-showtime",
+   "name": "Lady Showtime",
+   "last_declared": "2026-12-07",
+   "runs": 8,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "lady-perdita",
+   "name": "Lady Perdita",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "lady-dora-mae",
+   "name": "Lady Dora Mae",
+   "last_declared": "2026-12-07",
+   "runs": 12,
+   "wins": 3,
+   "status": "has_history"
+  },
+  {
+   "slug": "knebworth",
+   "name": "Knebworth",
+   "last_declared": "2026-12-07",
+   "runs": 41,
+   "wins": 8,
+   "status": "has_history"
+  },
+  {
+   "slug": "kinbara-firstdraft",
+   "name": "Kinbara Firstdraft",
+   "last_declared": "2026-12-07",
+   "runs": 27,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "kientzheim",
+   "name": "Kientzheim",
+   "last_declared": "2026-12-07",
+   "runs": 11,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "karuma-grey",
+   "name": "Karuma Grey",
+   "last_declared": "2026-12-07",
+   "runs": 20,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "karma-de-cotte",
+   "name": "Karma de Cotte",
+   "last_declared": "2026-12-07",
+   "runs": 6,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "karakula-dancer",
+   "name": "Karakula Dancer",
+   "last_declared": "2026-12-07",
+   "runs": 21,
+   "wins": 4,
+   "status": "has_history"
+  },
+  {
+   "slug": "karaka-de-thaix",
+   "name": "Karaka de Thaix",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "kappa-des-mottes",
+   "name": "Kappa des Mottes",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "kaiser-ball",
+   "name": "Kaiser Ball",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "justoneglance",
+   "name": "Justoneglance",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "just-for-dad",
+   "name": "Just For Dad",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "just-another-month",
+   "name": "Just Another Month",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "debut"
+  },
+  {
+   "slug": "juracique",
+   "name": "Juracique",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "no_record"
+  },
+  {
+   "slug": "junkyard-dog",
+   "name": "Junkyard Dog",
+   "last_declared": "2026-12-07",
+   "runs": 13,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "junior-des-mottes",
+   "name": "Junior des Mottes",
+   "last_declared": "2026-12-07",
+   "runs": 16,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "joseph",
+   "name": "Joseph",
+   "last_declared": "2026-12-07",
+   "runs": 23,
+   "wins": 3,
+   "status": "has_history"
+  },
+  {
+   "slug": "jonquilla",
+   "name": "Jonquilla",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "jolie-baie",
+   "name": "Jolie Baie",
+   "last_declared": "2026-12-07",
+   "runs": 16,
+   "wins": 4,
+   "status": "has_history"
+  },
+  {
+   "slug": "jo-arengeot-bey-aa",
+   "name": "Jo Arengeot Bey Aa",
+   "last_declared": "2026-12-07",
+   "runs": 18,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "jericoacoara",
+   "name": "Jericoacoara",
+   "last_declared": "2026-12-07",
+   "runs": 8,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "jentobello",
+   "name": "Jentobello",
+   "last_declared": "2026-12-07",
+   "runs": 4,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "jem-in-em",
+   "name": "Jem In Em",
+   "last_declared": "2026-12-07",
+   "runs": 20,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "jel-pepper",
+   "name": "Jel Pepper",
+   "last_declared": "2026-12-07",
+   "runs": 12,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "jahami",
+   "name": "Jahami",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "jaccours",
+   "name": "Jaccours",
+   "last_declared": "2026-12-07",
+   "runs": 10,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "irishcoffee",
+   "name": "Irishcoffee",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "ink-black-heart",
+   "name": "Ink Black Heart",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "house-of-habsburg",
+   "name": "House of Habsburg",
+   "last_declared": "2026-12-07",
+   "runs": 4,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "hopeless-dancer",
+   "name": "Hopeless Dancer",
+   "last_declared": "2026-12-07",
+   "runs": 2,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "honest-john",
+   "name": "Honest John",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "debut"
+  },
+  {
+   "slug": "hillcrest",
+   "name": "Hillcrest",
+   "last_declared": "2026-12-07",
+   "runs": 14,
+   "wins": 5,
+   "status": "has_history"
+  },
+  {
+   "slug": "hidor-de-bersy",
+   "name": "Hidor de Bersy",
+   "last_declared": "2026-12-07",
+   "runs": 13,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "hey-dude",
+   "name": "Hey Dude",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "headofthevalley",
+   "name": "Headofthevalley",
+   "last_declared": "2026-12-07",
+   "runs": 2,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "hasita",
+   "name": "Hasita",
+   "last_declared": "2026-12-07",
+   "runs": 7,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "harpers-wonder",
+   "name": "Harpers Wonder",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "debut"
+  },
+  {
+   "slug": "harmony-heights",
+   "name": "Harmony Heights",
+   "last_declared": "2026-12-07",
+   "runs": 6,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "halliwell-stream",
+   "name": "Halliwell Stream",
+   "last_declared": "2026-12-07",
+   "runs": 4,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "halfway-house-lad",
+   "name": "Halfway House Lad",
+   "last_declared": "2026-12-07",
+   "runs": 30,
+   "wins": 5,
+   "status": "has_history"
+  },
+  {
+   "slug": "half-track",
+   "name": "Half Track",
+   "last_declared": "2026-12-07",
+   "runs": 21,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "hackley-bay",
+   "name": "Hackley Bay",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "great-bedwyn",
+   "name": "Great Bedwyn",
+   "last_declared": "2026-12-07",
+   "runs": 31,
+   "wins": 4,
+   "status": "has_history"
+  },
+  {
+   "slug": "gone-with-the-tide",
+   "name": "Gone With The Tide",
+   "last_declared": "2026-12-07",
+   "runs": 10,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "goldsmith-avenue",
+   "name": "Goldsmith Avenue",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "go-go-girl",
+   "name": "Go Go Girl",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "girl-from-havana",
+   "name": "Girl From Havana",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "giorgio-m",
+   "name": "Giorgio M",
+   "last_declared": "2026-12-07",
+   "runs": 30,
+   "wins": 5,
+   "status": "has_history"
+  },
+  {
+   "slug": "gili-island",
+   "name": "Gili Island",
+   "last_declared": "2026-12-07",
+   "runs": 5,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "getaway-master",
+   "name": "Getaway Master",
+   "last_declared": "2026-12-07",
+   "runs": 28,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "georges-maze",
+   "name": "George's Maze",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "garden-maze",
+   "name": "Garden Maze",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "galistra",
+   "name": "Galistra",
+   "last_declared": "2026-12-07",
+   "runs": 9,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "freetobe",
+   "name": "Freetobe",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "francesi",
+   "name": "Francesi",
+   "last_declared": "2026-12-07",
+   "runs": 55,
+   "wins": 5,
+   "status": "has_history"
+  },
+  {
+   "slug": "forever-sam",
+   "name": "Forever Sam",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "debut"
+  },
+  {
+   "slug": "forever-perfect",
+   "name": "Forever Perfect",
+   "last_declared": "2026-12-07",
+   "runs": 15,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "forever-looking",
+   "name": "Forever Looking",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "debut"
+  },
+  {
+   "slug": "for-old-times-sake",
+   "name": "For Old Times Sake",
+   "last_declared": "2026-12-07",
+   "runs": 7,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "followango",
+   "name": "Followango",
+   "last_declared": "2026-12-07",
+   "runs": 18,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "follow-your-heart",
+   "name": "Follow Your Heart",
+   "last_declared": "2026-12-07",
+   "runs": 61,
+   "wins": 11,
+   "status": "has_history"
+  },
+  {
+   "slug": "feel-no-fear",
+   "name": "Feel No Fear",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "fazard-rocket",
+   "name": "Fazard Rocket",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "debut"
+  },
+  {
+   "slug": "fast-society",
+   "name": "Fast Society",
+   "last_declared": "2026-12-07",
+   "runs": 4,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "farouche",
+   "name": "Farouche",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "far-far-out",
+   "name": "Far Far Out",
+   "last_declared": "2026-12-07",
+   "runs": 9,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "faithful-dream",
+   "name": "Faithful Dream",
+   "last_declared": "2026-12-07",
+   "runs": 13,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "fairye-forth",
+   "name": "Fairye Forth",
+   "last_declared": "2026-12-07",
+   "runs": 4,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "fahidi",
+   "name": "Fahidi",
+   "last_declared": "2026-12-07",
+   "runs": 7,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "express-surprise",
+   "name": "Express Surprise",
+   "last_declared": "2026-12-07",
+   "runs": 15,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "evenwood-sonofagun",
+   "name": "Evenwood Sonofagun",
+   "last_declared": "2026-12-07",
+   "runs": 40,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "esperti",
+   "name": "Esperti",
+   "last_declared": "2026-12-07",
+   "runs": 34,
+   "wins": 5,
+   "status": "has_history"
+  },
+  {
+   "slug": "el-dorado",
+   "name": "El Dorado",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "el-bufalo",
+   "name": "El Bufalo",
+   "last_declared": "2026-12-07",
+   "runs": 22,
+   "wins": 3,
+   "status": "has_history"
+  },
+  {
+   "slug": "effortless",
+   "name": "Effortless",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "educator",
+   "name": "Educator",
+   "last_declared": "2026-12-07",
+   "runs": 42,
+   "wins": 6,
+   "status": "has_history"
+  },
+  {
+   "slug": "easton-arrow",
+   "name": "Easton Arrow",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "debut"
+  },
+  {
+   "slug": "eagle-storm",
+   "name": "Eagle Storm",
+   "last_declared": "2026-12-07",
+   "runs": 6,
+   "wins": 3,
+   "status": "has_history"
+  },
+  {
+   "slug": "du-val",
+   "name": "Du Val",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "dr-shirocco",
+   "name": "Dr Shirocco",
+   "last_declared": "2026-12-07",
+   "runs": 46,
+   "wins": 4,
+   "status": "has_history"
+  },
+  {
+   "slug": "dove-tale",
+   "name": "Dove Tale",
+   "last_declared": "2026-12-07",
+   "runs": 5,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "dont-rein-me-in",
+   "name": "Don't Rein Me In",
+   "last_declared": "2026-12-07",
+   "runs": 4,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "diomed-spirit",
+   "name": "Diomed Spirit",
+   "last_declared": "2026-12-07",
+   "runs": 35,
+   "wins": 5,
+   "status": "has_history"
+  },
+  {
+   "slug": "desert-falcon",
+   "name": "Desert Falcon",
+   "last_declared": "2026-12-07",
+   "runs": 23,
+   "wins": 6,
+   "status": "has_history"
+  },
+  {
+   "slug": "deira-mile",
+   "name": "Deira Mile",
+   "last_declared": "2026-12-07",
+   "runs": 10,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "dapper-guest",
+   "name": "Dapper Guest",
+   "last_declared": "2026-12-07",
+   "runs": 29,
+   "wins": 5,
+   "status": "has_history"
+  },
+  {
+   "slug": "dancing-fruits",
+   "name": "Dancing Fruits",
+   "last_declared": "2026-12-07",
+   "runs": 4,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "curious-mrs-fox",
+   "name": "Curious Mrs Fox",
+   "last_declared": "2026-12-07",
+   "runs": 32,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "countryman-joe",
+   "name": "Countryman Joe",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "cosmic-man",
+   "name": "Cosmic Man",
+   "last_declared": "2026-12-07",
+   "runs": 11,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "corduroy",
+   "name": "Corduroy",
+   "last_declared": "2026-12-07",
+   "runs": 10,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "city-cyclone",
+   "name": "City Cyclone",
+   "last_declared": "2026-12-07",
+   "runs": 39,
+   "wins": 7,
+   "status": "has_history"
+  },
+  {
+   "slug": "cinq-coins",
+   "name": "Cinq Coins",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "cicis-secret",
+   "name": "Cici's Secret",
+   "last_declared": "2026-12-07",
+   "runs": 6,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "cheap-sandwiches",
+   "name": "Cheap Sandwiches",
+   "last_declared": "2026-12-07",
+   "runs": 6,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "charmaine",
+   "name": "Charmaine",
+   "last_declared": "2026-12-07",
+   "runs": 17,
+   "wins": 4,
+   "status": "has_history"
+  },
+  {
+   "slug": "charlies-choice",
+   "name": "Charlie's Choice",
+   "last_declared": "2026-12-07",
+   "runs": 44,
+   "wins": 7,
+   "status": "has_history"
+  },
+  {
+   "slug": "charging-thunder",
+   "name": "Charging Thunder",
+   "last_declared": "2026-12-07",
+   "runs": 57,
+   "wins": 13,
+   "status": "has_history"
+  },
+  {
+   "slug": "catalistic",
+   "name": "Catalistic",
+   "last_declared": "2026-12-07",
+   "runs": 2,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "captain-ted",
+   "name": "Captain Ted",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "burning-it-up",
+   "name": "Burning It Up",
+   "last_declared": "2026-12-07",
+   "runs": 12,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "broadway-act",
+   "name": "Broadway Act",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "brisky-dancer",
+   "name": "Brisky Dancer",
+   "last_declared": "2026-12-07",
+   "runs": 2,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "bray-dale",
+   "name": "Bray Dale",
+   "last_declared": "2026-12-07",
+   "runs": 15,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "brave-nation",
+   "name": "Brave Nation",
+   "last_declared": "2026-12-07",
+   "runs": 32,
+   "wins": 4,
+   "status": "has_history"
+  },
+  {
+   "slug": "bracing-brook",
+   "name": "Bracing Brook",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "bold-suitor",
+   "name": "Bold Suitor",
+   "last_declared": "2026-12-07",
+   "runs": 40,
+   "wins": 9,
+   "status": "has_history"
+  },
+  {
+   "slug": "bohemond-antioch",
+   "name": "Bohemond Antioch",
+   "last_declared": "2026-12-07",
+   "runs": 6,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "blinded-by-grace",
+   "name": "Blinded By Grace",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "blazing-force",
+   "name": "Blazing Force",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "blazing-echo",
+   "name": "Blazing Echo",
+   "last_declared": "2026-12-07",
+   "runs": 5,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "black-chiffon",
+   "name": "Black Chiffon",
+   "last_declared": "2026-12-07",
+   "runs": 4,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "birkacre-brow",
+   "name": "Birkacre Brow",
+   "last_declared": "2026-12-07",
+   "runs": 6,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "billable-grant",
+   "name": "Billable Grant",
+   "last_declared": "2026-12-07",
+   "runs": 26,
+   "wins": 3,
+   "status": "has_history"
+  },
+  {
+   "slug": "big-jon",
+   "name": "Big Jon",
+   "last_declared": "2026-12-07",
+   "runs": 4,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "bet-you-cant",
+   "name": "Bet You Can't",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "bennyworth",
+   "name": "Bennyworth",
+   "last_declared": "2026-12-07",
+   "runs": 14,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "benefit-ben",
+   "name": "Benefit Ben",
+   "last_declared": "2026-12-07",
+   "runs": 17,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "beaumadier",
+   "name": "Beaumadier",
+   "last_declared": "2026-12-07",
+   "runs": 46,
+   "wins": 6,
+   "status": "has_history"
+  },
+  {
+   "slug": "battle-hymn",
+   "name": "Battle Hymn",
+   "last_declared": "2026-12-07",
+   "runs": 4,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "bath-taverness",
+   "name": "Bath Taverness",
+   "last_declared": "2026-12-07",
+   "runs": 6,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "barton-pass",
+   "name": "Barton Pass",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "barrakilla-vage",
+   "name": "Barrakilla Vage",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "baron-wagstaff",
+   "name": "Baron Wagstaff",
+   "last_declared": "2026-12-07",
+   "runs": 7,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "ballydine-boy",
+   "name": "Ballydine Boy",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "aye-over-tee",
+   "name": "Aye Over Tee",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "aurora-majesty",
+   "name": "Aurora Majesty",
+   "last_declared": "2026-12-07",
+   "runs": 14,
+   "wins": 4,
+   "status": "has_history"
+  },
+  {
+   "slug": "au-point",
+   "name": "Au Point",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "atina-superiore",
+   "name": "Atina Superiore",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "atherstone-warrior",
+   "name": "Atherstone Warrior",
+   "last_declared": "2026-12-07",
+   "runs": 12,
+   "wins": 3,
+   "status": "has_history"
+  },
+  {
+   "slug": "astral-mist",
+   "name": "Astral Mist",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "arouse",
+   "name": "Arouse",
+   "last_declared": "2026-12-07",
+   "runs": 5,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "arkenforce",
+   "name": "Arkenforce",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "argentum",
+   "name": "Argentum",
+   "last_declared": "2026-12-07",
+   "runs": 17,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "another-sky",
+   "name": "Another Sky",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "angelcatcher",
+   "name": "Angelcatcher",
+   "last_declared": "2026-12-07",
+   "runs": 1,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "aneirins-sword",
+   "name": "Aneirin's Sword",
+   "last_declared": "2026-12-07",
+   "runs": 16,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "anamanda",
+   "name": "Anamanda",
+   "last_declared": "2026-12-07",
+   "runs": 17,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "amrum",
+   "name": "Amrum",
+   "last_declared": "2026-12-07",
+   "runs": 8,
+   "wins": 1,
+   "status": "has_history"
+  },
+  {
+   "slug": "aminaty",
+   "name": "Aminaty",
+   "last_declared": "2026-12-07",
+   "runs": 4,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "ambience",
+   "name": "Ambience",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "amada-mila",
+   "name": "Amada Mila",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "no_record"
+  },
+  {
+   "slug": "alice-rocks",
+   "name": "Alice Rocks",
+   "last_declared": "2026-12-07",
+   "runs": 3,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "alfa-kellenic",
+   "name": "Alfa Kellenic",
+   "last_declared": "2026-12-07",
+   "runs": 14,
+   "wins": 6,
+   "status": "has_history"
+  },
+  {
+   "slug": "aleppo-pepper",
+   "name": "Aleppo Pepper",
+   "last_declared": "2026-12-07",
+   "runs": 7,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "albertilini",
+   "name": "Albertilini",
+   "last_declared": "2026-12-07",
+   "runs": 0,
+   "wins": 0,
+   "status": "debut"
+  },
+  {
+   "slug": "agnes-hathaway",
+   "name": "Agnes Hathaway",
+   "last_declared": "2026-12-07",
+   "runs": 5,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "agent-argylle",
+   "name": "Agent Argylle",
+   "last_declared": "2026-12-07",
+   "runs": 4,
+   "wins": 0,
+   "status": "has_history"
+  },
+  {
+   "slug": "affettuoso",
+   "name": "Affettuoso",
+   "last_declared": "2026-12-07",
+   "runs": 6,
+   "wins": 2,
+   "status": "has_history"
+  },
+  {
+   "slug": "acclamique",
+   "name": "Acclamique",
+   "last_declared": "2026-12-07",
+   "runs": 2,
+   "wins": 0,
+   "status": "has_history"
+  },
   {
    "slug": "zephyrus-power",
    "name": "Zephyrus Power",
@@ -4933,14 +7453,6 @@
    "status": "has_history"
   },
   {
-   "slug": "eagle-storm",
-   "name": "Eagle Storm",
-   "last_declared": "2026-12-05",
-   "runs": 5,
-   "wins": 2,
-   "status": "has_history"
-  },
-  {
    "slug": "dubhain",
    "name": "Dubhain",
    "last_declared": "2026-12-05",
@@ -6429,14 +8941,6 @@
    "status": "has_history"
   },
   {
-   "slug": "sorted",
-   "name": "Sorted",
-   "last_declared": "2026-12-04",
-   "runs": 8,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "sonic-invader",
    "name": "Sonic Invader",
    "last_declared": "2026-12-04",
@@ -7315,14 +9819,6 @@
    "runs": 0,
    "wins": 0,
    "status": "no_record"
-  },
-  {
-   "slug": "magna-moon",
-   "name": "Magna Moon",
-   "last_declared": "2026-12-04",
-   "runs": 0,
-   "wins": 0,
-   "status": "debut"
   },
   {
    "slug": "magna-gee-gee",
@@ -8650,14 +11146,6 @@
    "last_declared": "2026-12-04",
    "runs": 46,
    "wins": 6,
-   "status": "has_history"
-  },
-  {
-   "slug": "beaumadier",
-   "name": "Beaumadier",
-   "last_declared": "2026-12-04",
-   "runs": 45,
-   "wins": 5,
    "status": "has_history"
   },
   {
@@ -10029,14 +12517,6 @@
    "status": "has_history"
   },
   {
-   "slug": "my-mate-mackley",
-   "name": "My Mate Mackley",
-   "last_declared": "2026-12-03",
-   "runs": 18,
-   "wins": 4,
-   "status": "has_history"
-  },
-  {
    "slug": "my-good-pal",
    "name": "My Good Pal",
    "last_declared": "2026-12-03",
@@ -11301,14 +13781,6 @@
    "status": "has_history"
   },
   {
-   "slug": "dapper-guest",
-   "name": "Dapper Guest",
-   "last_declared": "2026-12-03",
-   "runs": 28,
-   "wins": 5,
-   "status": "has_history"
-  },
-  {
    "slug": "cub-fox",
    "name": "Cub Fox",
    "last_declared": "2026-12-03",
@@ -12449,14 +14921,6 @@
    "name": "Striking Midnight",
    "last_declared": "2026-12-02",
    "runs": 2,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "stock-market",
-   "name": "Stock Market",
-   "last_declared": "2026-12-02",
-   "runs": 12,
    "wins": 0,
    "status": "has_history"
   },
@@ -15613,14 +18077,6 @@
    "status": "has_history"
   },
   {
-   "slug": "sibling-rivelry",
-   "name": "Sibling Rivelry",
-   "last_declared": "2026-12-01",
-   "runs": 13,
-   "wins": 5,
-   "status": "has_history"
-  },
-  {
    "slug": "shellyandback",
    "name": "Shellyandback",
    "last_declared": "2026-12-01",
@@ -17029,14 +19485,6 @@
    "status": "has_history"
   },
   {
-   "slug": "goldsmith-avenue",
-   "name": "Goldsmith Avenue",
-   "last_declared": "2026-12-01",
-   "runs": 0,
-   "wins": 0,
-   "status": "debut"
-  },
-  {
    "slug": "glimmer",
    "name": "Glimmer",
    "last_declared": "2026-12-01",
@@ -18045,14 +20493,6 @@
    "status": "has_history"
   },
   {
-   "slug": "wild-act",
-   "name": "Wild Act",
-   "last_declared": "2026-11-30",
-   "runs": 6,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "wherearethejudges",
    "name": "Wherearethejudges",
    "last_declared": "2026-11-30",
@@ -18091,22 +20531,6 @@
    "runs": 0,
    "wins": 0,
    "status": "debut"
-  },
-  {
-   "slug": "velvet-vulcan",
-   "name": "Velvet Vulcan",
-   "last_declared": "2026-11-30",
-   "runs": 27,
-   "wins": 2,
-   "status": "has_history"
-  },
-  {
-   "slug": "veer",
-   "name": "Veer",
-   "last_declared": "2026-11-30",
-   "runs": 9,
-   "wins": 0,
-   "status": "has_history"
   },
   {
    "slug": "usaylah",
@@ -18525,14 +20949,6 @@
    "status": "has_history"
   },
   {
-   "slug": "seanchai",
-   "name": "Seanchai",
-   "last_declared": "2026-11-30",
-   "runs": 0,
-   "wins": 0,
-   "status": "no_record"
-  },
-  {
    "slug": "sea-thrift",
    "name": "Sea Thrift",
    "last_declared": "2026-11-30",
@@ -18626,14 +21042,6 @@
    "last_declared": "2026-11-30",
    "runs": 18,
    "wins": 1,
-   "status": "has_history"
-  },
-  {
-   "slug": "reliance-kid",
-   "name": "Reliance Kid",
-   "last_declared": "2026-11-30",
-   "runs": 6,
-   "wins": 0,
    "status": "has_history"
   },
   {
@@ -18957,14 +21365,6 @@
    "status": "has_history"
   },
   {
-   "slug": "monochromix",
-   "name": "Monochromix",
-   "last_declared": "2026-11-30",
-   "runs": 19,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "moab",
    "name": "Moab",
    "last_declared": "2026-11-30",
@@ -19033,14 +21433,6 @@
    "name": "Milano Lady",
    "last_declared": "2026-11-30",
    "runs": 1,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "midnight-moonshine",
-   "name": "Midnight Moonshine",
-   "last_declared": "2026-11-30",
-   "runs": 10,
    "wins": 0,
    "status": "has_history"
   },
@@ -19125,14 +21517,6 @@
    "status": "has_history"
   },
   {
-   "slug": "marveling",
-   "name": "Marveling",
-   "last_declared": "2026-11-30",
-   "runs": 8,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "martins-denuo",
    "name": "Martin's Denuo",
    "last_declared": "2026-11-30",
@@ -19205,14 +21589,6 @@
    "status": "has_history"
   },
   {
-   "slug": "lunar-contact",
-   "name": "Lunar Contact",
-   "last_declared": "2026-11-30",
-   "runs": 16,
-   "wins": 3,
-   "status": "has_history"
-  },
-  {
    "slug": "louie-the-legend",
    "name": "Louie The Legend",
    "last_declared": "2026-11-30",
@@ -19258,14 +21634,6 @@
    "last_declared": "2026-11-30",
    "runs": 35,
    "wins": 4,
-   "status": "has_history"
-  },
-  {
-   "slug": "le-coup-denvoi",
-   "name": "Le Coup d'Envoi",
-   "last_declared": "2026-11-30",
-   "runs": 1,
-   "wins": 0,
    "status": "has_history"
   },
   {
@@ -19357,27 +21725,11 @@
    "status": "has_history"
   },
   {
-   "slug": "kinbara-firstdraft",
-   "name": "Kinbara Firstdraft",
-   "last_declared": "2026-11-30",
-   "runs": 26,
-   "wins": 2,
-   "status": "has_history"
-  },
-  {
    "slug": "katalyst",
    "name": "Katalyst",
    "last_declared": "2026-11-30",
    "runs": 17,
    "wins": 1,
-   "status": "has_history"
-  },
-  {
-   "slug": "karma-de-cotte",
-   "name": "Karma de Cotte",
-   "last_declared": "2026-11-30",
-   "runs": 5,
-   "wins": 0,
    "status": "has_history"
   },
   {
@@ -19402,30 +21754,6 @@
    "last_declared": "2026-11-30",
    "runs": 6,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "junior-des-mottes",
-   "name": "Junior des Mottes",
-   "last_declared": "2026-11-30",
-   "runs": 15,
-   "wins": 2,
-   "status": "has_history"
-  },
-  {
-   "slug": "jonquilla",
-   "name": "Jonquilla",
-   "last_declared": "2026-11-30",
-   "runs": 2,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "jo-arengeot-bey-aa",
-   "name": "Jo Arengeot Bey Aa",
-   "last_declared": "2026-11-30",
-   "runs": 17,
-   "wins": 1,
    "status": "has_history"
   },
   {
@@ -19603,22 +21931,6 @@
    "runs": 0,
    "wins": 0,
    "status": "debut"
-  },
-  {
-   "slug": "half-track",
-   "name": "Half Track",
-   "last_declared": "2026-11-30",
-   "runs": 20,
-   "wins": 1,
-   "status": "has_history"
-  },
-  {
-   "slug": "hackley-bay",
-   "name": "Hackley Bay",
-   "last_declared": "2026-11-30",
-   "runs": 2,
-   "wins": 0,
-   "status": "has_history"
   },
   {
    "slug": "gustav-graves",
@@ -19810,14 +22122,6 @@
    "last_declared": "2026-11-30",
    "runs": 52,
    "wins": 6,
-   "status": "has_history"
-  },
-  {
-   "slug": "effortless",
-   "name": "Effortless",
-   "last_declared": "2026-11-30",
-   "runs": 2,
-   "wins": 0,
    "status": "has_history"
   },
   {
@@ -20117,14 +22421,6 @@
    "status": "has_history"
   },
   {
-   "slug": "burning-it-up",
-   "name": "Burning It Up",
-   "last_declared": "2026-11-30",
-   "runs": 11,
-   "wins": 1,
-   "status": "has_history"
-  },
-  {
    "slug": "brecharnon",
    "name": "Brecharnon",
    "last_declared": "2026-11-30",
@@ -20133,27 +22429,11 @@
    "status": "has_history"
   },
   {
-   "slug": "bray-dale",
-   "name": "Bray Dale",
-   "last_declared": "2026-11-30",
-   "runs": 14,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "borderline-madness",
    "name": "Borderline Madness",
    "last_declared": "2026-11-30",
    "runs": 19,
    "wins": 3,
-   "status": "has_history"
-  },
-  {
-   "slug": "blazing-echo",
-   "name": "Blazing Echo",
-   "last_declared": "2026-11-30",
-   "runs": 4,
-   "wins": 0,
    "status": "has_history"
   },
   {
@@ -20193,14 +22473,6 @@
    "name": "Bintnaseefa",
    "last_declared": "2026-11-30",
    "runs": 2,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "big-jon",
-   "name": "Big Jon",
-   "last_declared": "2026-11-30",
-   "runs": 3,
    "wins": 0,
    "status": "has_history"
   },
@@ -20410,14 +22682,6 @@
    "last_declared": "2026-11-30",
    "runs": 1,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "affettuoso",
-   "name": "Affettuoso",
-   "last_declared": "2026-11-30",
-   "runs": 5,
-   "wins": 1,
    "status": "has_history"
   },
   {
@@ -20647,14 +22911,6 @@
   {
    "slug": "the-other-man",
    "name": "The Other Man",
-   "last_declared": "2026-11-29",
-   "runs": 0,
-   "wins": 0,
-   "status": "debut"
-  },
-  {
-   "slug": "the-fate-of-ovilia",
-   "name": "The Fate of Ovilia",
    "last_declared": "2026-11-29",
    "runs": 0,
    "wins": 0,
@@ -21277,14 +23533,6 @@
    "status": "has_history"
   },
   {
-   "slug": "megatothemax",
-   "name": "Megatothemax",
-   "last_declared": "2026-11-29",
-   "runs": 3,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "megatak",
    "name": "Megatak",
    "last_declared": "2026-11-29",
@@ -21377,14 +23625,6 @@
    "name": "Loustic du Chatel",
    "last_declared": "2026-11-29",
    "runs": 4,
-   "wins": 1,
-   "status": "has_history"
-  },
-  {
-   "slug": "lord-roco",
-   "name": "Lord Roco",
-   "last_declared": "2026-11-29",
-   "runs": 16,
    "wins": 1,
    "status": "has_history"
   },
@@ -22653,14 +24893,6 @@
    "status": "has_history"
   },
   {
-   "slug": "twistthenightaway",
-   "name": "Twistthenightaway",
-   "last_declared": "2026-11-28",
-   "runs": 5,
-   "wins": 2,
-   "status": "has_history"
-  },
-  {
    "slug": "trojan-tale",
    "name": "Trojan Tale",
    "last_declared": "2026-11-28",
@@ -22810,14 +25042,6 @@
    "last_declared": "2026-11-28",
    "runs": 23,
    "wins": 5,
-   "status": "has_history"
-  },
-  {
-   "slug": "the-flaggy-shore",
-   "name": "The Flaggy Shore",
-   "last_declared": "2026-11-28",
-   "runs": 4,
-   "wins": 1,
    "status": "has_history"
   },
   {
@@ -23218,14 +25442,6 @@
    "last_declared": "2026-11-28",
    "runs": 5,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "red-hat-eagle",
-   "name": "Red Hat Eagle",
-   "last_declared": "2026-11-28",
-   "runs": 26,
-   "wins": 2,
    "status": "has_history"
   },
   {
@@ -25221,14 +27437,6 @@
    "status": "has_history"
   },
   {
-   "slug": "deira-mile",
-   "name": "Deira Mile",
-   "last_declared": "2026-11-28",
-   "runs": 9,
-   "wins": 1,
-   "status": "has_history"
-  },
-  {
    "slug": "deferred-interest",
    "name": "Deferred Interest",
    "last_declared": "2026-11-28",
@@ -26211,14 +28419,6 @@
    "runs": 0,
    "wins": 0,
    "status": "debut"
-  },
-  {
-   "slug": "sunshine-and-roses",
-   "name": "Sunshine And Roses",
-   "last_declared": "2026-11-27",
-   "runs": 18,
-   "wins": 1,
-   "status": "has_history"
   },
   {
    "slug": "strong-leader",
@@ -27773,14 +29973,6 @@
    "status": "debut"
   },
   {
-   "slug": "evenwood-sonofagun",
-   "name": "Evenwood Sonofagun",
-   "last_declared": "2026-11-27",
-   "runs": 39,
-   "wins": 2,
-   "status": "has_history"
-  },
-  {
    "slug": "evara",
    "name": "Evara",
    "last_declared": "2026-11-27",
@@ -28557,14 +30749,6 @@
    "status": "has_history"
   },
   {
-   "slug": "thinthread",
-   "name": "Thinthread",
-   "last_declared": "2026-11-26",
-   "runs": 5,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "theybouncewell",
    "name": "Theybouncewell",
    "last_declared": "2026-11-26",
@@ -28749,14 +30933,6 @@
    "status": "has_history"
   },
   {
-   "slug": "solid-bond",
-   "name": "Solid Bond",
-   "last_declared": "2026-11-26",
-   "runs": 17,
-   "wins": 1,
-   "status": "has_history"
-  },
-  {
    "slug": "society-charm",
    "name": "Society Charm",
    "last_declared": "2026-11-26",
@@ -28778,14 +30954,6 @@
    "last_declared": "2026-11-26",
    "runs": 32,
    "wins": 4,
-   "status": "has_history"
-  },
-  {
-   "slug": "sir-rodneyredblood",
-   "name": "Sir Rodneyredblood",
-   "last_declared": "2026-11-26",
-   "runs": 94,
-   "wins": 15,
    "status": "has_history"
   },
   {
@@ -29266,14 +31434,6 @@
    "last_declared": "2026-11-26",
    "runs": 7,
    "wins": 1,
-   "status": "has_history"
-  },
-  {
-   "slug": "nancefordshore",
-   "name": "Nancefordshore",
-   "last_declared": "2026-11-26",
-   "runs": 4,
-   "wins": 0,
    "status": "has_history"
   },
   {
@@ -30613,14 +32773,6 @@
    "status": "has_history"
   },
   {
-   "slug": "charlies-choice",
-   "name": "Charlie's Choice",
-   "last_declared": "2026-11-26",
-   "runs": 43,
-   "wins": 7,
-   "status": "has_history"
-  },
-  {
    "slug": "chanceitlucky",
    "name": "Chanceitlucky",
    "last_declared": "2026-11-26",
@@ -31469,14 +33621,6 @@
    "status": "debut"
   },
   {
-   "slug": "solarize",
-   "name": "Solarize",
-   "last_declared": "2026-11-25",
-   "runs": 9,
-   "wins": 4,
-   "status": "has_history"
-  },
-  {
    "slug": "solar-pass",
    "name": "Solar Pass",
    "last_declared": "2026-11-25",
@@ -32085,14 +34229,6 @@
    "status": "has_history"
   },
   {
-   "slug": "mr-ramoon",
-   "name": "Mr Ramoon",
-   "last_declared": "2026-11-25",
-   "runs": 3,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "moveonbuy",
    "name": "Moveonbuy",
    "last_declared": "2026-11-25",
@@ -32346,14 +34482,6 @@
    "last_declared": "2026-11-25",
    "runs": 5,
    "wins": 2,
-   "status": "has_history"
-  },
-  {
-   "slug": "lopefernza",
-   "name": "Lopefernza",
-   "last_declared": "2026-11-25",
-   "runs": 5,
-   "wins": 0,
    "status": "has_history"
   },
   {
@@ -32613,14 +34741,6 @@
    "status": "has_history"
   },
   {
-   "slug": "karakula-dancer",
-   "name": "Karakula Dancer",
-   "last_declared": "2026-11-25",
-   "runs": 20,
-   "wins": 3,
-   "status": "has_history"
-  },
-  {
    "slug": "kaikoura",
    "name": "Kaikoura",
    "last_declared": "2026-11-25",
@@ -32715,14 +34835,6 @@
    "runs": 0,
    "wins": 0,
    "status": "debut"
-  },
-  {
-   "slug": "jahami",
-   "name": "Jahami",
-   "last_declared": "2026-11-25",
-   "runs": 3,
-   "wins": 1,
-   "status": "has_history"
   },
   {
    "slug": "jacenry",
@@ -33053,14 +35165,6 @@
    "status": "has_history"
   },
   {
-   "slug": "getaway-master",
-   "name": "Getaway Master",
-   "last_declared": "2026-11-25",
-   "runs": 27,
-   "wins": 1,
-   "status": "has_history"
-  },
-  {
    "slug": "geo",
    "name": "Geo",
    "last_declared": "2026-11-25",
@@ -33091,14 +35195,6 @@
    "runs": 12,
    "wins": 0,
    "status": "has_history"
-  },
-  {
-   "slug": "garden-maze",
-   "name": "Garden Maze",
-   "last_declared": "2026-11-25",
-   "runs": 0,
-   "wins": 0,
-   "status": "debut"
   },
   {
    "slug": "ganthorpe",
@@ -33765,14 +35861,6 @@
    "status": "has_history"
   },
   {
-   "slug": "bet-you-cant",
-   "name": "Bet You Can't",
-   "last_declared": "2026-11-25",
-   "runs": 0,
-   "wins": 0,
-   "status": "debut"
-  },
-  {
    "slug": "besieged",
    "name": "Besieged",
    "last_declared": "2026-11-25",
@@ -33829,14 +35917,6 @@
    "status": "has_history"
   },
   {
-   "slug": "atina-superiore",
-   "name": "Atina Superiore",
-   "last_declared": "2026-11-25",
-   "runs": 0,
-   "wins": 0,
-   "status": "debut"
-  },
-  {
    "slug": "assessment",
    "name": "Assessment",
    "last_declared": "2026-11-25",
@@ -33858,14 +35938,6 @@
    "last_declared": "2026-11-25",
    "runs": 6,
    "wins": 2,
-   "status": "has_history"
-  },
-  {
-   "slug": "arkenforce",
-   "name": "Arkenforce",
-   "last_declared": "2026-11-25",
-   "runs": 2,
-   "wins": 0,
    "status": "has_history"
   },
   {
@@ -33899,14 +35971,6 @@
    "runs": 0,
    "wins": 0,
    "status": "no_record"
-  },
-  {
-   "slug": "angelcatcher",
-   "name": "Angelcatcher",
-   "last_declared": "2026-11-25",
-   "runs": 1,
-   "wins": 0,
-   "status": "has_history"
   },
   {
    "slug": "angel-of-heaven",
@@ -33994,14 +36058,6 @@
    "last_declared": "2026-11-25",
    "runs": 10,
    "wins": 1,
-   "status": "has_history"
-  },
-  {
-   "slug": "acclamique",
-   "name": "Acclamique",
-   "last_declared": "2026-11-25",
-   "runs": 1,
-   "wins": 0,
    "status": "has_history"
   },
   {
@@ -34173,14 +36229,6 @@
    "status": "has_history"
   },
   {
-   "slug": "venturing",
-   "name": "Venturing",
-   "last_declared": "2026-11-24",
-   "runs": 6,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "valentine-boy",
    "name": "Valentine Boy",
    "last_declared": "2026-11-24",
@@ -34297,14 +36345,6 @@
    "name": "Top Scholar",
    "last_declared": "2026-11-24",
    "runs": 1,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "tobi-kanobee",
-   "name": "Tobi Kanobee",
-   "last_declared": "2026-11-24",
-   "runs": 6,
    "wins": 0,
    "status": "has_history"
   },
@@ -34525,14 +36565,6 @@
    "status": "has_history"
   },
   {
-   "slug": "silent-strike",
-   "name": "Silent Strike",
-   "last_declared": "2026-11-24",
-   "runs": 6,
-   "wins": 1,
-   "status": "has_history"
-  },
-  {
    "slug": "shuil-solas",
    "name": "Shuil Solas",
    "last_declared": "2026-11-24",
@@ -34693,14 +36725,6 @@
    "status": "has_history"
   },
   {
-   "slug": "riseandcall",
-   "name": "Riseandcall",
-   "last_declared": "2026-11-24",
-   "runs": 3,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "riptide",
    "name": "Riptide",
    "last_declared": "2026-11-24",
@@ -34797,14 +36821,6 @@
    "status": "has_history"
   },
   {
-   "slug": "queue-dos",
-   "name": "Queue Dos",
-   "last_declared": "2026-11-24",
-   "runs": 28,
-   "wins": 4,
-   "status": "has_history"
-  },
-  {
    "slug": "queen-tamara",
    "name": "Queen Tamara",
    "last_declared": "2026-11-24",
@@ -34825,14 +36841,6 @@
    "name": "Quebella",
    "last_declared": "2026-11-24",
    "runs": 10,
-   "wins": 1,
-   "status": "has_history"
-  },
-  {
-   "slug": "prosewriter",
-   "name": "Prosewriter",
-   "last_declared": "2026-11-24",
-   "runs": 1,
    "wins": 1,
    "status": "has_history"
   },
@@ -34882,14 +36890,6 @@
    "last_declared": "2026-11-24",
    "runs": 10,
    "wins": 1,
-   "status": "has_history"
-  },
-  {
-   "slug": "perola",
-   "name": "Perola",
-   "last_declared": "2026-11-24",
-   "runs": 5,
-   "wins": 0,
    "status": "has_history"
   },
   {
@@ -35035,14 +37035,6 @@
    "runs": 0,
    "wins": 0,
    "status": "debut"
-  },
-  {
-   "slug": "naval-cop",
-   "name": "Naval Cop",
-   "last_declared": "2026-11-24",
-   "runs": 7,
-   "wins": 1,
-   "status": "has_history"
   },
   {
    "slug": "national-pride",
@@ -35506,14 +37498,6 @@
    "last_declared": "2026-11-24",
    "runs": 62,
    "wins": 7,
-   "status": "has_history"
-  },
-  {
-   "slug": "lahina-bay",
-   "name": "Lahina Bay",
-   "last_declared": "2026-11-24",
-   "runs": 52,
-   "wins": 6,
    "status": "has_history"
   },
   {
@@ -36125,14 +38109,6 @@
    "status": "has_history"
   },
   {
-   "slug": "far-far-out",
-   "name": "Far Far Out",
-   "last_declared": "2026-11-24",
-   "runs": 8,
-   "wins": 1,
-   "status": "has_history"
-  },
-  {
    "slug": "fancymeetinguhere",
    "name": "Fancymeetinguhere",
    "last_declared": "2026-11-24",
@@ -36221,14 +38197,6 @@
    "status": "has_history"
   },
   {
-   "slug": "du-val",
-   "name": "Du Val",
-   "last_declared": "2026-11-24",
-   "runs": 0,
-   "wins": 0,
-   "status": "debut"
-  },
-  {
    "slug": "dromana-mist",
    "name": "Dromana Mist",
    "last_declared": "2026-11-24",
@@ -36282,14 +38250,6 @@
    "last_declared": "2026-11-24",
    "runs": 12,
    "wins": 2,
-   "status": "has_history"
-  },
-  {
-   "slug": "desert-falcon",
-   "name": "Desert Falcon",
-   "last_declared": "2026-11-24",
-   "runs": 22,
-   "wins": 6,
    "status": "has_history"
   },
   {
@@ -36477,14 +38437,6 @@
    "status": "has_history"
   },
   {
-   "slug": "cheap-sandwiches",
-   "name": "Cheap Sandwiches",
-   "last_declared": "2026-11-24",
-   "runs": 5,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "chantelle",
    "name": "Chantelle",
    "last_declared": "2026-11-24",
@@ -36589,14 +38541,6 @@
    "status": "has_history"
   },
   {
-   "slug": "bennyworth",
-   "name": "Bennyworth",
-   "last_declared": "2026-11-24",
-   "runs": 13,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "bells-of-ufford",
    "name": "Bells of Ufford",
    "last_declared": "2026-11-24",
@@ -36618,14 +38562,6 @@
    "last_declared": "2026-11-24",
    "runs": 45,
    "wins": 2,
-   "status": "has_history"
-  },
-  {
-   "slug": "bath-taverness",
-   "name": "Bath Taverness",
-   "last_declared": "2026-11-24",
-   "runs": 6,
-   "wins": 1,
    "status": "has_history"
   },
   {
@@ -36762,14 +38698,6 @@
    "last_declared": "2026-11-24",
    "runs": 2,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "alfa-kellenic",
-   "name": "Alfa Kellenic",
-   "last_declared": "2026-11-24",
-   "runs": 13,
-   "wins": 6,
    "status": "has_history"
   },
   {
@@ -36978,14 +38906,6 @@
    "last_declared": "2026-11-23",
    "runs": 5,
    "wins": 2,
-   "status": "has_history"
-  },
-  {
-   "slug": "the-watcher",
-   "name": "The Watcher",
-   "last_declared": "2026-11-23",
-   "runs": 2,
-   "wins": 1,
    "status": "has_history"
   },
   {
@@ -37589,14 +39509,6 @@
    "status": "has_history"
   },
   {
-   "slug": "mysteriosa",
-   "name": "Mysteriosa",
-   "last_declared": "2026-11-23",
-   "runs": 3,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "my-mate-aj",
    "name": "My Mate Aj",
    "last_declared": "2026-11-23",
@@ -37810,14 +39722,6 @@
    "last_declared": "2026-11-23",
    "runs": 34,
    "wins": 5,
-   "status": "has_history"
-  },
-  {
-   "slug": "lady-showtime",
-   "name": "Lady Showtime",
-   "last_declared": "2026-11-23",
-   "runs": 7,
-   "wins": 0,
    "status": "has_history"
   },
   {
@@ -38269,32 +40173,8 @@
    "status": "has_history"
   },
   {
-   "slug": "girl-from-havana",
-   "name": "Girl From Havana",
-   "last_declared": "2026-11-23",
-   "runs": 0,
-   "wins": 0,
-   "status": "debut"
-  },
-  {
-   "slug": "giorgio-m",
-   "name": "Giorgio M",
-   "last_declared": "2026-11-23",
-   "runs": 29,
-   "wins": 5,
-   "status": "has_history"
-  },
-  {
    "slug": "ghost-face",
    "name": "Ghost Face",
-   "last_declared": "2026-11-23",
-   "runs": 0,
-   "wins": 0,
-   "status": "debut"
-  },
-  {
-   "slug": "georges-maze",
-   "name": "George's Maze",
    "last_declared": "2026-11-23",
    "runs": 0,
    "wins": 0,
@@ -38354,14 +40234,6 @@
    "last_declared": "2026-11-23",
    "runs": 7,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "follow-your-heart",
-   "name": "Follow Your Heart",
-   "last_declared": "2026-11-23",
-   "runs": 60,
-   "wins": 11,
    "status": "has_history"
   },
   {
@@ -38690,14 +40562,6 @@
    "last_declared": "2026-11-23",
    "runs": 4,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "city-cyclone",
-   "name": "City Cyclone",
-   "last_declared": "2026-11-23",
-   "runs": 38,
-   "wins": 7,
    "status": "has_history"
   },
   {
@@ -39277,14 +41141,6 @@
    "status": "has_history"
   },
   {
-   "slug": "this-farh",
-   "name": "This Farh",
-   "last_declared": "2026-11-22",
-   "runs": 25,
-   "wins": 4,
-   "status": "has_history"
-  },
-  {
    "slug": "the-short-go",
    "name": "The Short Go",
    "last_declared": "2026-11-22",
@@ -39474,14 +41330,6 @@
    "last_declared": "2026-11-22",
    "runs": 7,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "solar-system",
-   "name": "Solar System",
-   "last_declared": "2026-11-22",
-   "runs": 17,
-   "wins": 4,
    "status": "has_history"
   },
   {
@@ -40765,14 +42613,6 @@
    "status": "debut"
   },
   {
-   "slug": "francesi",
-   "name": "Francesi",
-   "last_declared": "2026-11-22",
-   "runs": 54,
-   "wins": 5,
-   "status": "has_history"
-  },
-  {
    "slug": "fr-gilligansvoyge",
    "name": "Fr Gilligansvoyge",
    "last_declared": "2026-11-22",
@@ -41041,14 +42881,6 @@
    "name": "Cixi",
    "last_declared": "2026-11-22",
    "runs": 8,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "cinq-coins",
-   "name": "Cinq Coins",
-   "last_declared": "2026-11-22",
-   "runs": 2,
    "wins": 0,
    "status": "has_history"
   },
@@ -41989,14 +43821,6 @@
    "status": "has_history"
   },
   {
-   "slug": "seven-questions",
-   "name": "Seven Questions",
-   "last_declared": "2026-11-21",
-   "runs": 28,
-   "wins": 5,
-   "status": "has_history"
-  },
-  {
    "slug": "serious-chat",
    "name": "Serious Chat",
    "last_declared": "2026-11-21",
@@ -42109,14 +43933,6 @@
    "status": "debut"
   },
   {
-   "slug": "rogue-desire",
-   "name": "Rogue Desire",
-   "last_declared": "2026-11-21",
-   "runs": 7,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "rockymountainbleu",
    "name": "Rockymountainbleu",
    "last_declared": "2026-11-21",
@@ -42210,14 +44026,6 @@
    "last_declared": "2026-11-21",
    "runs": 3,
    "wins": 2,
-   "status": "has_history"
-  },
-  {
-   "slug": "raintown",
-   "name": "Raintown",
-   "last_declared": "2026-11-21",
-   "runs": 47,
-   "wins": 9,
    "status": "has_history"
   },
   {
@@ -42533,14 +44341,6 @@
    "status": "has_history"
   },
   {
-   "slug": "mooncoin",
-   "name": "Mooncoin",
-   "last_declared": "2026-11-21",
-   "runs": 3,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "moon-aura",
    "name": "Moon Aura",
    "last_declared": "2026-11-21",
@@ -42778,14 +44578,6 @@
    "last_declared": "2026-11-21",
    "runs": 25,
    "wins": 3,
-   "status": "has_history"
-  },
-  {
-   "slug": "letterston-lady",
-   "name": "Letterston Lady",
-   "last_declared": "2026-11-21",
-   "runs": 12,
-   "wins": 4,
    "status": "has_history"
   },
   {
@@ -43082,14 +44874,6 @@
    "last_declared": "2026-11-21",
    "runs": 31,
    "wins": 3,
-   "status": "has_history"
-  },
-  {
-   "slug": "jaccours",
-   "name": "Jaccours",
-   "last_declared": "2026-11-21",
-   "runs": 9,
-   "wins": 1,
    "status": "has_history"
   },
   {
@@ -44421,14 +46205,6 @@
    "status": "has_history"
   },
   {
-   "slug": "twilight-madness",
-   "name": "Twilight Madness",
-   "last_declared": "2026-11-20",
-   "runs": 54,
-   "wins": 9,
-   "status": "has_history"
-  },
-  {
    "slug": "tremolo",
    "name": "Tremolo",
    "last_declared": "2026-11-20",
@@ -44443,14 +46219,6 @@
    "runs": 1,
    "wins": 0,
    "status": "has_history"
-  },
-  {
-   "slug": "top-magneto",
-   "name": "Top Magneto",
-   "last_declared": "2026-11-20",
-   "runs": 0,
-   "wins": 0,
-   "status": "debut"
   },
   {
    "slug": "tommys-charm",
@@ -44797,14 +46565,6 @@
    "status": "has_history"
   },
   {
-   "slug": "scarletts-spell",
-   "name": "Scarlett's Spell",
-   "last_declared": "2026-11-20",
-   "runs": 2,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "saxonian",
    "name": "Saxonian",
    "last_declared": "2026-11-20",
@@ -45077,22 +46837,6 @@
    "status": "has_history"
   },
   {
-   "slug": "patriotik",
-   "name": "Patriotik",
-   "last_declared": "2026-11-20",
-   "runs": 15,
-   "wins": 2,
-   "status": "has_history"
-  },
-  {
-   "slug": "passerine",
-   "name": "Passerine",
-   "last_declared": "2026-11-20",
-   "runs": 6,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "passage-guenot",
    "name": "Passage Guenot",
    "last_declared": "2026-11-20",
@@ -45173,14 +46917,6 @@
    "status": "has_history"
   },
   {
-   "slug": "nordic-glory",
-   "name": "Nordic Glory",
-   "last_declared": "2026-11-20",
-   "runs": 66,
-   "wins": 9,
-   "status": "has_history"
-  },
-  {
    "slug": "noonetellsmenothin",
    "name": "Noonetellsmenothin",
    "last_declared": "2026-11-20",
@@ -45227,14 +46963,6 @@
    "runs": 9,
    "wins": 2,
    "status": "has_history"
-  },
-  {
-   "slug": "mybluesuedeshoes",
-   "name": "Mybluesuedeshoes",
-   "last_declared": "2026-11-20",
-   "runs": 0,
-   "wins": 0,
-   "status": "no_record"
   },
   {
    "slug": "my-amanah",
@@ -45353,14 +47081,6 @@
    "name": "Mickian Thomas",
    "last_declared": "2026-11-20",
    "runs": 4,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "mesolithic",
-   "name": "Mesolithic",
-   "last_declared": "2026-11-20",
-   "runs": 1,
    "wins": 0,
    "status": "has_history"
   },
@@ -45557,14 +47277,6 @@
    "status": "debut"
   },
   {
-   "slug": "largy-silver",
-   "name": "Largy Silver",
-   "last_declared": "2026-11-20",
-   "runs": 0,
-   "wins": 0,
-   "status": "no_record"
-  },
-  {
    "slug": "largy-go",
    "name": "Largy Go",
    "last_declared": "2026-11-20",
@@ -45691,14 +47403,6 @@
    "runs": 21,
    "wins": 3,
    "status": "has_history"
-  },
-  {
-   "slug": "justoneglance",
-   "name": "Justoneglance",
-   "last_declared": "2026-11-20",
-   "runs": 0,
-   "wins": 0,
-   "status": "debut"
   },
   {
    "slug": "justenzia",
@@ -45877,14 +47581,6 @@
    "status": "has_history"
   },
   {
-   "slug": "halfway-house-lad",
-   "name": "Halfway House Lad",
-   "last_declared": "2026-11-20",
-   "runs": 29,
-   "wins": 5,
-   "status": "has_history"
-  },
-  {
    "slug": "gwens-girl",
    "name": "Gwen's Girl",
    "last_declared": "2026-11-20",
@@ -46058,14 +47754,6 @@
    "last_declared": "2026-11-20",
    "runs": 3,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "esperti",
-   "name": "Esperti",
-   "last_declared": "2026-11-20",
-   "runs": 33,
-   "wins": 5,
    "status": "has_history"
   },
   {
@@ -46317,14 +48005,6 @@
    "status": "debut"
   },
   {
-   "slug": "catalistic",
-   "name": "Catalistic",
-   "last_declared": "2026-11-20",
-   "runs": 1,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "castilian-queen",
    "name": "Castilian Queen",
    "last_declared": "2026-11-20",
@@ -46411,14 +48091,6 @@
    "runs": 28,
    "wins": 3,
    "status": "has_history"
-  },
-  {
-   "slug": "blazing-force",
-   "name": "Blazing Force",
-   "last_declared": "2026-11-20",
-   "runs": 0,
-   "wins": 0,
-   "status": "no_record"
   },
   {
    "slug": "billey-shiftit",
@@ -46917,14 +48589,6 @@
    "status": "has_history"
   },
   {
-   "slug": "the-childe-of-hale",
-   "name": "The Childe of Hale",
-   "last_declared": "2026-11-19",
-   "runs": 14,
-   "wins": 2,
-   "status": "has_history"
-  },
-  {
    "slug": "the-boola-boss",
    "name": "The Boola Boss",
    "last_declared": "2026-11-19",
@@ -46997,14 +48661,6 @@
    "status": "debut"
   },
   {
-   "slug": "stansfield-dream",
-   "name": "Stansfield Dream",
-   "last_declared": "2026-11-19",
-   "runs": 2,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "st-gabriel",
    "name": "St Gabriel",
    "last_declared": "2026-11-19",
@@ -47050,14 +48706,6 @@
    "last_declared": "2026-11-19",
    "runs": 16,
    "wins": 2,
-   "status": "has_history"
-  },
-  {
-   "slug": "snaafy",
-   "name": "Snaafy",
-   "last_declared": "2026-11-19",
-   "runs": 17,
-   "wins": 1,
    "status": "has_history"
   },
   {
@@ -47205,14 +48853,6 @@
    "status": "debut"
   },
   {
-   "slug": "roman-spring",
-   "name": "Roman Spring",
-   "last_declared": "2026-11-19",
-   "runs": 50,
-   "wins": 6,
-   "status": "has_history"
-  },
-  {
    "slug": "rogue-imperial",
    "name": "Rogue Imperial",
    "last_declared": "2026-11-19",
@@ -47253,14 +48893,6 @@
    "status": "has_history"
   },
   {
-   "slug": "rajiba",
-   "name": "Rajiba",
-   "last_declared": "2026-11-19",
-   "runs": 5,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "quinlan",
    "name": "Quinlan",
    "last_declared": "2026-11-19",
@@ -47282,14 +48914,6 @@
    "last_declared": "2026-11-19",
    "runs": 2,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "presenting-doy",
-   "name": "Presenting Doy",
-   "last_declared": "2026-11-19",
-   "runs": 5,
-   "wins": 1,
    "status": "has_history"
   },
   {
@@ -47637,14 +49261,6 @@
    "status": "has_history"
   },
   {
-   "slug": "micks-spirit",
-   "name": "Mick's Spirit",
-   "last_declared": "2026-11-19",
-   "runs": 63,
-   "wins": 10,
-   "status": "has_history"
-  },
-  {
    "slug": "menez-are",
    "name": "Menez Are",
    "last_declared": "2026-11-19",
@@ -47722,14 +49338,6 @@
    "last_declared": "2026-11-19",
    "runs": 8,
    "wins": 4,
-   "status": "has_history"
-  },
-  {
-   "slug": "littlecote",
-   "name": "Littlecote",
-   "last_declared": "2026-11-19",
-   "runs": 7,
-   "wins": 1,
    "status": "has_history"
   },
   {
@@ -48285,14 +49893,6 @@
    "status": "no_record"
   },
   {
-   "slug": "farouche",
-   "name": "Farouche",
-   "last_declared": "2026-11-19",
-   "runs": 2,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "farnahoe-rebel",
    "name": "Farnahoe Rebel",
    "last_declared": "2026-11-19",
@@ -48546,14 +50146,6 @@
    "last_declared": "2026-11-19",
    "runs": 1,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "charmaine",
-   "name": "Charmaine",
-   "last_declared": "2026-11-19",
-   "runs": 17,
-   "wins": 4,
    "status": "has_history"
   },
   {
@@ -49117,14 +50709,6 @@
    "status": "has_history"
   },
   {
-   "slug": "storm-force-ten",
-   "name": "Storm Force Ten",
-   "last_declared": "2026-11-18",
-   "runs": 5,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "stooked",
    "name": "Stooked",
    "last_declared": "2026-11-18",
@@ -49306,14 +50890,6 @@
    "last_declared": "2026-11-18",
    "runs": 6,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "rob-roy-macgregor",
-   "name": "Rob Roy Macgregor",
-   "last_declared": "2026-11-18",
-   "runs": 17,
-   "wins": 1,
    "status": "has_history"
   },
   {
@@ -49573,14 +51149,6 @@
    "status": "has_history"
   },
   {
-   "slug": "one-more",
-   "name": "One More",
-   "last_declared": "2026-11-18",
-   "runs": 8,
-   "wins": 2,
-   "status": "has_history"
-  },
-  {
    "slug": "one-cool-county",
    "name": "One Cool County",
    "last_declared": "2026-11-18",
@@ -49605,35 +51173,11 @@
    "status": "has_history"
   },
   {
-   "slug": "nuptown-girl",
-   "name": "Nuptown Girl",
-   "last_declared": "2026-11-18",
-   "runs": 19,
-   "wins": 2,
-   "status": "has_history"
-  },
-  {
-   "slug": "no-walkover",
-   "name": "No Walkover",
-   "last_declared": "2026-11-18",
-   "runs": 1,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "nightbloom",
    "name": "Nightbloom",
    "last_declared": "2026-11-18",
    "runs": 3,
    "wins": 1,
-   "status": "has_history"
-  },
-  {
-   "slug": "neeps-and-tatties",
-   "name": "Neeps And Tatties",
-   "last_declared": "2026-11-18",
-   "runs": 6,
-   "wins": 0,
    "status": "has_history"
   },
   {
@@ -49753,14 +51297,6 @@
    "name": "Maestro Del Mar",
    "last_declared": "2026-11-18",
    "runs": 5,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "mac-j",
-   "name": "Mac J",
-   "last_declared": "2026-11-18",
-   "runs": 2,
    "wins": 0,
    "status": "has_history"
   },
@@ -50189,14 +51725,6 @@
    "status": "has_history"
   },
   {
-   "slug": "for-old-times-sake",
-   "name": "For Old Times Sake",
-   "last_declared": "2026-11-18",
-   "runs": 6,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "final-boss",
    "name": "Final Boss",
    "last_declared": "2026-11-18",
@@ -50269,14 +51797,6 @@
    "status": "has_history"
   },
   {
-   "slug": "el-dorado",
-   "name": "El Dorado",
-   "last_declared": "2026-11-18",
-   "runs": 2,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "ebts-guard",
    "name": "Ebt's Guard",
    "last_declared": "2026-11-18",
@@ -50338,14 +51858,6 @@
    "last_declared": "2026-11-18",
    "runs": 2,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "dr-shirocco",
-   "name": "Dr Shirocco",
-   "last_declared": "2026-11-18",
-   "runs": 45,
-   "wins": 4,
    "status": "has_history"
   },
   {
@@ -50653,14 +52165,6 @@
    "status": "has_history"
   },
   {
-   "slug": "blinded-by-grace",
-   "name": "Blinded By Grace",
-   "last_declared": "2026-11-18",
-   "runs": 2,
-   "wins": 1,
-   "status": "has_history"
-  },
-  {
    "slug": "blazing-saint",
    "name": "Blazing Saint",
    "last_declared": "2026-11-18",
@@ -50842,14 +52346,6 @@
    "last_declared": "2026-11-17",
    "runs": 31,
    "wins": 5,
-   "status": "has_history"
-  },
-  {
-   "slug": "urumita",
-   "name": "Urumita",
-   "last_declared": "2026-11-17",
-   "runs": 4,
-   "wins": 1,
    "status": "has_history"
   },
   {
@@ -51082,14 +52578,6 @@
    "last_declared": "2026-11-17",
    "runs": 2,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "rupert-the-prince",
-   "name": "Rupert The Prince",
-   "last_declared": "2026-11-17",
-   "runs": 16,
-   "wins": 3,
    "status": "has_history"
   },
   {
@@ -51429,14 +52917,6 @@
    "status": "has_history"
   },
   {
-   "slug": "lecanvey-lady",
-   "name": "Lecanvey Lady",
-   "last_declared": "2026-11-17",
-   "runs": 2,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "le-fabuleux-bucks",
    "name": "Le Fabuleux Buck's",
    "last_declared": "2026-11-17",
@@ -51605,14 +53085,6 @@
    "status": "has_history"
   },
   {
-   "slug": "hopeless-dancer",
-   "name": "Hopeless Dancer",
-   "last_declared": "2026-11-17",
-   "runs": 1,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "hoof-and-hustle",
    "name": "Hoof And Hustle",
    "last_declared": "2026-11-17",
@@ -51725,14 +53197,6 @@
    "status": "has_history"
   },
   {
-   "slug": "gili-island",
-   "name": "Gili Island",
-   "last_declared": "2026-11-17",
-   "runs": 4,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "get-out-of-my-way",
    "name": "Get Out of My Way",
    "last_declared": "2026-11-17",
@@ -51818,14 +53282,6 @@
    "last_declared": "2026-11-17",
    "runs": 7,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "fahidi",
-   "name": "Fahidi",
-   "last_declared": "2026-11-17",
-   "runs": 6,
-   "wins": 1,
    "status": "has_history"
   },
   {
@@ -52101,14 +53557,6 @@
    "status": "has_history"
   },
   {
-   "slug": "bohemond-antioch",
-   "name": "Bohemond Antioch",
-   "last_declared": "2026-11-17",
-   "runs": 5,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "blue-cascade",
    "name": "Blue Cascade",
    "last_declared": "2026-11-17",
@@ -52173,14 +53621,6 @@
    "status": "has_history"
   },
   {
-   "slug": "barrakilla-vage",
-   "name": "Barrakilla Vage",
-   "last_declared": "2026-11-17",
-   "runs": 3,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "baron-du-brizais",
    "name": "Baron du Brizais",
    "last_declared": "2026-11-17",
@@ -52193,14 +53633,6 @@
    "name": "Ballinaboola Hanna",
    "last_declared": "2026-11-17",
    "runs": 6,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "aye-over-tee",
-   "name": "Aye Over Tee",
-   "last_declared": "2026-11-17",
-   "runs": 2,
    "wins": 0,
    "status": "has_history"
   },
@@ -52453,14 +53885,6 @@
    "status": "has_history"
   },
   {
-   "slug": "romeo-guest",
-   "name": "Romeo Guest",
-   "last_declared": "2026-11-16",
-   "runs": 3,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "romance-spirit",
    "name": "Romance Spirit",
    "last_declared": "2026-11-16",
@@ -52565,14 +53989,6 @@
    "status": "has_history"
   },
   {
-   "slug": "mumayaz",
-   "name": "Mumayaz",
-   "last_declared": "2026-11-16",
-   "runs": 75,
-   "wins": 10,
-   "status": "has_history"
-  },
-  {
    "slug": "mickey-viking",
    "name": "Mickey Viking",
    "last_declared": "2026-11-16",
@@ -52642,14 +54058,6 @@
    "last_declared": "2026-11-16",
    "runs": 28,
    "wins": 3,
-   "status": "has_history"
-  },
-  {
-   "slug": "knebworth",
-   "name": "Knebworth",
-   "last_declared": "2026-11-16",
-   "runs": 40,
-   "wins": 8,
    "status": "has_history"
   },
   {
@@ -52797,14 +54205,6 @@
    "status": "has_history"
   },
   {
-   "slug": "go-go-girl",
-   "name": "Go Go Girl",
-   "last_declared": "2026-11-16",
-   "runs": 2,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "girl-of-gold",
    "name": "Girl of Gold",
    "last_declared": "2026-11-16",
@@ -52866,14 +54266,6 @@
    "last_declared": "2026-11-16",
    "runs": 10,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "el-bufalo",
-   "name": "El Bufalo",
-   "last_declared": "2026-11-16",
-   "runs": 21,
-   "wins": 3,
    "status": "has_history"
   },
   {
@@ -55413,14 +56805,6 @@
    "status": "has_history"
   },
   {
-   "slug": "jericoacoara",
-   "name": "Jericoacoara",
-   "last_declared": "2026-11-14",
-   "runs": 7,
-   "wins": 1,
-   "status": "has_history"
-  },
-  {
    "slug": "jems-lilly",
    "name": "Jem's Lilly",
    "last_declared": "2026-11-14",
@@ -56285,14 +57669,6 @@
    "status": "has_history"
   },
   {
-   "slug": "out-on-her-own",
-   "name": "Out On Her Own",
-   "last_declared": "2026-11-13",
-   "runs": 8,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "ocean-of-dreams",
    "name": "Ocean of Dreams",
    "last_declared": "2026-11-13",
@@ -56346,14 +57722,6 @@
    "last_declared": "2026-11-13",
    "runs": 13,
    "wins": 1,
-   "status": "has_history"
-  },
-  {
-   "slug": "madethempay",
-   "name": "Madethempay",
-   "last_declared": "2026-11-13",
-   "runs": 1,
-   "wins": 0,
    "status": "has_history"
   },
   {
@@ -56645,14 +58013,6 @@
    "status": "has_history"
   },
   {
-   "slug": "express-surprise",
-   "name": "Express Surprise",
-   "last_declared": "2026-11-13",
-   "runs": 14,
-   "wins": 2,
-   "status": "has_history"
-  },
-  {
    "slug": "expound",
    "name": "Expound",
    "last_declared": "2026-11-13",
@@ -56933,14 +58293,6 @@
    "status": "has_history"
   },
   {
-   "slug": "valenciaga",
-   "name": "Valenciaga",
-   "last_declared": "2026-11-12",
-   "runs": 1,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "vairue",
    "name": "Vairue",
    "last_declared": "2026-11-12",
@@ -57162,14 +58514,6 @@
    "last_declared": "2026-11-12",
    "runs": 1,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "reflection-of-you",
-   "name": "Reflection of You",
-   "last_declared": "2026-11-12",
-   "runs": 9,
-   "wins": 1,
    "status": "has_history"
   },
   {
@@ -57685,14 +59029,6 @@
    "status": "has_history"
   },
   {
-   "slug": "ballydine-boy",
-   "name": "Ballydine Boy",
-   "last_declared": "2026-11-12",
-   "runs": 2,
-   "wins": 1,
-   "status": "has_history"
-  },
-  {
    "slug": "aurea-fortuna",
    "name": "Aurea Fortuna",
    "last_declared": "2026-11-12",
@@ -57730,14 +59066,6 @@
    "last_declared": "2026-11-12",
    "runs": 26,
    "wins": 1,
-   "status": "has_history"
-  },
-  {
-   "slug": "zebra-star",
-   "name": "Zebra Star",
-   "last_declared": "2026-11-11",
-   "runs": 44,
-   "wins": 3,
    "status": "has_history"
   },
   {
@@ -58237,14 +59565,6 @@
    "status": "has_history"
   },
   {
-   "slug": "jem-in-em",
-   "name": "Jem In Em",
-   "last_declared": "2026-11-11",
-   "runs": 19,
-   "wins": 2,
-   "status": "has_history"
-  },
-  {
    "slug": "jade-fox",
    "name": "Jade Fox",
    "last_declared": "2026-11-11",
@@ -58330,14 +59650,6 @@
    "last_declared": "2026-11-11",
    "runs": 6,
    "wins": 2,
-   "status": "has_history"
-  },
-  {
-   "slug": "gone-with-the-tide",
-   "name": "Gone With The Tide",
-   "last_declared": "2026-11-11",
-   "runs": 9,
-   "wins": 0,
    "status": "has_history"
   },
   {
@@ -58505,14 +59817,6 @@
    "name": "Brewdog",
    "last_declared": "2026-11-11",
    "runs": 4,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "bracing-brook",
-   "name": "Bracing Brook",
-   "last_declared": "2026-11-11",
-   "runs": 2,
    "wins": 0,
    "status": "has_history"
   },
@@ -59573,14 +60877,6 @@
    "status": "has_history"
   },
   {
-   "slug": "myfavourite-friend",
-   "name": "Myfavourite Friend",
-   "last_declared": "2026-11-09",
-   "runs": 0,
-   "wins": 0,
-   "status": "no_record"
-  },
-  {
    "slug": "moorhead",
    "name": "Moorhead",
    "last_declared": "2026-11-09",
@@ -59693,14 +60989,6 @@
    "status": "has_history"
   },
   {
-   "slug": "kientzheim",
-   "name": "Kientzheim",
-   "last_declared": "2026-11-09",
-   "runs": 10,
-   "wins": 1,
-   "status": "has_history"
-  },
-  {
    "slug": "katoomba",
    "name": "Katoomba",
    "last_declared": "2026-11-09",
@@ -59746,14 +61034,6 @@
    "last_declared": "2026-11-09",
    "runs": 10,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "harmony-heights",
-   "name": "Harmony Heights",
-   "last_declared": "2026-11-09",
-   "runs": 5,
-   "wins": 1,
    "status": "has_history"
   },
   {
@@ -60229,14 +61509,6 @@
    "status": "has_history"
   },
   {
-   "slug": "slim-marvel",
-   "name": "Slim Marvel",
-   "last_declared": "2026-11-08",
-   "runs": 22,
-   "wins": 1,
-   "status": "has_history"
-  },
-  {
    "slug": "shellrunforbriggs",
    "name": "Shellrunforbriggs",
    "last_declared": "2026-11-08",
@@ -60258,14 +61530,6 @@
    "last_declared": "2026-11-08",
    "runs": 12,
    "wins": 3,
-   "status": "has_history"
-  },
-  {
-   "slug": "right-royal-rascal",
-   "name": "Right Royal Rascal",
-   "last_declared": "2026-11-08",
-   "runs": 2,
-   "wins": 0,
    "status": "has_history"
   },
   {
@@ -60291,14 +61555,6 @@
    "runs": 0,
    "wins": 0,
    "status": "debut"
-  },
-  {
-   "slug": "out-of-focus",
-   "name": "Out of Focus",
-   "last_declared": "2026-11-08",
-   "runs": 14,
-   "wins": 1,
-   "status": "has_history"
   },
   {
    "slug": "out-in-de-wild",
@@ -60389,14 +61645,6 @@
    "status": "has_history"
   },
   {
-   "slug": "mighty-rhythm",
-   "name": "Mighty Rhythm",
-   "last_declared": "2026-11-08",
-   "runs": 2,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "midweek-voices",
    "name": "Midweek Voices",
    "last_declared": "2026-11-08",
@@ -60427,14 +61675,6 @@
    "runs": 0,
    "wins": 0,
    "status": "no_record"
-  },
-  {
-   "slug": "litaque",
-   "name": "Litaque",
-   "last_declared": "2026-11-08",
-   "runs": 2,
-   "wins": 0,
-   "status": "has_history"
   },
   {
    "slug": "limerick-lass",
@@ -60525,22 +61765,6 @@
    "status": "has_history"
   },
   {
-   "slug": "karaka-de-thaix",
-   "name": "Karaka de Thaix",
-   "last_declared": "2026-11-08",
-   "runs": 0,
-   "wins": 0,
-   "status": "no_record"
-  },
-  {
-   "slug": "kappa-des-mottes",
-   "name": "Kappa des Mottes",
-   "last_declared": "2026-11-08",
-   "runs": 2,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "kalif-dairy",
    "name": "Kalif d'Airy",
    "last_declared": "2026-11-08",
@@ -60593,14 +61817,6 @@
    "name": "Irish Panther",
    "last_declared": "2026-11-08",
    "runs": 12,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "ink-black-heart",
-   "name": "Ink Black Heart",
-   "last_declared": "2026-11-08",
-   "runs": 2,
    "wins": 0,
    "status": "has_history"
   },
@@ -60674,14 +61890,6 @@
    "last_declared": "2026-11-08",
    "runs": 1,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "followango",
-   "name": "Followango",
-   "last_declared": "2026-11-08",
-   "runs": 17,
-   "wins": 2,
    "status": "has_history"
   },
   {
@@ -60987,14 +62195,6 @@
    "runs": 0,
    "wins": 0,
    "status": "debut"
-  },
-  {
-   "slug": "wearelongterm",
-   "name": "Wearelongterm",
-   "last_declared": "2026-11-07",
-   "runs": 20,
-   "wins": 1,
-   "status": "has_history"
   },
   {
    "slug": "wateen",
@@ -61645,14 +62845,6 @@
    "status": "has_history"
   },
   {
-   "slug": "new-bay-star",
-   "name": "New Bay Star",
-   "last_declared": "2026-11-07",
-   "runs": 12,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "nelouba",
    "name": "Nelouba",
    "last_declared": "2026-11-07",
@@ -61797,22 +62989,6 @@
    "status": "has_history"
   },
   {
-   "slug": "miss-arabella",
-   "name": "Miss Arabella",
-   "last_declared": "2026-11-07",
-   "runs": 8,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "minniemum",
-   "name": "Minniemum",
-   "last_declared": "2026-11-07",
-   "runs": 25,
-   "wins": 3,
-   "status": "has_history"
-  },
-  {
    "slug": "minella-post",
    "name": "Minella Post",
    "last_declared": "2026-11-07",
@@ -61906,14 +63082,6 @@
    "last_declared": "2026-11-07",
    "runs": 41,
    "wins": 6,
-   "status": "has_history"
-  },
-  {
-   "slug": "lester-mail",
-   "name": "Lester Mail",
-   "last_declared": "2026-11-07",
-   "runs": 7,
-   "wins": 1,
    "status": "has_history"
   },
   {
@@ -62093,14 +63261,6 @@
    "status": "has_history"
   },
   {
-   "slug": "junkyard-dog",
-   "name": "Junkyard Dog",
-   "last_declared": "2026-11-07",
-   "runs": 12,
-   "wins": 2,
-   "status": "has_history"
-  },
-  {
    "slug": "josh-the-boss",
    "name": "Josh The Boss",
    "last_declared": "2026-11-07",
@@ -62137,14 +63297,6 @@
    "name": "Jet Warrior",
    "last_declared": "2026-11-07",
    "runs": 13,
-   "wins": 2,
-   "status": "has_history"
-  },
-  {
-   "slug": "jel-pepper",
-   "name": "Jel Pepper",
-   "last_declared": "2026-11-07",
-   "runs": 11,
    "wins": 2,
    "status": "has_history"
   },
@@ -62581,14 +63733,6 @@
    "status": "has_history"
   },
   {
-   "slug": "cosmic-man",
-   "name": "Cosmic Man",
-   "last_declared": "2026-11-07",
-   "runs": 10,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "copacabana-sands",
    "name": "Copacabana Sands",
    "last_declared": "2026-11-07",
@@ -62765,14 +63909,6 @@
    "status": "has_history"
   },
   {
-   "slug": "brave-nation",
-   "name": "Brave Nation",
-   "last_declared": "2026-11-07",
-   "runs": 31,
-   "wins": 4,
-   "status": "has_history"
-  },
-  {
    "slug": "bootscootinboogie",
    "name": "Bootscootinboogie",
    "last_declared": "2026-11-07",
@@ -62797,27 +63933,11 @@
    "status": "has_history"
   },
   {
-   "slug": "billable-grant",
-   "name": "Billable Grant",
-   "last_declared": "2026-11-07",
-   "runs": 25,
-   "wins": 2,
-   "status": "has_history"
-  },
-  {
    "slug": "bill-the-bull",
    "name": "Bill The Bull",
    "last_declared": "2026-11-07",
    "runs": 10,
    "wins": 2,
-   "status": "has_history"
-  },
-  {
-   "slug": "benefit-ben",
-   "name": "Benefit Ben",
-   "last_declared": "2026-11-07",
-   "runs": 16,
-   "wins": 1,
    "status": "has_history"
   },
   {
@@ -62869,14 +63989,6 @@
    "status": "debut"
   },
   {
-   "slug": "atherstone-warrior",
-   "name": "Atherstone Warrior",
-   "last_declared": "2026-11-07",
-   "runs": 11,
-   "wins": 3,
-   "status": "has_history"
-  },
-  {
    "slug": "asset",
    "name": "Asset",
    "last_declared": "2026-11-07",
@@ -62914,14 +64026,6 @@
    "last_declared": "2026-11-07",
    "runs": 1,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "aneirins-sword",
-   "name": "Aneirin's Sword",
-   "last_declared": "2026-11-07",
-   "runs": 15,
-   "wins": 2,
    "status": "has_history"
   },
   {
@@ -63186,14 +64290,6 @@
    "last_declared": "2026-11-06",
    "runs": 3,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "robert-dores",
-   "name": "Robert d'Ores",
-   "last_declared": "2026-11-06",
-   "runs": 21,
-   "wins": 2,
    "status": "has_history"
   },
   {
@@ -63957,14 +65053,6 @@
    "status": "has_history"
   },
   {
-   "slug": "black-chiffon",
-   "name": "Black Chiffon",
-   "last_declared": "2026-11-06",
-   "runs": 3,
-   "wins": 1,
-   "status": "has_history"
-  },
-  {
    "slug": "beauty-for-love",
    "name": "Beauty For Love",
    "last_declared": "2026-11-06",
@@ -64043,14 +65131,6 @@
    "runs": 4,
    "wins": 0,
    "status": "has_history"
-  },
-  {
-   "slug": "youcancountonme",
-   "name": "Youcancountonme",
-   "last_declared": "2026-11-05",
-   "runs": 0,
-   "wins": 0,
-   "status": "no_record"
   },
   {
    "slug": "wordfromhome",
@@ -64442,14 +65522,6 @@
    "last_declared": "2026-11-05",
    "runs": 8,
    "wins": 2,
-   "status": "has_history"
-  },
-  {
-   "slug": "presley",
-   "name": "Presley",
-   "last_declared": "2026-11-05",
-   "runs": 1,
-   "wins": 0,
    "status": "has_history"
   },
   {
@@ -64853,14 +65925,6 @@
    "status": "debut"
   },
   {
-   "slug": "lapidarist",
-   "name": "Lapidarist",
-   "last_declared": "2026-11-05",
-   "runs": 15,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "lady-magu",
    "name": "Lady Magu",
    "last_declared": "2026-11-05",
@@ -64930,14 +65994,6 @@
    "last_declared": "2026-11-05",
    "runs": 7,
    "wins": 2,
-   "status": "has_history"
-  },
-  {
-   "slug": "joseph",
-   "name": "Joseph",
-   "last_declared": "2026-11-05",
-   "runs": 22,
-   "wins": 3,
    "status": "has_history"
   },
   {
@@ -65341,14 +66397,6 @@
    "status": "has_history"
   },
   {
-   "slug": "charging-thunder",
-   "name": "Charging Thunder",
-   "last_declared": "2026-11-05",
-   "runs": 56,
-   "wins": 13,
-   "status": "has_history"
-  },
-  {
    "slug": "chaise-longue",
    "name": "Chaise Longue",
    "last_declared": "2026-11-05",
@@ -65573,14 +66621,6 @@
    "status": "has_history"
   },
   {
-   "slug": "aleppo-pepper",
-   "name": "Aleppo Pepper",
-   "last_declared": "2026-11-05",
-   "runs": 6,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "alanka",
    "name": "Alanka",
    "last_declared": "2026-11-05",
@@ -65661,14 +66701,6 @@
    "status": "has_history"
   },
   {
-   "slug": "wild-marys-rose",
-   "name": "Wild Mary's Rose",
-   "last_declared": "2026-11-04",
-   "runs": 1,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "whispered-verdict",
    "name": "Whispered Verdict",
    "last_declared": "2026-11-04",
@@ -65690,14 +66722,6 @@
    "last_declared": "2026-11-04",
    "runs": 35,
    "wins": 3,
-   "status": "has_history"
-  },
-  {
-   "slug": "watcha-snoop",
-   "name": "Watcha Snoop",
-   "last_declared": "2026-11-04",
-   "runs": 12,
-   "wins": 1,
    "status": "has_history"
   },
   {
@@ -66037,14 +67061,6 @@
    "status": "has_history"
   },
   {
-   "slug": "sonic-si",
-   "name": "Sonic Si",
-   "last_declared": "2026-11-04",
-   "runs": 13,
-   "wins": 3,
-   "status": "has_history"
-  },
-  {
    "slug": "soleil-daure",
    "name": "Soleil D'aure",
    "last_declared": "2026-11-04",
@@ -66261,14 +67277,6 @@
    "status": "has_history"
   },
   {
-   "slug": "ramblingamblinman",
-   "name": "Ramblingamblinman",
-   "last_declared": "2026-11-04",
-   "runs": 1,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "quiet-resolve",
    "name": "Quiet Resolve",
    "last_declared": "2026-11-04",
@@ -66482,14 +67490,6 @@
    "last_declared": "2026-11-04",
    "runs": 6,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "mythical-composer",
-   "name": "Mythical Composer",
-   "last_declared": "2026-11-04",
-   "runs": 20,
-   "wins": 2,
    "status": "has_history"
   },
   {
@@ -66749,14 +67749,6 @@
    "status": "debut"
   },
   {
-   "slug": "irishcoffee",
-   "name": "Irishcoffee",
-   "last_declared": "2026-11-04",
-   "runs": 0,
-   "wins": 0,
-   "status": "debut"
-  },
-  {
    "slug": "india-gold",
    "name": "India Gold",
    "last_declared": "2026-11-04",
@@ -66913,14 +67905,6 @@
    "name": "Galway Star",
    "last_declared": "2026-11-04",
    "runs": 1,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "galistra",
-   "name": "Galistra",
-   "last_declared": "2026-11-04",
-   "runs": 8,
    "wins": 0,
    "status": "has_history"
   },
@@ -67349,14 +68333,6 @@
    "status": "has_history"
   },
   {
-   "slug": "barton-pass",
-   "name": "Barton Pass",
-   "last_declared": "2026-11-04",
-   "runs": 0,
-   "wins": 0,
-   "status": "debut"
-  },
-  {
    "slug": "barley",
    "name": "Barley",
    "last_declared": "2026-11-04",
@@ -67506,14 +68482,6 @@
    "last_declared": "2026-11-04",
    "runs": 36,
    "wins": 6,
-   "status": "has_history"
-  },
-  {
-   "slug": "agent-argylle",
-   "name": "Agent Argylle",
-   "last_declared": "2026-11-04",
-   "runs": 3,
-   "wins": 0,
    "status": "has_history"
   },
   {
@@ -68261,14 +69229,6 @@
    "status": "has_history"
   },
   {
-   "slug": "forever-perfect",
-   "name": "Forever Perfect",
-   "last_declared": "2026-11-03",
-   "runs": 14,
-   "wins": 1,
-   "status": "has_history"
-  },
-  {
    "slug": "flawless-fusion",
    "name": "Flawless Fusion",
    "last_declared": "2026-11-03",
@@ -68306,14 +69266,6 @@
    "last_declared": "2026-11-03",
    "runs": 27,
    "wins": 6,
-   "status": "has_history"
-  },
-  {
-   "slug": "curious-mrs-fox",
-   "name": "Curious Mrs Fox",
-   "last_declared": "2026-11-03",
-   "runs": 31,
-   "wins": 0,
    "status": "has_history"
   },
   {
@@ -68531,14 +69483,6 @@
    "runs": 1,
    "wins": 0,
    "status": "has_history"
-  },
-  {
-   "slug": "west-of-the-river",
-   "name": "West of The River",
-   "last_declared": "2026-11-02",
-   "runs": 0,
-   "wins": 0,
-   "status": "debut"
   },
   {
    "slug": "wedyan",
@@ -72189,14 +73133,6 @@
    "status": "has_history"
   },
   {
-   "slug": "dancing-fruits",
-   "name": "Dancing Fruits",
-   "last_declared": "2026-10-31",
-   "runs": 3,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "dancing-dunes",
    "name": "Dancing Dunes",
    "last_declared": "2026-10-31",
@@ -72413,14 +73349,6 @@
    "status": "has_history"
   },
   {
-   "slug": "astral-mist",
-   "name": "Astral Mist",
-   "last_declared": "2026-10-31",
-   "runs": 0,
-   "wins": 0,
-   "status": "debut"
-  },
-  {
    "slug": "arabian-light",
    "name": "Arabian Light",
    "last_declared": "2026-10-31",
@@ -72434,14 +73362,6 @@
    "last_declared": "2026-10-31",
    "runs": 16,
    "wins": 3,
-   "status": "has_history"
-  },
-  {
-   "slug": "anamanda",
-   "name": "Anamanda",
-   "last_declared": "2026-10-31",
-   "runs": 16,
-   "wins": 0,
    "status": "has_history"
   },
   {
@@ -72634,14 +73554,6 @@
    "last_declared": "2026-10-30",
    "runs": 38,
    "wins": 5,
-   "status": "has_history"
-  },
-  {
-   "slug": "timely-salute",
-   "name": "Timely Salute",
-   "last_declared": "2026-10-30",
-   "runs": 9,
-   "wins": 2,
    "status": "has_history"
   },
   {
@@ -73589,14 +74501,6 @@
    "status": "has_history"
   },
   {
-   "slug": "dove-tale",
-   "name": "Dove Tale",
-   "last_declared": "2026-10-30",
-   "runs": 4,
-   "wins": 1,
-   "status": "has_history"
-  },
-  {
    "slug": "domination",
    "name": "Domination",
    "last_declared": "2026-10-30",
@@ -74533,14 +75437,6 @@
    "status": "has_history"
   },
   {
-   "slug": "miravis",
-   "name": "Miravis",
-   "last_declared": "2026-10-29",
-   "runs": 0,
-   "wins": 0,
-   "status": "debut"
-  },
-  {
    "slug": "mirabeau",
    "name": "Mirabeau",
    "last_declared": "2026-10-29",
@@ -74563,14 +75459,6 @@
    "runs": 9,
    "wins": 1,
    "status": "has_history"
-  },
-  {
-   "slug": "memphis-bel",
-   "name": "Memphis Bel",
-   "last_declared": "2026-10-29",
-   "runs": 0,
-   "wins": 0,
-   "status": "debut"
   },
   {
    "slug": "melchizedek",
@@ -74845,14 +75733,6 @@
    "status": "has_history"
   },
   {
-   "slug": "headofthevalley",
-   "name": "Headofthevalley",
-   "last_declared": "2026-10-29",
-   "runs": 1,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "havana-mojito",
    "name": "Havana Mojito",
    "last_declared": "2026-10-29",
@@ -74941,14 +75821,6 @@
    "status": "has_history"
   },
   {
-   "slug": "feel-no-fear",
-   "name": "Feel No Fear",
-   "last_declared": "2026-10-29",
-   "runs": 0,
-   "wins": 0,
-   "status": "no_record"
-  },
-  {
    "slug": "fanciulla-del-west",
    "name": "Fanciulla Del West",
    "last_declared": "2026-10-29",
@@ -74962,14 +75834,6 @@
    "last_declared": "2026-10-29",
    "runs": 6,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "fairye-forth",
-   "name": "Fairye Forth",
-   "last_declared": "2026-10-29",
-   "runs": 3,
-   "wins": 1,
    "status": "has_history"
   },
   {
@@ -75571,14 +76435,6 @@
    "runs": 0,
    "wins": 0,
    "status": "debut"
-  },
-  {
-   "slug": "sirgreg",
-   "name": "Sirgreg",
-   "last_declared": "2026-10-28",
-   "runs": 0,
-   "wins": 0,
-   "status": "no_record"
   },
   {
    "slug": "silent-force",
@@ -76557,14 +77413,6 @@
    "status": "has_history"
   },
   {
-   "slug": "uptown-harry",
-   "name": "Uptown Harry",
-   "last_declared": "2026-10-27",
-   "runs": 38,
-   "wins": 5,
-   "status": "has_history"
-  },
-  {
    "slug": "unauthorized",
    "name": "Unauthorized",
    "last_declared": "2026-10-27",
@@ -76861,14 +77709,6 @@
    "status": "has_history"
   },
   {
-   "slug": "paragon",
-   "name": "Paragon",
-   "last_declared": "2026-10-27",
-   "runs": 16,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "pappariche",
    "name": "Pappariche",
    "last_declared": "2026-10-27",
@@ -77066,14 +77906,6 @@
    "last_declared": "2026-10-27",
    "runs": 1,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "jentobello",
-   "name": "Jentobello",
-   "last_declared": "2026-10-27",
-   "runs": 3,
-   "wins": 1,
    "status": "has_history"
   },
   {
@@ -77341,14 +78173,6 @@
    "status": "has_history"
   },
   {
-   "slug": "captain-ted",
-   "name": "Captain Ted",
-   "last_declared": "2026-10-27",
-   "runs": 0,
-   "wins": 0,
-   "status": "no_record"
-  },
-  {
    "slug": "bleep-test",
    "name": "Bleep Test",
    "last_declared": "2026-10-27",
@@ -77442,14 +78266,6 @@
    "last_declared": "2026-10-27",
    "runs": 53,
    "wins": 3,
-   "status": "has_history"
-  },
-  {
-   "slug": "ambience",
-   "name": "Ambience",
-   "last_declared": "2026-10-27",
-   "runs": 2,
-   "wins": 0,
    "status": "has_history"
   },
   {
@@ -77602,14 +78418,6 @@
    "last_declared": "2026-10-26",
    "runs": 9,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "thestral",
-   "name": "Thestral",
-   "last_declared": "2026-10-26",
-   "runs": 10,
-   "wins": 1,
    "status": "has_history"
   },
   {
@@ -78877,14 +79685,6 @@
    "status": "has_history"
   },
   {
-   "slug": "corduroy",
-   "name": "Corduroy",
-   "last_declared": "2026-10-26",
-   "runs": 9,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "corbie-rock",
    "name": "Corbie Rock",
    "last_declared": "2026-10-26",
@@ -78997,14 +79797,6 @@
    "status": "has_history"
   },
   {
-   "slug": "bold-suitor",
-   "name": "Bold Suitor",
-   "last_declared": "2026-10-26",
-   "runs": 39,
-   "wins": 9,
-   "status": "has_history"
-  },
-  {
    "slug": "bold-impact",
    "name": "Bold Impact",
    "last_declared": "2026-10-26",
@@ -79081,14 +79873,6 @@
    "name": "Beautiful Rumour",
    "last_declared": "2026-10-26",
    "runs": 4,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "baron-wagstaff",
-   "name": "Baron Wagstaff",
-   "last_declared": "2026-10-26",
-   "runs": 6,
    "wins": 0,
    "status": "has_history"
   },
@@ -80469,14 +81253,6 @@
    "status": "has_history"
   },
   {
-   "slug": "freetobe",
-   "name": "Freetobe",
-   "last_declared": "2026-10-24",
-   "runs": 0,
-   "wins": 0,
-   "status": "no_record"
-  },
-  {
    "slug": "flash-bardot",
    "name": "Flash Bardot",
    "last_declared": "2026-10-24",
@@ -81277,14 +82053,6 @@
    "status": "has_history"
   },
   {
-   "slug": "sacred-moment",
-   "name": "Sacred Moment",
-   "last_declared": "2026-10-23",
-   "runs": 1,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "rosie-frith",
    "name": "Rosie Frith",
    "last_declared": "2026-10-23",
@@ -81434,14 +82202,6 @@
    "last_declared": "2026-10-23",
    "runs": 16,
    "wins": 4,
-   "status": "has_history"
-  },
-  {
-   "slug": "parisienne-love",
-   "name": "Parisienne Love",
-   "last_declared": "2026-10-23",
-   "runs": 1,
-   "wins": 0,
    "status": "has_history"
   },
   {
@@ -81675,14 +82435,6 @@
    "runs": 4,
    "wins": 0,
    "status": "has_history"
-  },
-  {
-   "slug": "lady-perdita",
-   "name": "Lady Perdita",
-   "last_declared": "2026-10-23",
-   "runs": 0,
-   "wins": 0,
-   "status": "debut"
   },
   {
    "slug": "la-muleta",
@@ -82485,14 +83237,6 @@
    "status": "has_history"
   },
   {
-   "slug": "arouse",
-   "name": "Arouse",
-   "last_declared": "2026-10-23",
-   "runs": 4,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "ard-as-a-rock",
    "name": "Ard As A Rock",
    "last_declared": "2026-10-23",
@@ -83133,14 +83877,6 @@
    "status": "debut"
   },
   {
-   "slug": "love-me",
-   "name": "Love Me",
-   "last_declared": "2026-10-22",
-   "runs": 10,
-   "wins": 1,
-   "status": "has_history"
-  },
-  {
    "slug": "little-an-often",
    "name": "Little An Often",
    "last_declared": "2026-10-22",
@@ -83509,14 +84245,6 @@
    "status": "has_history"
   },
   {
-   "slug": "brisky-dancer",
-   "name": "Brisky Dancer",
-   "last_declared": "2026-10-22",
-   "runs": 1,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "brighton-beach",
    "name": "Brighton Beach",
    "last_declared": "2026-10-22",
@@ -83658,14 +84386,6 @@
    "last_declared": "2026-10-22",
    "runs": 8,
    "wins": 1,
-   "status": "has_history"
-  },
-  {
-   "slug": "argentum",
-   "name": "Argentum",
-   "last_declared": "2026-10-22",
-   "runs": 16,
-   "wins": 0,
    "status": "has_history"
   },
   {
@@ -83917,27 +84637,11 @@
    "status": "has_history"
   },
   {
-   "slug": "sovereigns-high",
-   "name": "Sovereigns High",
-   "last_declared": "2026-10-21",
-   "runs": 6,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "senuna",
    "name": "Senuna",
    "last_declared": "2026-10-21",
    "runs": 1,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "sax-appeal",
-   "name": "Sax Appeal",
-   "last_declared": "2026-10-21",
-   "runs": 44,
-   "wins": 10,
    "status": "has_history"
   },
   {
@@ -84915,14 +85619,6 @@
    "runs": 4,
    "wins": 0,
    "status": "has_history"
-  },
-  {
-   "slug": "another-sky",
-   "name": "Another Sky",
-   "last_declared": "2026-10-21",
-   "runs": 0,
-   "wins": 0,
-   "status": "debut"
   },
   {
    "slug": "another-niceday",
@@ -86133,14 +86829,6 @@
    "status": "has_history"
   },
   {
-   "slug": "yankee-dude",
-   "name": "Yankee Dude",
-   "last_declared": "2026-10-19",
-   "runs": 7,
-   "wins": 2,
-   "status": "has_history"
-  },
-  {
    "slug": "wor-faayth",
    "name": "Wor Faayth",
    "last_declared": "2026-10-19",
@@ -86665,14 +87353,6 @@
    "name": "Paythebelievers",
    "last_declared": "2026-10-19",
    "runs": 1,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "paris-babe",
-   "name": "Paris Babe",
-   "last_declared": "2026-10-19",
-   "runs": 5,
    "wins": 0,
    "status": "has_history"
   },
@@ -89498,14 +90178,6 @@
    "last_declared": "2026-10-17",
    "runs": 14,
    "wins": 6,
-   "status": "has_history"
-  },
-  {
-   "slug": "moonlight-ballet",
-   "name": "Moonlight Ballet",
-   "last_declared": "2026-10-17",
-   "runs": 1,
-   "wins": 0,
    "status": "has_history"
   },
   {
@@ -92597,14 +93269,6 @@
    "status": "debut"
   },
   {
-   "slug": "metallic",
-   "name": "Metallic",
-   "last_declared": "2026-10-15",
-   "runs": 4,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "medadthebookie",
    "name": "Medadthebookie",
    "last_declared": "2026-10-15",
@@ -93565,14 +94229,6 @@
    "status": "has_history"
   },
   {
-   "slug": "scottish-dancer",
-   "name": "Scottish Dancer",
-   "last_declared": "2026-10-14",
-   "runs": 30,
-   "wins": 5,
-   "status": "has_history"
-  },
-  {
    "slug": "saddlers-quest",
    "name": "Saddlers Quest",
    "last_declared": "2026-10-14",
@@ -93810,14 +94466,6 @@
    "last_declared": "2026-10-14",
    "runs": 1,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "karuma-grey",
-   "name": "Karuma Grey",
-   "last_declared": "2026-10-14",
-   "runs": 19,
-   "wins": 2,
    "status": "has_history"
   },
   {
@@ -95234,14 +95882,6 @@
    "last_declared": "2026-10-12",
    "runs": 13,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "walking-on-clouds",
-   "name": "Walking On Clouds",
-   "last_declared": "2026-10-12",
-   "runs": 49,
-   "wins": 9,
    "status": "has_history"
   },
   {
@@ -97645,14 +98285,6 @@
    "status": "has_history"
   },
   {
-   "slug": "wedding",
-   "name": "Wedding",
-   "last_declared": "2026-10-10",
-   "runs": 3,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "walks-the-talk",
    "name": "Walks The Talk",
    "last_declared": "2026-10-10",
@@ -97813,14 +98445,6 @@
    "status": "debut"
   },
   {
-   "slug": "tactician",
-   "name": "Tactician",
-   "last_declared": "2026-10-10",
-   "runs": 8,
-   "wins": 2,
-   "status": "has_history"
-  },
-  {
    "slug": "sword-salute",
    "name": "Sword Salute",
    "last_declared": "2026-10-10",
@@ -97874,14 +98498,6 @@
    "last_declared": "2026-10-10",
    "runs": 33,
    "wins": 5,
-   "status": "has_history"
-  },
-  {
-   "slug": "spartan-army",
-   "name": "Spartan Army",
-   "last_declared": "2026-10-10",
-   "runs": 16,
-   "wins": 6,
    "status": "has_history"
   },
   {
@@ -98314,14 +98930,6 @@
    "last_declared": "2026-10-10",
    "runs": 2,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "manxman",
-   "name": "Manxman",
-   "last_declared": "2026-10-10",
-   "runs": 19,
-   "wins": 6,
    "status": "has_history"
   },
   {
@@ -100149,14 +100757,6 @@
    "status": "has_history"
   },
   {
-   "slug": "halliwell-stream",
-   "name": "Halliwell Stream",
-   "last_declared": "2026-10-09",
-   "runs": 3,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
    "slug": "hallelujah-rose",
    "name": "Hallelujah Rose",
    "last_declared": "2026-10-09",
@@ -101125,14 +101725,6 @@
    "status": "has_history"
   },
   {
-   "slug": "recon-mission",
-   "name": "Recon Mission",
-   "last_declared": "2026-10-08",
-   "runs": 70,
-   "wins": 6,
-   "status": "has_history"
-  },
-  {
    "slug": "ramair",
    "name": "Ramair",
    "last_declared": "2026-10-08",
@@ -101283,14 +101875,6 @@
    "runs": 5,
    "wins": 0,
    "status": "has_history"
-  },
-  {
-   "slug": "mystic-shadow",
-   "name": "Mystic Shadow",
-   "last_declared": "2026-10-08",
-   "runs": 0,
-   "wins": 0,
-   "status": "debut"
   },
   {
    "slug": "ms-messi",
@@ -102075,14 +102659,6 @@
    "runs": 43,
    "wins": 5,
    "status": "has_history"
-  },
-  {
-   "slug": "spell-catcher",
-   "name": "Spell Catcher",
-   "last_declared": "2026-10-07",
-   "runs": 0,
-   "wins": 0,
-   "status": "debut"
   },
   {
    "slug": "speechman",
@@ -102901,14 +103477,6 @@
    "status": "has_history"
   },
   {
-   "slug": "zorya",
-   "name": "Zorya",
-   "last_declared": "2026-10-06",
-   "runs": 0,
-   "wins": 0,
-   "status": "debut"
-  },
-  {
    "slug": "woodvale",
    "name": "Woodvale",
    "last_declared": "2026-10-06",
@@ -103498,14 +104066,6 @@
    "last_declared": "2026-10-06",
    "runs": 5,
    "wins": 1,
-   "status": "has_history"
-  },
-  {
-   "slug": "diomed-spirit",
-   "name": "Diomed Spirit",
-   "last_declared": "2026-10-06",
-   "runs": 34,
-   "wins": 5,
    "status": "has_history"
   },
   {
@@ -104549,14 +105109,6 @@
    "status": "has_history"
   },
   {
-   "slug": "educator",
-   "name": "Educator",
-   "last_declared": "2026-10-05",
-   "runs": 41,
-   "wins": 6,
-   "status": "has_history"
-  },
-  {
    "slug": "eastern-veil",
    "name": "Eastern Veil",
    "last_declared": "2026-10-05",
@@ -104761,14 +105313,6 @@
    "name": "Bloodsweatandtyres",
    "last_declared": "2026-10-05",
    "runs": 8,
-   "wins": 1,
-   "status": "has_history"
-  },
-  {
-   "slug": "birkacre-brow",
-   "name": "Birkacre Brow",
-   "last_declared": "2026-10-05",
-   "runs": 5,
    "wins": 1,
    "status": "has_history"
   },
@@ -105143,14 +105687,6 @@
   {
    "slug": "maeve-brennan",
    "name": "Maeve Brennan",
-   "last_declared": "2026-10-04",
-   "runs": 4,
-   "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "luna-grace",
-   "name": "Luna Grace",
    "last_declared": "2026-10-04",
    "runs": 4,
    "wins": 0,
@@ -106074,14 +106610,6 @@
    "last_declared": "2026-10-03",
    "runs": 5,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "lady-dora-mae",
-   "name": "Lady Dora Mae",
-   "last_declared": "2026-10-03",
-   "runs": 11,
-   "wins": 3,
    "status": "has_history"
   },
   {
@@ -113453,14 +113981,6 @@
    "status": "has_history"
   },
   {
-   "slug": "aurora-majesty",
-   "name": "Aurora Majesty",
-   "last_declared": "2026-09-25",
-   "runs": 13,
-   "wins": 4,
-   "status": "has_history"
-  },
-  {
    "slug": "asia-force",
    "name": "Asia Force",
    "last_declared": "2026-09-25",
@@ -114266,14 +114786,6 @@
    "last_declared": "2026-09-23",
    "runs": 5,
    "wins": 1,
-   "status": "has_history"
-  },
-  {
-   "slug": "timefortom",
-   "name": "Timefortom",
-   "last_declared": "2026-09-23",
-   "runs": 2,
-   "wins": 0,
    "status": "has_history"
   },
   {
@@ -118669,14 +119181,6 @@
    "status": "has_history"
   },
   {
-   "slug": "wopbopaloomop",
-   "name": "Wopbopaloomop",
-   "last_declared": "2026-09-17",
-   "runs": 4,
-   "wins": 1,
-   "status": "has_history"
-  },
-  {
    "slug": "westport",
    "name": "Westport",
    "last_declared": "2026-09-17",
@@ -119450,14 +119954,6 @@
    "last_declared": "2026-09-16",
    "runs": 28,
    "wins": 5,
-   "status": "has_history"
-  },
-  {
-   "slug": "she-commands",
-   "name": "She Commands",
-   "last_declared": "2026-09-16",
-   "runs": 5,
-   "wins": 3,
    "status": "has_history"
   },
   {
@@ -120485,14 +120981,6 @@
    "status": "has_history"
   },
   {
-   "slug": "amrum",
-   "name": "Amrum",
-   "last_declared": "2026-09-15",
-   "runs": 7,
-   "wins": 1,
-   "status": "has_history"
-  },
-  {
    "slug": "amenita",
    "name": "Amenita",
    "last_declared": "2026-09-15",
@@ -120778,14 +121266,6 @@
    "last_declared": "2026-09-14",
    "runs": 5,
    "wins": 0,
-   "status": "has_history"
-  },
-  {
-   "slug": "great-bedwyn",
-   "name": "Great Bedwyn",
-   "last_declared": "2026-09-14",
-   "runs": 30,
-   "wins": 4,
    "status": "has_history"
   },
   {
