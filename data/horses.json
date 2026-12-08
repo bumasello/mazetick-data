@@ -1,6 +1,6 @@
 {
  "schema": "horses_v5",
- "generated_at": "2026-12-08T12:00:04Z",
+ "generated_at": "2026-12-08T16:00:03Z",
  "source": "Historical race results",
  "note": "Every figure is computed using only races run STRICTLY BEFORE the race it describes — the `as_of` date on each horse. Groups with fewer than two runs are omitted rather than shown as a rate, because a 100% strike rate over one run is noise wearing the clothes of a finding. Our archive runs to 2026-12-07: a horse that ran after that date has those runs missing here, so read `career` as what we hold, not as a complete record.",
  "history_depth": {
@@ -19,7 +19,7 @@
   "still_missing": 891,
   "note": "Sire totals count the progeny we hold. Breeding is complete for races up to 2026-07-22. After that date our live source carries it for about half of runners; we recover most of the rest from the same horse's other races, but not all. Recent races are therefore under-counted in sire totals."
  },
- "collected_through": "2026-12-08T11:00:01Z",
+ "collected_through": "2026-12-08T15:00:02Z",
  "distance_bands": [
   {
    "key": "sprint",
@@ -4643,7 +4643,7 @@
     "off_utc": "2026-12-08T13:00:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-08",
    "status": "has_history",
@@ -11255,12 +11255,12 @@
    "by_course": [],
    "by_distance": [],
    "jockey": {
-    "name": "Rex Dingle",
-    "runs": 1518,
-    "wins": 183,
-    "places": 554,
-    "win_pct": 12.1,
-    "place_pct": 36.5
+    "name": "Jonathan Burke",
+    "runs": 2855,
+    "wins": 405,
+    "places": 1174,
+    "win_pct": 14.2,
+    "place_pct": 41.1
    },
    "trainer": {
     "name": "Anthony Honeyball",
@@ -11287,31 +11287,31 @@
     "place_pct": 28.7
    },
    "jockey_trainer": {
-    "jockey": "Rex Dingle",
+    "jockey": "Jonathan Burke",
     "trainer": "Anthony Honeyball",
-    "runs": 492,
-    "wins": 82,
-    "places": 221,
-    "win_pct": 16.7,
-    "place_pct": 44.9
+    "runs": 34,
+    "wins": 5,
+    "places": 13,
+    "win_pct": 14.7,
+    "place_pct": 38.2
    },
    "jockey_at_course": {
-    "name": "Rex Dingle",
+    "name": "Jonathan Burke",
     "key": "Fontwell",
-    "runs": 159,
-    "wins": 27,
-    "places": 75,
-    "win_pct": 17.0,
-    "place_pct": 47.2
+    "runs": 77,
+    "wins": 10,
+    "places": 37,
+    "win_pct": 13.0,
+    "place_pct": 48.1
    },
    "jockey_at_distance": {
-    "name": "Rex Dingle",
+    "name": "Jonathan Burke",
     "key": "staying",
-    "runs": 1516,
-    "wins": 183,
-    "places": 553,
-    "win_pct": 12.1,
-    "place_pct": 36.5
+    "runs": 2849,
+    "wins": 404,
+    "places": 1171,
+    "win_pct": 14.2,
+    "place_pct": 41.1
    },
    "trainer_at_course": {
     "name": "Anthony Honeyball",
@@ -22501,12 +22501,12 @@
     }
    ],
    "jockey": {
-    "name": "Danny Power(7)",
-    "runs": 33,
+    "name": "Alan Casey(7)",
+    "runs": 49,
     "wins": 1,
-    "places": 4,
-    "win_pct": 3.0,
-    "place_pct": 12.1
+    "places": 1,
+    "win_pct": 2.0,
+    "place_pct": 2.0
    },
    "trainer": {
     "name": "Liam Casey",
@@ -22532,6 +22532,14 @@
     "win_pct": 8.6,
     "place_pct": 25.0
    },
+   "jockey_here": {
+    "name": "Alan Casey(7)",
+    "runs": 3,
+    "wins": 0,
+    "places": 0,
+    "win_pct": 0.0,
+    "place_pct": 0.0
+   },
    "trainer_here": {
     "name": "Liam Casey",
     "runs": 13,
@@ -22539,15 +22547,6 @@
     "places": 3,
     "win_pct": 0.0,
     "place_pct": 23.1
-   },
-   "jockey_at_distance": {
-    "name": "Danny Power(7)",
-    "key": "staying",
-    "runs": 32,
-    "wins": 1,
-    "places": 4,
-    "win_pct": 3.1,
-    "place_pct": 12.5
    },
    "trainer_at_course": {
     "name": "Liam Casey",
@@ -23908,12 +23907,12 @@
     }
    ],
    "jockey": {
-    "name": "Rob Hornby",
-    "runs": 4325,
-    "wins": 451,
-    "places": 1396,
-    "win_pct": 10.4,
-    "place_pct": 32.3
+    "name": "P. J. McDonald",
+    "runs": 3602,
+    "wins": 424,
+    "places": 1316,
+    "win_pct": 11.8,
+    "place_pct": 36.5
    },
    "trainer": {
     "name": "Phillip Makin",
@@ -23939,13 +23938,14 @@
     "win_pct": 11.7,
     "place_pct": 33.4
    },
-   "jockey_here": {
-    "name": "Rob Hornby",
-    "runs": 2,
-    "wins": 2,
-    "places": 2,
-    "win_pct": 100.0,
-    "place_pct": 100.0
+   "jockey_trainer": {
+    "jockey": "P. J. McDonald",
+    "trainer": "Phillip Makin",
+    "runs": 11,
+    "wins": 1,
+    "places": 3,
+    "win_pct": 9.1,
+    "place_pct": 27.3
    },
    "trainer_here": {
     "name": "Phillip Makin",
@@ -23956,22 +23956,22 @@
     "place_pct": 33.3
    },
    "jockey_at_course": {
-    "name": "Rob Hornby",
+    "name": "P. J. McDonald",
     "key": "Southwell (AW)",
-    "runs": 217,
-    "wins": 31,
-    "places": 74,
-    "win_pct": 14.3,
-    "place_pct": 34.1
+    "runs": 312,
+    "wins": 35,
+    "places": 120,
+    "win_pct": 11.2,
+    "place_pct": 38.5
    },
    "jockey_at_distance": {
-    "name": "Rob Hornby",
+    "name": "P. J. McDonald",
     "key": "mile",
-    "runs": 1852,
-    "wins": 178,
-    "places": 548,
-    "win_pct": 9.6,
-    "place_pct": 29.6
+    "runs": 1539,
+    "wins": 181,
+    "places": 570,
+    "win_pct": 11.8,
+    "place_pct": 37.0
    },
    "trainer_at_course": {
     "name": "Phillip Makin",
@@ -31776,12 +31776,12 @@
     }
    ],
    "jockey": {
-    "name": "Rob Hornby",
-    "runs": 4325,
-    "wins": 451,
-    "places": 1396,
-    "win_pct": 10.4,
-    "place_pct": 32.3
+    "name": "Hector Crouch",
+    "runs": 3444,
+    "wins": 549,
+    "places": 1383,
+    "win_pct": 15.9,
+    "place_pct": 40.2
    },
    "trainer": {
     "name": "Jonathan Portman",
@@ -31808,13 +31808,13 @@
     "place_pct": 32.1
    },
    "jockey_trainer": {
-    "jockey": "Rob Hornby",
+    "jockey": "Hector Crouch",
     "trainer": "Jonathan Portman",
-    "runs": 667,
-    "wins": 71,
-    "places": 236,
-    "win_pct": 10.6,
-    "place_pct": 35.4
+    "runs": 77,
+    "wins": 10,
+    "places": 27,
+    "win_pct": 13.0,
+    "place_pct": 35.1
    },
    "trainer_here": {
     "name": "Jonathan Portman",
@@ -31825,22 +31825,22 @@
     "place_pct": 0.0
    },
    "jockey_at_course": {
-    "name": "Rob Hornby",
+    "name": "Hector Crouch",
     "key": "Southwell (AW)",
-    "runs": 217,
-    "wins": 31,
-    "places": 74,
-    "win_pct": 14.3,
-    "place_pct": 34.1
+    "runs": 203,
+    "wins": 40,
+    "places": 93,
+    "win_pct": 19.7,
+    "place_pct": 45.8
    },
    "jockey_at_distance": {
-    "name": "Rob Hornby",
+    "name": "Hector Crouch",
     "key": "mile",
-    "runs": 1852,
-    "wins": 178,
-    "places": 548,
-    "win_pct": 9.6,
-    "place_pct": 29.6
+    "runs": 1445,
+    "wins": 220,
+    "places": 574,
+    "win_pct": 15.2,
+    "place_pct": 39.7
    },
    "trainer_at_course": {
     "name": "Jonathan Portman",
@@ -33294,7 +33294,7 @@
     "off_utc": "2026-12-08T16:30:00+00:00",
     "going": "good",
     "distance": "sprint",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-08",
    "status": "has_history",
@@ -46863,7 +46863,7 @@
     "off_utc": "2026-12-08T19:00:00+00:00",
     "going": "good",
     "distance": "mile",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-08",
    "status": "has_history",
