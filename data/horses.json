@@ -1,6 +1,6 @@
 {
  "schema": "horses_v5",
- "generated_at": "2026-12-11T12:00:04Z",
+ "generated_at": "2026-12-11T16:00:04Z",
  "source": "Historical race results",
  "note": "Every figure is computed using only races run STRICTLY BEFORE the race it describes — the `as_of` date on each horse. Groups with fewer than two runs are omitted rather than shown as a rate, because a 100% strike rate over one run is noise wearing the clothes of a finding. Our archive runs to 2026-12-10: a horse that ran after that date has those runs missing here, so read `career` as what we hold, not as a complete record.",
  "history_depth": {
@@ -19,7 +19,7 @@
   "still_missing": 881,
   "note": "Sire totals count the progeny we hold. Breeding is complete for races up to 2026-07-22. After that date our live source carries it for about half of runners; we recover most of the rest from the same horse's other races, but not all. Recent races are therefore under-counted in sire totals."
  },
- "collected_through": "2026-12-11T11:00:02Z",
+ "collected_through": "2026-12-11T15:00:02Z",
  "distance_bands": [
   {
    "key": "sprint",
@@ -1563,12 +1563,12 @@
     }
    ],
    "jockey": {
-    "name": "Danny McMenamin",
-    "runs": 2411,
-    "wins": 348,
-    "places": 951,
-    "win_pct": 14.4,
-    "place_pct": 39.4
+    "name": "Paul O'Brien",
+    "runs": 1542,
+    "wins": 199,
+    "places": 585,
+    "win_pct": 12.9,
+    "place_pct": 37.9
    },
    "trainer": {
     "name": "Charlie Longsdon",
@@ -1578,23 +1578,32 @@
     "win_pct": 13.1,
     "place_pct": 38.2
    },
+   "jockey_trainer": {
+    "jockey": "Paul O'Brien",
+    "trainer": "Charlie Longsdon",
+    "runs": 273,
+    "wins": 30,
+    "places": 97,
+    "win_pct": 11.0,
+    "place_pct": 35.5
+   },
    "jockey_at_course": {
-    "name": "Danny McMenamin",
+    "name": "Paul O'Brien",
     "key": "Doncaster",
-    "runs": 78,
-    "wins": 12,
-    "places": 30,
-    "win_pct": 15.4,
-    "place_pct": 38.5
+    "runs": 81,
+    "wins": 10,
+    "places": 28,
+    "win_pct": 12.3,
+    "place_pct": 34.6
    },
    "jockey_at_distance": {
-    "name": "Danny McMenamin",
+    "name": "Paul O'Brien",
     "key": "staying",
-    "runs": 2404,
-    "wins": 346,
-    "places": 946,
-    "win_pct": 14.4,
-    "place_pct": 39.4
+    "runs": 1538,
+    "wins": 199,
+    "places": 584,
+    "win_pct": 12.9,
+    "place_pct": 38.0
    },
    "trainer_at_course": {
     "name": "Charlie Longsdon",
@@ -1874,7 +1883,7 @@
     "off_utc": "2026-12-11T11:40:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-11",
    "status": "has_history",
@@ -5319,7 +5328,7 @@
     "off_utc": "2026-12-11T12:15:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-11",
    "status": "has_history",
@@ -35921,7 +35930,7 @@
     "off_utc": "2026-12-11T17:45:00+00:00",
     "going": "good",
     "distance": "sprint",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-11",
    "status": "has_history",
@@ -36527,7 +36536,7 @@
     "off_utc": "2026-12-11T17:45:00+00:00",
     "going": "good",
     "distance": "sprint",
-    "runner_status": "reserve"
+    "runner_status": "runner"
    },
    "as_of": "2026-12-11",
    "status": "has_history",
@@ -36592,6 +36601,14 @@
      "place_pct": 25.0
     }
    ],
+   "jockey": {
+    "name": "Jessica O'Gorman(7)",
+    "runs": 170,
+    "wins": 12,
+    "places": 30,
+    "win_pct": 7.1,
+    "place_pct": 17.6
+   },
    "trainer": {
     "name": "Daniel James Murphy",
     "runs": 252,
@@ -36623,6 +36640,24 @@
     "places": 0,
     "win_pct": 0.0,
     "place_pct": 0.0
+   },
+   "jockey_at_course": {
+    "name": "Jessica O'Gorman(7)",
+    "key": "Dundalk (AW)",
+    "runs": 60,
+    "wins": 3,
+    "places": 9,
+    "win_pct": 5.0,
+    "place_pct": 15.0
+   },
+   "jockey_at_distance": {
+    "name": "Jessica O'Gorman(7)",
+    "key": "sprint",
+    "runs": 34,
+    "wins": 2,
+    "places": 6,
+    "win_pct": 5.9,
+    "place_pct": 17.6
    },
    "trainer_at_course": {
     "name": "Daniel James Murphy",
@@ -36676,7 +36711,7 @@
     "off_utc": "2026-12-11T17:45:00+00:00",
     "going": "good",
     "distance": "sprint",
-    "runner_status": "reserve"
+    "runner_status": "runner"
    },
    "as_of": "2026-12-11",
    "status": "has_history",
@@ -36789,6 +36824,14 @@
      "place_pct": 34.9
     }
    ],
+   "jockey": {
+    "name": "Siobhan Rutledge",
+    "runs": 1377,
+    "wins": 80,
+    "places": 248,
+    "win_pct": 5.8,
+    "place_pct": 18.0
+   },
    "trainer": {
     "name": "Patrick J McKenna",
     "runs": 354,
@@ -36820,6 +36863,24 @@
     "places": 8,
     "win_pct": 11.5,
     "place_pct": 30.8
+   },
+   "jockey_at_course": {
+    "name": "Siobhan Rutledge",
+    "key": "Dundalk (AW)",
+    "runs": 516,
+    "wins": 39,
+    "places": 103,
+    "win_pct": 7.6,
+    "place_pct": 20.0
+   },
+   "jockey_at_distance": {
+    "name": "Siobhan Rutledge",
+    "key": "sprint",
+    "runs": 279,
+    "wins": 16,
+    "places": 51,
+    "win_pct": 5.7,
+    "place_pct": 18.3
    },
    "trainer_at_course": {
     "name": "Patrick J McKenna",
@@ -42223,7 +42284,7 @@
     "off_utc": "2026-12-11T18:30:00+00:00",
     "going": "good",
     "distance": "mile",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-11",
    "status": "has_history",
@@ -52379,7 +52440,7 @@
     "off_utc": "2026-12-11T19:45:00+00:00",
     "going": "good",
     "distance": "mile",
-    "runner_status": "reserve"
+    "runner_status": "runner"
    },
    "as_of": "2026-12-11",
    "status": "has_history",
@@ -52444,6 +52505,14 @@
      "place_pct": 33.3
     }
    ],
+   "jockey": {
+    "name": "Ava Maher(7)",
+    "runs": 4,
+    "wins": 0,
+    "places": 0,
+    "win_pct": 0.0,
+    "place_pct": 0.0
+   },
    "trainer": {
     "name": "A. Slattery",
     "runs": 2229,
@@ -56503,7 +56572,7 @@
     "off_utc": "2026-12-11T20:15:00+00:00",
     "going": "good",
     "distance": "middle",
-    "runner_status": "reserve"
+    "runner_status": "runner"
    },
    "as_of": "2026-12-11",
    "status": "has_history",
@@ -56552,6 +56621,14 @@
      "place_pct": 0.0
     }
    ],
+   "jockey": {
+    "name": "Zoe McMullan(10)",
+    "runs": 14,
+    "wins": 0,
+    "places": 0,
+    "win_pct": 0.0,
+    "place_pct": 0.0
+   },
    "trainer": {
     "name": "G A Kingston",
     "runs": 137,
@@ -56567,6 +56644,15 @@
     "places": 6,
     "win_pct": 18.2,
     "place_pct": 27.3
+   },
+   "jockey_trainer": {
+    "jockey": "Zoe McMullan(10)",
+    "trainer": "G A Kingston",
+    "runs": 13,
+    "wins": 0,
+    "places": 0,
+    "win_pct": 0.0,
+    "place_pct": 0.0
    },
    "trainer_here": {
     "name": "G A Kingston",
@@ -57075,7 +57161,7 @@
     "off_utc": "2026-12-11T20:30:00+00:00",
     "going": "good",
     "distance": "mile",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-11",
    "status": "has_history",
