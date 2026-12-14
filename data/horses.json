@@ -1,6 +1,6 @@
 {
  "schema": "horses_v5",
- "generated_at": "2026-12-14T12:00:04Z",
+ "generated_at": "2026-12-14T16:00:04Z",
  "source": "Historical race results",
  "note": "Every figure is computed using only races run STRICTLY BEFORE the race it describes — the `as_of` date on each horse. Groups with fewer than two runs are omitted rather than shown as a rate, because a 100% strike rate over one run is noise wearing the clothes of a finding. Our archive runs to 2026-12-13: a horse that ran after that date has those runs missing here, so read `career` as what we hold, not as a complete record.",
  "history_depth": {
@@ -19,7 +19,7 @@
   "still_missing": 869,
   "note": "Sire totals count the progeny we hold. Breeding is complete for races up to 2026-07-22. After that date our live source carries it for about half of runners; we recover most of the rest from the same horse's other races, but not all. Recent races are therefore under-counted in sire totals."
  },
- "collected_through": "2026-12-14T11:00:02Z",
+ "collected_through": "2026-12-14T15:00:02Z",
  "distance_bands": [
   {
    "key": "sprint",
@@ -9283,7 +9283,7 @@
     "off_utc": "2026-12-14T12:30:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-14",
    "status": "has_history",
@@ -17374,7 +17374,7 @@
     "off_utc": "2026-12-14T13:20:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-14",
    "status": "has_history",
@@ -18022,6 +18022,14 @@
     "win_pct": 6.2,
     "place_pct": 20.5
    },
+   "trainer": {
+    "name": "Noel C. Kelly",
+    "runs": 1001,
+    "wins": 81,
+    "places": 199,
+    "win_pct": 8.1,
+    "place_pct": 19.9
+   },
    "sire": {
     "name": "Pillar Coral",
     "runs": 222,
@@ -18037,6 +18045,15 @@
     "places": 53,
     "win_pct": 6.3,
     "place_pct": 23.9
+   },
+   "jockey_trainer": {
+    "jockey": "Simon Torrens",
+    "trainer": "Noel C. Kelly",
+    "runs": 68,
+    "wins": 1,
+    "places": 5,
+    "win_pct": 1.5,
+    "place_pct": 7.4
    },
    "jockey_at_course": {
     "name": "Simon Torrens",
@@ -18055,6 +18072,24 @@
     "places": 471,
     "win_pct": 6.2,
     "place_pct": 20.5
+   },
+   "trainer_at_course": {
+    "name": "Noel C. Kelly",
+    "key": "Naas",
+    "runs": 16,
+    "wins": 2,
+    "places": 2,
+    "win_pct": 12.5,
+    "place_pct": 12.5
+   },
+   "trainer_at_distance": {
+    "name": "Noel C. Kelly",
+    "key": "staying",
+    "runs": 814,
+    "wins": 67,
+    "places": 164,
+    "win_pct": 8.2,
+    "place_pct": 20.1
    },
    "recent_90d": {
     "days": 90,
@@ -18607,7 +18642,7 @@
     "off_utc": "2026-12-14T13:30:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-14",
    "status": "debut",
@@ -19872,12 +19907,12 @@
     }
    ],
    "jockey": {
-    "name": "Jason Watson",
-    "runs": 3481,
-    "wins": 405,
-    "places": 1255,
-    "win_pct": 11.6,
-    "place_pct": 36.1
+    "name": "John Egan",
+    "runs": 1534,
+    "wins": 117,
+    "places": 396,
+    "win_pct": 7.6,
+    "place_pct": 25.8
    },
    "trainer": {
     "name": "John Berry",
@@ -19903,6 +19938,15 @@
     "win_pct": 10.7,
     "place_pct": 35.9
    },
+   "jockey_trainer": {
+    "jockey": "John Egan",
+    "trainer": "John Berry",
+    "runs": 14,
+    "wins": 0,
+    "places": 1,
+    "win_pct": 0.0,
+    "place_pct": 7.1
+   },
    "trainer_here": {
     "name": "John Berry",
     "runs": 7,
@@ -19912,22 +19956,22 @@
     "place_pct": 28.6
    },
    "jockey_at_course": {
-    "name": "Jason Watson",
+    "name": "John Egan",
     "key": "Lingfield (AW)",
-    "runs": 271,
-    "wins": 32,
-    "places": 102,
-    "win_pct": 11.8,
-    "place_pct": 37.6
+    "runs": 168,
+    "wins": 15,
+    "places": 41,
+    "win_pct": 8.9,
+    "place_pct": 24.4
    },
    "jockey_at_distance": {
-    "name": "Jason Watson",
+    "name": "John Egan",
     "key": "middle",
-    "runs": 674,
-    "wins": 73,
-    "places": 260,
-    "win_pct": 10.8,
-    "place_pct": 38.6
+    "runs": 314,
+    "wins": 31,
+    "places": 95,
+    "win_pct": 9.9,
+    "place_pct": 30.3
    },
    "trainer_at_course": {
     "name": "John Berry",
@@ -34950,7 +34994,7 @@
     "off_utc": "2026-12-14T14:50:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-14",
    "status": "no_record",
@@ -38285,12 +38329,12 @@
     }
    ],
    "jockey": {
-    "name": "Jason Watson",
-    "runs": 3481,
-    "wins": 405,
-    "places": 1255,
-    "win_pct": 11.6,
-    "place_pct": 36.1
+    "name": "Harry Davies",
+    "runs": 2182,
+    "wins": 272,
+    "places": 805,
+    "win_pct": 12.5,
+    "place_pct": 36.9
    },
    "trainer": {
     "name": "Michael Appleby",
@@ -38317,21 +38361,21 @@
     "place_pct": 31.6
    },
    "jockey_trainer": {
-    "jockey": "Jason Watson",
+    "jockey": "Harry Davies",
     "trainer": "Michael Appleby",
-    "runs": 237,
-    "wins": 31,
-    "places": 91,
-    "win_pct": 13.1,
-    "place_pct": 38.4
+    "runs": 111,
+    "wins": 13,
+    "places": 36,
+    "win_pct": 11.7,
+    "place_pct": 32.4
    },
    "jockey_here": {
-    "name": "Jason Watson",
-    "runs": 6,
-    "wins": 1,
-    "places": 2,
-    "win_pct": 16.7,
-    "place_pct": 33.3
+    "name": "Harry Davies",
+    "runs": 10,
+    "wins": 0,
+    "places": 4,
+    "win_pct": 0.0,
+    "place_pct": 40.0
    },
    "trainer_here": {
     "name": "Michael Appleby",
@@ -38342,21 +38386,21 @@
     "place_pct": 32.4
    },
    "jockey_at_course": {
-    "name": "Jason Watson",
+    "name": "Harry Davies",
     "key": "Lingfield (AW)",
-    "runs": 271,
-    "wins": 32,
-    "places": 102,
-    "win_pct": 11.8,
-    "place_pct": 37.6
+    "runs": 139,
+    "wins": 21,
+    "places": 53,
+    "win_pct": 15.1,
+    "place_pct": 38.1
    },
    "jockey_at_distance": {
-    "name": "Jason Watson",
+    "name": "Harry Davies",
     "key": "mile",
-    "runs": 1479,
-    "wins": 185,
-    "places": 522,
-    "win_pct": 12.5,
+    "runs": 931,
+    "wins": 103,
+    "places": 329,
+    "win_pct": 11.1,
     "place_pct": 35.3
    },
    "trainer_at_course": {
@@ -40120,6 +40164,14 @@
     "win_pct": 6.5,
     "place_pct": 23.8
    },
+   "trainer": {
+    "name": "Noel C. Kelly",
+    "runs": 1001,
+    "wins": 81,
+    "places": 199,
+    "win_pct": 8.1,
+    "place_pct": 19.9
+   },
    "sire": {
     "name": "Dark Angel",
     "runs": 10275,
@@ -40136,6 +40188,14 @@
     "win_pct": 8.9,
     "place_pct": 27.7
    },
+   "trainer_here": {
+    "name": "Noel C. Kelly",
+    "runs": 30,
+    "wins": 4,
+    "places": 7,
+    "win_pct": 13.3,
+    "place_pct": 23.3
+   },
    "jockey_at_distance": {
     "name": "Mr J Dunne",
     "key": "staying",
@@ -40144,6 +40204,24 @@
     "places": 66,
     "win_pct": 6.6,
     "place_pct": 24.2
+   },
+   "trainer_at_course": {
+    "name": "Noel C. Kelly",
+    "key": "Naas",
+    "runs": 16,
+    "wins": 2,
+    "places": 2,
+    "win_pct": 12.5,
+    "place_pct": 12.5
+   },
+   "trainer_at_distance": {
+    "name": "Noel C. Kelly",
+    "key": "staying",
+    "runs": 814,
+    "wins": 67,
+    "places": 164,
+    "win_pct": 8.2,
+    "place_pct": 20.1
    },
    "days_since_last_run": 212,
    "ident": {
