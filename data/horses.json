@@ -1,6 +1,6 @@
 {
  "schema": "horses_v5",
- "generated_at": "2026-12-14T07:00:03Z",
+ "generated_at": "2026-12-14T12:00:04Z",
  "source": "Historical race results",
  "note": "Every figure is computed using only races run STRICTLY BEFORE the race it describes — the `as_of` date on each horse. Groups with fewer than two runs are omitted rather than shown as a rate, because a 100% strike rate over one run is noise wearing the clothes of a finding. Our archive runs to 2026-12-13: a horse that ran after that date has those runs missing here, so read `career` as what we hold, not as a complete record.",
  "history_depth": {
@@ -19,7 +19,7 @@
   "still_missing": 869,
   "note": "Sire totals count the progeny we hold. Breeding is complete for races up to 2026-07-22. After that date our live source carries it for about half of runners; we recover most of the rest from the same horse's other races, but not all. Recent races are therefore under-counted in sire totals."
  },
- "collected_through": "2026-12-14T06:00:01Z",
+ "collected_through": "2026-12-14T11:00:02Z",
  "distance_bands": [
   {
    "key": "sprint",
@@ -3795,7 +3795,7 @@
     "off_utc": "2026-12-14T11:50:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-14",
    "status": "has_history",
@@ -4814,7 +4814,7 @@
     "off_utc": "2026-12-14T11:50:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "reserve"
+    "runner_status": "runner"
    },
    "as_of": "2026-12-14",
    "status": "has_history",
@@ -4863,6 +4863,14 @@
      "place_pct": 0.0
     }
    ],
+   "jockey": {
+    "name": "Josh Williamson(3)",
+    "runs": 391,
+    "wins": 33,
+    "places": 104,
+    "win_pct": 8.4,
+    "place_pct": 26.6
+   },
    "trainer": {
     "name": "Ms Helen P Markham",
     "runs": 151,
@@ -4887,6 +4895,23 @@
     "win_pct": 5.6,
     "place_pct": 25.4
    },
+   "jockey_trainer": {
+    "jockey": "Josh Williamson(3)",
+    "trainer": "Ms Helen P Markham",
+    "runs": 13,
+    "wins": 1,
+    "places": 3,
+    "win_pct": 7.7,
+    "place_pct": 23.1
+   },
+   "jockey_here": {
+    "name": "Josh Williamson(3)",
+    "runs": 2,
+    "wins": 0,
+    "places": 0,
+    "win_pct": 0.0,
+    "place_pct": 0.0
+   },
    "trainer_here": {
     "name": "Ms Helen P Markham",
     "runs": 6,
@@ -4894,6 +4919,15 @@
     "places": 0,
     "win_pct": 0.0,
     "place_pct": 0.0
+   },
+   "jockey_at_distance": {
+    "name": "Josh Williamson(3)",
+    "key": "staying",
+    "runs": 388,
+    "wins": 33,
+    "places": 104,
+    "win_pct": 8.5,
+    "place_pct": 26.8
    },
    "trainer_at_distance": {
     "name": "Ms Helen P Markham",
@@ -12953,7 +12987,7 @@
     "off_utc": "2026-12-14T12:50:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-14",
    "status": "debut",
@@ -17988,14 +18022,6 @@
     "win_pct": 6.2,
     "place_pct": 20.5
    },
-   "trainer": {
-    "name": "Noel C. Kelly",
-    "runs": 1001,
-    "wins": 81,
-    "places": 199,
-    "win_pct": 8.1,
-    "place_pct": 19.9
-   },
    "sire": {
     "name": "Pillar Coral",
     "runs": 222,
@@ -18011,15 +18037,6 @@
     "places": 53,
     "win_pct": 6.3,
     "place_pct": 23.9
-   },
-   "jockey_trainer": {
-    "jockey": "Simon Torrens",
-    "trainer": "Noel C. Kelly",
-    "runs": 68,
-    "wins": 1,
-    "places": 5,
-    "win_pct": 1.5,
-    "place_pct": 7.4
    },
    "jockey_at_course": {
     "name": "Simon Torrens",
@@ -18038,24 +18055,6 @@
     "places": 471,
     "win_pct": 6.2,
     "place_pct": 20.5
-   },
-   "trainer_at_course": {
-    "name": "Noel C. Kelly",
-    "key": "Naas",
-    "runs": 16,
-    "wins": 2,
-    "places": 2,
-    "win_pct": 12.5,
-    "place_pct": 12.5
-   },
-   "trainer_at_distance": {
-    "name": "Noel C. Kelly",
-    "key": "staying",
-    "runs": 814,
-    "wins": 67,
-    "places": 164,
-    "win_pct": 8.2,
-    "place_pct": 20.1
    },
    "recent_90d": {
     "days": 90,
@@ -22211,7 +22210,7 @@
     "off_utc": "2026-12-14T13:50:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-14",
    "status": "has_history",
@@ -22336,7 +22335,7 @@
     "off_utc": "2026-12-14T13:50:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-14",
    "status": "has_history",
@@ -27555,7 +27554,7 @@
     "off_utc": "2026-12-14T14:20:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-14",
    "status": "has_history",
@@ -34408,7 +34407,7 @@
     "off_utc": "2026-12-14T14:50:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-14",
    "status": "has_history",
@@ -36733,7 +36732,7 @@
     "off_utc": "2026-12-14T14:50:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "reserve"
+    "runner_status": "runner"
    },
    "as_of": "2026-12-14",
    "status": "has_history",
@@ -36774,6 +36773,14 @@
      "place_pct": 0.0
     }
    ],
+   "jockey": {
+    "name": "Alan O'Sullivan(5)",
+    "runs": 346,
+    "wins": 30,
+    "places": 92,
+    "win_pct": 8.7,
+    "place_pct": 26.6
+   },
    "trainer": {
     "name": "P. A. Fahy",
     "runs": 918,
@@ -36805,6 +36812,15 @@
     "places": 0,
     "win_pct": 0.0,
     "place_pct": 0.0
+   },
+   "jockey_at_distance": {
+    "name": "Alan O'Sullivan(5)",
+    "key": "staying",
+    "runs": 345,
+    "wins": 30,
+    "places": 92,
+    "win_pct": 8.7,
+    "place_pct": 26.7
    },
    "trainer_at_course": {
     "name": "P. A. Fahy",
@@ -40104,14 +40120,6 @@
     "win_pct": 6.5,
     "place_pct": 23.8
    },
-   "trainer": {
-    "name": "Noel C. Kelly",
-    "runs": 1001,
-    "wins": 81,
-    "places": 199,
-    "win_pct": 8.1,
-    "place_pct": 19.9
-   },
    "sire": {
     "name": "Dark Angel",
     "runs": 10275,
@@ -40128,14 +40136,6 @@
     "win_pct": 8.9,
     "place_pct": 27.7
    },
-   "trainer_here": {
-    "name": "Noel C. Kelly",
-    "runs": 30,
-    "wins": 4,
-    "places": 7,
-    "win_pct": 13.3,
-    "place_pct": 23.3
-   },
    "jockey_at_distance": {
     "name": "Mr J Dunne",
     "key": "staying",
@@ -40144,24 +40144,6 @@
     "places": 66,
     "win_pct": 6.6,
     "place_pct": 24.2
-   },
-   "trainer_at_course": {
-    "name": "Noel C. Kelly",
-    "key": "Naas",
-    "runs": 16,
-    "wins": 2,
-    "places": 2,
-    "win_pct": 12.5,
-    "place_pct": 12.5
-   },
-   "trainer_at_distance": {
-    "name": "Noel C. Kelly",
-    "key": "staying",
-    "runs": 814,
-    "wins": 67,
-    "places": 164,
-    "win_pct": 8.2,
-    "place_pct": 20.1
    },
    "days_since_last_run": 212,
    "ident": {
