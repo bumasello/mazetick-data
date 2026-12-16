@@ -1,6 +1,6 @@
 {
  "schema": "horses_v5",
- "generated_at": "2026-12-16T12:00:03Z",
+ "generated_at": "2026-12-16T16:00:03Z",
  "source": "Historical race results",
  "note": "Every figure is computed using only races run STRICTLY BEFORE the race it describes — the `as_of` date on each horse. Groups with fewer than two runs are omitted rather than shown as a rate, because a 100% strike rate over one run is noise wearing the clothes of a finding. Our archive runs to 2026-12-15: a horse that ran after that date has those runs missing here, so read `career` as what we hold, not as a complete record.",
  "history_depth": {
@@ -19,7 +19,7 @@
   "still_missing": 868,
   "note": "Sire totals count the progeny we hold. Breeding is complete for races up to 2026-07-22. After that date our live source carries it for about half of runners; we recover most of the rest from the same horse's other races, but not all. Recent races are therefore under-counted in sire totals."
  },
- "collected_through": "2026-12-16T11:00:01Z",
+ "collected_through": "2026-12-16T15:00:01Z",
  "distance_bands": [
   {
    "key": "sprint",
@@ -20485,7 +20485,7 @@
     "off_utc": "2026-12-16T14:45:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-16",
    "status": "has_history",
@@ -31009,7 +31009,7 @@
     "off_utc": "2026-12-16T16:15:00+00:00",
     "going": "soft",
     "distance": "sprint",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-16",
    "status": "has_history",
@@ -53632,7 +53632,7 @@
     "off_utc": "2026-12-16T18:30:00+00:00",
     "going": "good",
     "distance": "mile",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-16",
    "status": "has_history",
@@ -54366,7 +54366,7 @@
     "off_utc": "2026-12-16T18:30:00+00:00",
     "going": "good",
     "distance": "mile",
-    "runner_status": "reserve"
+    "runner_status": "runner"
    },
    "as_of": "2026-12-16",
    "status": "has_history",
@@ -54431,6 +54431,14 @@
      "place_pct": 0.0
     }
    ],
+   "jockey": {
+    "name": "Patrick McGettigan(5)",
+    "runs": 332,
+    "wins": 23,
+    "places": 77,
+    "win_pct": 6.9,
+    "place_pct": 23.2
+   },
    "trainer": {
     "name": "Seamus G O'Donnell",
     "runs": 111,
@@ -54462,6 +54470,24 @@
     "places": 0,
     "win_pct": 0.0,
     "place_pct": 0.0
+   },
+   "jockey_at_course": {
+    "name": "Patrick McGettigan(5)",
+    "key": "Dundalk (AW)",
+    "runs": 115,
+    "wins": 9,
+    "places": 30,
+    "win_pct": 7.8,
+    "place_pct": 26.1
+   },
+   "jockey_at_distance": {
+    "name": "Patrick McGettigan(5)",
+    "key": "mile",
+    "runs": 135,
+    "wins": 10,
+    "places": 28,
+    "win_pct": 7.4,
+    "place_pct": 20.7
    },
    "trainer_at_course": {
     "name": "Seamus G O'Donnell",
@@ -54507,7 +54533,7 @@
     "off_utc": "2026-12-16T18:30:00+00:00",
     "going": "good",
     "distance": "mile",
-    "runner_status": "reserve"
+    "runner_status": "runner"
    },
    "as_of": "2026-12-16",
    "status": "has_history",
@@ -54604,6 +54630,14 @@
      "place_pct": 0.0
     }
    ],
+   "jockey": {
+    "name": "Nina Doherty(10)",
+    "runs": 35,
+    "wins": 2,
+    "places": 12,
+    "win_pct": 5.7,
+    "place_pct": 34.3
+   },
    "trainer": {
     "name": "Thomas Coyle",
     "runs": 312,
@@ -54628,6 +54662,14 @@
     "win_pct": 15.5,
     "place_pct": 40.6
    },
+   "jockey_here": {
+    "name": "Nina Doherty(10)",
+    "runs": 2,
+    "wins": 0,
+    "places": 0,
+    "win_pct": 0.0,
+    "place_pct": 0.0
+   },
    "trainer_here": {
     "name": "Thomas Coyle",
     "runs": 13,
@@ -54635,6 +54677,24 @@
     "places": 0,
     "win_pct": 0.0,
     "place_pct": 0.0
+   },
+   "jockey_at_course": {
+    "name": "Nina Doherty(10)",
+    "key": "Dundalk (AW)",
+    "runs": 25,
+    "wins": 2,
+    "places": 10,
+    "win_pct": 8.0,
+    "place_pct": 40.0
+   },
+   "jockey_at_distance": {
+    "name": "Nina Doherty(10)",
+    "key": "mile",
+    "runs": 16,
+    "wins": 0,
+    "places": 5,
+    "win_pct": 0.0,
+    "place_pct": 31.2
    },
    "trainer_at_course": {
     "name": "Thomas Coyle",
@@ -56923,7 +56983,7 @@
     "off_utc": "2026-12-16T19:00:00+00:00",
     "going": "good",
     "distance": "mile",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-16",
    "status": "has_history",
@@ -61937,7 +61997,7 @@
     "off_utc": "2026-12-16T19:45:00+00:00",
     "going": "soft",
     "distance": "sprint",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-16",
    "status": "has_history",
@@ -63301,7 +63361,7 @@
     "off_utc": "2026-12-16T19:45:00+00:00",
     "going": "soft",
     "distance": "sprint",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-16",
    "status": "has_history",
