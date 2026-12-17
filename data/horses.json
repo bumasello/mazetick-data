@@ -1,6 +1,6 @@
 {
  "schema": "horses_v5",
- "generated_at": "2026-12-17T07:00:03Z",
+ "generated_at": "2026-12-17T12:00:03Z",
  "source": "Historical race results",
  "note": "Every figure is computed using only races run STRICTLY BEFORE the race it describes — the `as_of` date on each horse. Groups with fewer than two runs are omitted rather than shown as a rate, because a 100% strike rate over one run is noise wearing the clothes of a finding. Our archive runs to 2026-12-16: a horse that ran after that date has those runs missing here, so read `career` as what we hold, not as a complete record.",
  "history_depth": {
@@ -19,7 +19,7 @@
   "still_missing": 866,
   "note": "Sire totals count the progeny we hold. Breeding is complete for races up to 2026-07-22. After that date our live source carries it for about half of runners; we recover most of the rest from the same horse's other races, but not all. Recent races are therefore under-counted in sire totals."
  },
- "collected_through": "2026-12-17T06:00:01Z",
+ "collected_through": "2026-12-17T11:00:02Z",
  "distance_bands": [
   {
    "key": "sprint",
@@ -2751,7 +2751,7 @@
     "off_utc": "2026-12-17T11:40:00+00:00",
     "going": "good",
     "distance": "mile",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-17",
    "status": "has_history",
@@ -3704,7 +3704,7 @@
     "off_utc": "2026-12-17T12:04:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-17",
    "status": "has_history",
@@ -10872,7 +10872,7 @@
     "off_utc": "2026-12-17T12:34:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-17",
    "status": "has_history",
@@ -19619,12 +19619,12 @@
    "by_course": [],
    "by_distance": [],
    "jockey": {
-    "name": "Liam Harrison",
-    "runs": 1066,
-    "wins": 132,
-    "places": 393,
-    "win_pct": 12.4,
-    "place_pct": 36.9
+    "name": "Bryan Carver",
+    "runs": 1387,
+    "wins": 175,
+    "places": 500,
+    "win_pct": 12.6,
+    "place_pct": 36.0
    },
    "trainer": {
     "name": "Dean Summersby",
@@ -19650,23 +19650,32 @@
     "win_pct": 13.7,
     "place_pct": 38.7
    },
+   "jockey_trainer": {
+    "jockey": "Bryan Carver",
+    "trainer": "Dean Summersby",
+    "runs": 49,
+    "wins": 2,
+    "places": 16,
+    "win_pct": 4.1,
+    "place_pct": 32.7
+   },
    "jockey_at_course": {
-    "name": "Liam Harrison",
+    "name": "Bryan Carver",
     "key": "Exeter",
-    "runs": 29,
-    "wins": 3,
-    "places": 7,
-    "win_pct": 10.3,
-    "place_pct": 24.1
+    "runs": 144,
+    "wins": 28,
+    "places": 58,
+    "win_pct": 19.4,
+    "place_pct": 40.3
    },
    "jockey_at_distance": {
-    "name": "Liam Harrison",
+    "name": "Bryan Carver",
     "key": "staying",
-    "runs": 1066,
-    "wins": 132,
-    "places": 393,
-    "win_pct": 12.4,
-    "place_pct": 36.9
+    "runs": 1387,
+    "wins": 175,
+    "places": 500,
+    "win_pct": 12.6,
+    "place_pct": 36.0
    },
    "trainer_at_course": {
     "name": "Dean Summersby",
@@ -19703,7 +19712,7 @@
     "off_utc": "2026-12-17T13:15:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-17",
    "status": "no_record",
@@ -21151,12 +21160,12 @@
     }
    ],
    "jockey": {
-    "name": "Chad Bament(5)",
-    "runs": 138,
-    "wins": 25,
-    "places": 59,
-    "win_pct": 18.1,
-    "place_pct": 42.8
+    "name": "Ben Godfrey",
+    "runs": 876,
+    "wins": 91,
+    "places": 290,
+    "win_pct": 10.4,
+    "place_pct": 33.1
    },
    "trainer": {
     "name": "Anthony Honeyball",
@@ -21183,13 +21192,13 @@
     "place_pct": 36.4
    },
    "jockey_trainer": {
-    "jockey": "Chad Bament(5)",
+    "jockey": "Ben Godfrey",
     "trainer": "Anthony Honeyball",
-    "runs": 71,
-    "wins": 17,
-    "places": 41,
-    "win_pct": 23.9,
-    "place_pct": 57.7
+    "runs": 285,
+    "wins": 48,
+    "places": 136,
+    "win_pct": 16.8,
+    "place_pct": 47.7
    },
    "trainer_here": {
     "name": "Anthony Honeyball",
@@ -21200,22 +21209,22 @@
     "place_pct": 50.0
    },
    "jockey_at_course": {
-    "name": "Chad Bament(5)",
+    "name": "Ben Godfrey",
     "key": "Exeter",
-    "runs": 17,
-    "wins": 2,
-    "places": 4,
-    "win_pct": 11.8,
-    "place_pct": 23.5
+    "runs": 69,
+    "wins": 6,
+    "places": 18,
+    "win_pct": 8.7,
+    "place_pct": 26.1
    },
    "jockey_at_distance": {
-    "name": "Chad Bament(5)",
+    "name": "Ben Godfrey",
     "key": "staying",
-    "runs": 138,
-    "wins": 25,
-    "places": 59,
-    "win_pct": 18.1,
-    "place_pct": 42.8
+    "runs": 876,
+    "wins": 91,
+    "places": 290,
+    "win_pct": 10.4,
+    "place_pct": 33.1
    },
    "trainer_at_course": {
     "name": "Anthony Honeyball",
@@ -27295,7 +27304,7 @@
     "off_utc": "2026-12-17T13:40:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-17",
    "status": "has_history",
@@ -30517,7 +30526,7 @@
     "off_utc": "2026-12-17T13:51:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-17",
    "status": "has_history",
@@ -33745,7 +33754,7 @@
     "off_utc": "2026-12-17T13:57:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-17",
    "status": "has_history",
@@ -43004,7 +43013,7 @@
     "off_utc": "2026-12-17T14:27:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-17",
    "status": "has_history",
@@ -49959,7 +49968,7 @@
     "off_utc": "2026-12-17T14:57:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-17",
    "status": "has_history",
@@ -51746,7 +51755,7 @@
     "off_utc": "2026-12-17T14:57:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-17",
    "status": "has_history",
@@ -52482,7 +52491,7 @@
     "off_utc": "2026-12-17T14:57:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "reserve"
+    "runner_status": "runner"
    },
    "as_of": "2026-12-17",
    "status": "has_history",
@@ -52514,6 +52523,14 @@
      "place_pct": 0.0
     }
    ],
+   "jockey": {
+    "name": "Sam Ewing",
+    "runs": 2047,
+    "wins": 198,
+    "places": 581,
+    "win_pct": 9.7,
+    "place_pct": 28.4
+   },
    "trainer": {
     "name": "Gordon Elliott",
     "runs": 8886,
@@ -52537,6 +52554,33 @@
     "places": 395,
     "win_pct": 16.9,
     "place_pct": 44.8
+   },
+   "jockey_trainer": {
+    "jockey": "Sam Ewing",
+    "trainer": "Gordon Elliott",
+    "runs": 751,
+    "wins": 87,
+    "places": 255,
+    "win_pct": 11.6,
+    "place_pct": 34.0
+   },
+   "jockey_at_course": {
+    "name": "Sam Ewing",
+    "key": "Punchestown",
+    "runs": 133,
+    "wins": 10,
+    "places": 40,
+    "win_pct": 7.5,
+    "place_pct": 30.1
+   },
+   "jockey_at_distance": {
+    "name": "Sam Ewing",
+    "key": "staying",
+    "runs": 1414,
+    "wins": 131,
+    "places": 419,
+    "win_pct": 9.3,
+    "place_pct": 29.6
    },
    "trainer_at_course": {
     "name": "Gordon Elliott",
@@ -52590,7 +52634,7 @@
     "off_utc": "2026-12-17T14:57:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "reserve"
+    "runner_status": "runner"
    },
    "as_of": "2026-12-17",
    "status": "has_history",
@@ -52604,6 +52648,14 @@
    "by_going": [],
    "by_course": [],
    "by_distance": [],
+   "jockey": {
+    "name": "Harry Cobden",
+    "runs": 3639,
+    "wins": 790,
+    "places": 1858,
+    "win_pct": 21.7,
+    "place_pct": 51.1
+   },
    "trainer": {
     "name": "E Bolger",
     "runs": 661,
@@ -52627,6 +52679,24 @@
     "places": 430,
     "win_pct": 13.5,
     "place_pct": 37.9
+   },
+   "jockey_at_course": {
+    "name": "Harry Cobden",
+    "key": "Punchestown",
+    "runs": 17,
+    "wins": 1,
+    "places": 6,
+    "win_pct": 5.9,
+    "place_pct": 35.3
+   },
+   "jockey_at_distance": {
+    "name": "Harry Cobden",
+    "key": "staying",
+    "runs": 3634,
+    "wins": 789,
+    "places": 1857,
+    "win_pct": 21.7,
+    "place_pct": 51.1
    },
    "trainer_at_course": {
     "name": "E Bolger",
@@ -56074,12 +56144,12 @@
     }
    ],
    "jockey": {
-    "name": "Liam Harrison",
-    "runs": 1066,
-    "wins": 132,
-    "places": 393,
-    "win_pct": 12.4,
-    "place_pct": 36.9
+    "name": "Bryan Carver",
+    "runs": 1387,
+    "wins": 175,
+    "places": 500,
+    "win_pct": 12.6,
+    "place_pct": 36.0
    },
    "trainer": {
     "name": "Dean Summersby",
@@ -56105,6 +56175,23 @@
     "win_pct": 11.9,
     "place_pct": 34.5
    },
+   "jockey_trainer": {
+    "jockey": "Bryan Carver",
+    "trainer": "Dean Summersby",
+    "runs": 49,
+    "wins": 2,
+    "places": 16,
+    "win_pct": 4.1,
+    "place_pct": 32.7
+   },
+   "jockey_here": {
+    "name": "Bryan Carver",
+    "runs": 4,
+    "wins": 0,
+    "places": 2,
+    "win_pct": 0.0,
+    "place_pct": 50.0
+   },
    "trainer_here": {
     "name": "Dean Summersby",
     "runs": 5,
@@ -56114,22 +56201,22 @@
     "place_pct": 40.0
    },
    "jockey_at_course": {
-    "name": "Liam Harrison",
+    "name": "Bryan Carver",
     "key": "Exeter",
-    "runs": 29,
-    "wins": 3,
-    "places": 7,
-    "win_pct": 10.3,
-    "place_pct": 24.1
+    "runs": 144,
+    "wins": 28,
+    "places": 58,
+    "win_pct": 19.4,
+    "place_pct": 40.3
    },
    "jockey_at_distance": {
-    "name": "Liam Harrison",
+    "name": "Bryan Carver",
     "key": "staying",
-    "runs": 1066,
-    "wins": 132,
-    "places": 393,
-    "win_pct": 12.4,
-    "place_pct": 36.9
+    "runs": 1387,
+    "wins": 175,
+    "places": 500,
+    "win_pct": 12.6,
+    "place_pct": 36.0
    },
    "trainer_at_course": {
     "name": "Dean Summersby",
