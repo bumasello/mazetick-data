@@ -1,6 +1,6 @@
 {
  "schema": "horses_v5",
- "generated_at": "2026-12-17T12:00:03Z",
+ "generated_at": "2026-12-17T16:00:03Z",
  "source": "Historical race results",
  "note": "Every figure is computed using only races run STRICTLY BEFORE the race it describes — the `as_of` date on each horse. Groups with fewer than two runs are omitted rather than shown as a rate, because a 100% strike rate over one run is noise wearing the clothes of a finding. Our archive runs to 2026-12-16: a horse that ran after that date has those runs missing here, so read `career` as what we hold, not as a complete record.",
  "history_depth": {
@@ -19,7 +19,7 @@
   "still_missing": 866,
   "note": "Sire totals count the progeny we hold. Breeding is complete for races up to 2026-07-22. After that date our live source carries it for about half of runners; we recover most of the rest from the same horse's other races, but not all. Recent races are therefore under-counted in sire totals."
  },
- "collected_through": "2026-12-17T11:00:02Z",
+ "collected_through": "2026-12-17T15:00:01Z",
  "distance_bands": [
   {
    "key": "sprint",
@@ -2402,7 +2402,7 @@
     "off_utc": "2026-12-17T11:40:00+00:00",
     "going": "good",
     "distance": "mile",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-17",
    "status": "has_history",
@@ -3192,7 +3192,7 @@
     "off_utc": "2026-12-17T12:04:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-17",
    "status": "has_history",
@@ -7572,7 +7572,7 @@
     "off_utc": "2026-12-17T12:27:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-17",
    "status": "has_history",
@@ -18853,12 +18853,12 @@
     }
    ],
    "jockey": {
-    "name": "Stevie Donohoe",
-    "runs": 998,
-    "wins": 104,
-    "places": 319,
-    "win_pct": 10.4,
-    "place_pct": 32.0
+    "name": "Rowan Scott",
+    "runs": 2947,
+    "wins": 272,
+    "places": 861,
+    "win_pct": 9.2,
+    "place_pct": 29.2
    },
    "trainer": {
     "name": "Ollie Sangster",
@@ -18884,23 +18884,6 @@
     "win_pct": 9.9,
     "place_pct": 30.5
    },
-   "jockey_trainer": {
-    "jockey": "Stevie Donohoe",
-    "trainer": "Ollie Sangster",
-    "runs": 69,
-    "wins": 10,
-    "places": 21,
-    "win_pct": 14.5,
-    "place_pct": 30.4
-   },
-   "jockey_here": {
-    "name": "Stevie Donohoe",
-    "runs": 2,
-    "wins": 0,
-    "places": 0,
-    "win_pct": 0.0,
-    "place_pct": 0.0
-   },
    "trainer_here": {
     "name": "Ollie Sangster",
     "runs": 2,
@@ -18910,22 +18893,22 @@
     "place_pct": 0.0
    },
    "jockey_at_course": {
-    "name": "Stevie Donohoe",
+    "name": "Rowan Scott",
     "key": "Lingfield (AW)",
-    "runs": 68,
-    "wins": 3,
-    "places": 19,
-    "win_pct": 4.4,
-    "place_pct": 27.9
+    "runs": 18,
+    "wins": 2,
+    "places": 8,
+    "win_pct": 11.1,
+    "place_pct": 44.4
    },
    "jockey_at_distance": {
-    "name": "Stevie Donohoe",
+    "name": "Rowan Scott",
     "key": "sprint",
-    "runs": 234,
-    "wins": 27,
-    "places": 65,
-    "win_pct": 11.5,
-    "place_pct": 27.8
+    "runs": 1387,
+    "wins": 131,
+    "places": 422,
+    "win_pct": 9.4,
+    "place_pct": 30.4
    },
    "trainer_at_course": {
     "name": "Ollie Sangster",
@@ -21118,7 +21101,7 @@
     "off_utc": "2026-12-17T13:15:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-17",
    "status": "has_history",
@@ -23721,12 +23704,12 @@
     }
    ],
    "jockey": {
-    "name": "Paddy Hanlon(5)",
-    "runs": 480,
-    "wins": 26,
-    "places": 122,
-    "win_pct": 5.4,
-    "place_pct": 25.4
+    "name": "Donagh Meyler",
+    "runs": 2038,
+    "wins": 163,
+    "places": 527,
+    "win_pct": 8.0,
+    "place_pct": 25.9
    },
    "trainer": {
     "name": "John Joseph Hanlon",
@@ -23752,23 +23735,6 @@
     "win_pct": 9.6,
     "place_pct": 32.9
    },
-   "jockey_trainer": {
-    "jockey": "Paddy Hanlon(5)",
-    "trainer": "John Joseph Hanlon",
-    "runs": 308,
-    "wins": 17,
-    "places": 80,
-    "win_pct": 5.5,
-    "place_pct": 26.0
-   },
-   "jockey_here": {
-    "name": "Paddy Hanlon(5)",
-    "runs": 3,
-    "wins": 0,
-    "places": 0,
-    "win_pct": 0.0,
-    "place_pct": 0.0
-   },
    "trainer_here": {
     "name": "John Joseph Hanlon",
     "runs": 13,
@@ -23778,22 +23744,22 @@
     "place_pct": 30.8
    },
    "jockey_at_course": {
-    "name": "Paddy Hanlon(5)",
+    "name": "Donagh Meyler",
     "key": "Punchestown",
-    "runs": 25,
-    "wins": 1,
-    "places": 3,
-    "win_pct": 4.0,
-    "place_pct": 12.0
+    "runs": 186,
+    "wins": 14,
+    "places": 48,
+    "win_pct": 7.5,
+    "place_pct": 25.8
    },
    "jockey_at_distance": {
-    "name": "Paddy Hanlon(5)",
+    "name": "Donagh Meyler",
     "key": "staying",
-    "runs": 480,
-    "wins": 26,
-    "places": 122,
-    "win_pct": 5.4,
-    "place_pct": 25.4
+    "runs": 2038,
+    "wins": 163,
+    "places": 527,
+    "win_pct": 8.0,
+    "place_pct": 25.9
    },
    "trainer_at_course": {
     "name": "John Joseph Hanlon",
@@ -33016,12 +32982,12 @@
     }
    ],
    "jockey": {
-    "name": "Paddy Hanlon(5)",
-    "runs": 480,
-    "wins": 26,
-    "places": 122,
-    "win_pct": 5.4,
-    "place_pct": 25.4
+    "name": "Harry Sexton(7)",
+    "runs": 442,
+    "wins": 18,
+    "places": 75,
+    "win_pct": 4.1,
+    "place_pct": 17.0
    },
    "trainer": {
     "name": "John Joseph Hanlon",
@@ -33048,21 +33014,13 @@
     "place_pct": 38.7
    },
    "jockey_trainer": {
-    "jockey": "Paddy Hanlon(5)",
+    "jockey": "Harry Sexton(7)",
     "trainer": "John Joseph Hanlon",
-    "runs": 308,
-    "wins": 17,
-    "places": 80,
-    "win_pct": 5.5,
-    "place_pct": 26.0
-   },
-   "jockey_here": {
-    "name": "Paddy Hanlon(5)",
-    "runs": 3,
-    "wins": 0,
-    "places": 0,
-    "win_pct": 0.0,
-    "place_pct": 0.0
+    "runs": 87,
+    "wins": 3,
+    "places": 14,
+    "win_pct": 3.4,
+    "place_pct": 16.1
    },
    "trainer_here": {
     "name": "John Joseph Hanlon",
@@ -33073,22 +33031,22 @@
     "place_pct": 0.0
    },
    "jockey_at_course": {
-    "name": "Paddy Hanlon(5)",
+    "name": "Harry Sexton(7)",
     "key": "Punchestown",
-    "runs": 25,
+    "runs": 37,
     "wins": 1,
-    "places": 3,
-    "win_pct": 4.0,
-    "place_pct": 12.0
+    "places": 6,
+    "win_pct": 2.7,
+    "place_pct": 16.2
    },
    "jockey_at_distance": {
-    "name": "Paddy Hanlon(5)",
+    "name": "Harry Sexton(7)",
     "key": "staying",
-    "runs": 480,
-    "wins": 26,
-    "places": 122,
-    "win_pct": 5.4,
-    "place_pct": 25.4
+    "runs": 439,
+    "wins": 18,
+    "places": 75,
+    "win_pct": 4.1,
+    "place_pct": 17.1
    },
    "trainer_at_course": {
     "name": "John Joseph Hanlon",
@@ -39993,12 +39951,12 @@
     }
    ],
    "jockey": {
-    "name": "James Bowen",
-    "runs": 2561,
-    "wins": 372,
-    "places": 1141,
-    "win_pct": 14.5,
-    "place_pct": 44.6
+    "name": "Dylan Johnston",
+    "runs": 686,
+    "wins": 84,
+    "places": 264,
+    "win_pct": 12.2,
+    "place_pct": 38.5
    },
    "trainer": {
     "name": "Mickey Bowen",
@@ -40024,40 +39982,23 @@
     "win_pct": 12.6,
     "place_pct": 35.3
    },
-   "jockey_trainer": {
-    "jockey": "James Bowen",
-    "trainer": "Mickey Bowen",
-    "runs": 124,
-    "wins": 17,
-    "places": 71,
-    "win_pct": 13.7,
-    "place_pct": 57.3
-   },
-   "jockey_here": {
-    "name": "James Bowen",
-    "runs": 2,
-    "wins": 0,
-    "places": 1,
-    "win_pct": 0.0,
+   "jockey_at_course": {
+    "name": "Dylan Johnston",
+    "key": "Ffos Las",
+    "runs": 32,
+    "wins": 4,
+    "places": 16,
+    "win_pct": 12.5,
     "place_pct": 50.0
    },
-   "jockey_at_course": {
-    "name": "James Bowen",
-    "key": "Ffos Las",
-    "runs": 186,
-    "wins": 22,
-    "places": 82,
-    "win_pct": 11.8,
-    "place_pct": 44.1
-   },
    "jockey_at_distance": {
-    "name": "James Bowen",
+    "name": "Dylan Johnston",
     "key": "staying",
-    "runs": 2559,
-    "wins": 372,
-    "places": 1141,
-    "win_pct": 14.5,
-    "place_pct": 44.6
+    "runs": 685,
+    "wins": 84,
+    "places": 264,
+    "win_pct": 12.3,
+    "place_pct": 38.5
    },
    "trainer_at_course": {
     "name": "Mickey Bowen",
@@ -45717,7 +45658,7 @@
     "off_utc": "2026-12-17T14:45:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-17",
    "status": "has_history",
@@ -51069,12 +51010,12 @@
     }
    ],
    "jockey": {
-    "name": "Paddy Hanlon(5)",
-    "runs": 480,
-    "wins": 26,
-    "places": 122,
-    "win_pct": 5.4,
-    "place_pct": 25.4
+    "name": "Alan O'Sullivan(5)",
+    "runs": 347,
+    "wins": 30,
+    "places": 93,
+    "win_pct": 8.6,
+    "place_pct": 26.8
    },
    "trainer": {
     "name": "John Joseph Hanlon",
@@ -51100,23 +51041,6 @@
     "win_pct": 13.6,
     "place_pct": 37.0
    },
-   "jockey_trainer": {
-    "jockey": "Paddy Hanlon(5)",
-    "trainer": "John Joseph Hanlon",
-    "runs": 308,
-    "wins": 17,
-    "places": 80,
-    "win_pct": 5.5,
-    "place_pct": 26.0
-   },
-   "jockey_here": {
-    "name": "Paddy Hanlon(5)",
-    "runs": 3,
-    "wins": 0,
-    "places": 1,
-    "win_pct": 0.0,
-    "place_pct": 33.3
-   },
    "trainer_here": {
     "name": "John Joseph Hanlon",
     "runs": 8,
@@ -51126,22 +51050,22 @@
     "place_pct": 12.5
    },
    "jockey_at_course": {
-    "name": "Paddy Hanlon(5)",
+    "name": "Alan O'Sullivan(5)",
     "key": "Punchestown",
-    "runs": 25,
-    "wins": 1,
-    "places": 3,
-    "win_pct": 4.0,
-    "place_pct": 12.0
+    "runs": 19,
+    "wins": 2,
+    "places": 8,
+    "win_pct": 10.5,
+    "place_pct": 42.1
    },
    "jockey_at_distance": {
-    "name": "Paddy Hanlon(5)",
+    "name": "Alan O'Sullivan(5)",
     "key": "staying",
-    "runs": 480,
-    "wins": 26,
-    "places": 122,
-    "win_pct": 5.4,
-    "place_pct": 25.4
+    "runs": 346,
+    "wins": 30,
+    "places": 93,
+    "win_pct": 8.7,
+    "place_pct": 26.9
    },
    "trainer_at_course": {
     "name": "John Joseph Hanlon",
@@ -52634,7 +52558,7 @@
     "off_utc": "2026-12-17T14:57:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-17",
    "status": "has_history",
@@ -57422,12 +57346,12 @@
    "by_course": [],
    "by_distance": [],
    "jockey": {
-    "name": "James Bowen",
-    "runs": 2561,
-    "wins": 372,
-    "places": 1141,
-    "win_pct": 14.5,
-    "place_pct": 44.6
+    "name": "Callum Pritchard",
+    "runs": 581,
+    "wins": 64,
+    "places": 225,
+    "win_pct": 11.0,
+    "place_pct": 38.7
    },
    "trainer": {
     "name": "Nicky Martin",
@@ -57453,32 +57377,23 @@
     "win_pct": 12.3,
     "place_pct": 35.2
    },
-   "jockey_trainer": {
-    "jockey": "James Bowen",
-    "trainer": "Nicky Martin",
-    "runs": 58,
-    "wins": 6,
-    "places": 25,
-    "win_pct": 10.3,
-    "place_pct": 43.1
-   },
    "jockey_at_course": {
-    "name": "James Bowen",
+    "name": "Callum Pritchard",
     "key": "Ffos Las",
-    "runs": 186,
-    "wins": 22,
-    "places": 82,
-    "win_pct": 11.8,
-    "place_pct": 44.1
+    "runs": 39,
+    "wins": 2,
+    "places": 10,
+    "win_pct": 5.1,
+    "place_pct": 25.6
    },
    "jockey_at_distance": {
-    "name": "James Bowen",
+    "name": "Callum Pritchard",
     "key": "staying",
-    "runs": 2559,
-    "wins": 372,
-    "places": 1141,
-    "win_pct": 14.5,
-    "place_pct": 44.6
+    "runs": 581,
+    "wins": 64,
+    "places": 225,
+    "win_pct": 11.0,
+    "place_pct": 38.7
    },
    "trainer_at_course": {
     "name": "Nicky Martin",
@@ -58662,7 +58577,7 @@
     "off_utc": "2026-12-17T15:27:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-17",
    "status": "has_history",
@@ -59125,7 +59040,7 @@
     "off_utc": "2026-12-17T15:45:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-17",
    "status": "has_history",
