@@ -1,6 +1,6 @@
 {
  "schema": "horses_v5",
- "generated_at": "2026-12-21T12:00:04Z",
+ "generated_at": "2026-12-21T16:00:03Z",
  "source": "Historical race results",
  "note": "Every figure is computed using only races run STRICTLY BEFORE the race it describes — the `as_of` date on each horse. Groups with fewer than two runs are omitted rather than shown as a rate, because a 100% strike rate over one run is noise wearing the clothes of a finding. Our archive runs to 2026-12-20: a horse that ran after that date has those runs missing here, so read `career` as what we hold, not as a complete record.",
  "history_depth": {
@@ -19,7 +19,7 @@
   "still_missing": 853,
   "note": "Sire totals count the progeny we hold. Breeding is complete for races up to 2026-07-22. After that date our live source carries it for about half of runners; we recover most of the rest from the same horse's other races, but not all. Recent races are therefore under-counted in sire totals."
  },
- "collected_through": "2026-12-21T11:00:02Z",
+ "collected_through": "2026-12-21T15:00:02Z",
  "distance_bands": [
   {
    "key": "sprint",
@@ -3530,7 +3530,7 @@
     "off_utc": "2026-12-21T12:30:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-21",
    "status": "has_history",
@@ -4448,12 +4448,12 @@
    "by_course": [],
    "by_distance": [],
    "jockey": {
-    "name": "Daire McConville(7)",
-    "runs": 186,
-    "wins": 13,
-    "places": 42,
-    "win_pct": 7.0,
-    "place_pct": 22.6
+    "name": "Amber Jackson-Fennell(7)",
+    "runs": 17,
+    "wins": 5,
+    "places": 11,
+    "win_pct": 29.4,
+    "place_pct": 64.7
    },
    "trainer": {
     "name": "D. J. Jeffreys",
@@ -4480,13 +4480,13 @@
     "place_pct": 37.6
    },
    "jockey_at_distance": {
-    "name": "Daire McConville(7)",
+    "name": "Amber Jackson-Fennell(7)",
     "key": "staying",
-    "runs": 186,
-    "wins": 13,
-    "places": 42,
-    "win_pct": 7.0,
-    "place_pct": 22.6
+    "runs": 17,
+    "wins": 5,
+    "places": 11,
+    "win_pct": 29.4,
+    "place_pct": 64.7
    },
    "trainer_at_course": {
     "name": "D. J. Jeffreys",
@@ -10829,7 +10829,7 @@
     "off_utc": "2026-12-21T13:10:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-21",
    "status": "has_history",
@@ -16901,12 +16901,12 @@
     }
    ],
    "jockey": {
-    "name": "Richie McLernon",
-    "runs": 2210,
-    "wins": 236,
-    "places": 651,
-    "win_pct": 10.7,
-    "place_pct": 29.5
+    "name": "Lorcan Williams",
+    "runs": 1121,
+    "wins": 135,
+    "places": 422,
+    "win_pct": 12.0,
+    "place_pct": 37.6
    },
    "trainer": {
     "name": "Richenda Ford",
@@ -16932,15 +16932,6 @@
     "win_pct": 12.2,
     "place_pct": 35.1
    },
-   "jockey_trainer": {
-    "jockey": "Richie McLernon",
-    "trainer": "Richenda Ford",
-    "runs": 70,
-    "wins": 2,
-    "places": 15,
-    "win_pct": 2.9,
-    "place_pct": 21.4
-   },
    "trainer_here": {
     "name": "Richenda Ford",
     "runs": 2,
@@ -16950,22 +16941,22 @@
     "place_pct": 0.0
    },
    "jockey_at_course": {
-    "name": "Richie McLernon",
+    "name": "Lorcan Williams",
     "key": "Taunton",
-    "runs": 44,
-    "wins": 1,
-    "places": 5,
-    "win_pct": 2.3,
-    "place_pct": 11.4
+    "runs": 74,
+    "wins": 16,
+    "places": 30,
+    "win_pct": 21.6,
+    "place_pct": 40.5
    },
    "jockey_at_distance": {
-    "name": "Richie McLernon",
+    "name": "Lorcan Williams",
     "key": "staying",
-    "runs": 2207,
-    "wins": 236,
-    "places": 651,
-    "win_pct": 10.7,
-    "place_pct": 29.5
+    "runs": 1121,
+    "wins": 135,
+    "places": 422,
+    "win_pct": 12.0,
+    "place_pct": 37.6
    },
    "trainer_at_course": {
     "name": "Richenda Ford",
@@ -21316,7 +21307,7 @@
     "off_utc": "2026-12-21T14:30:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-21",
    "status": "has_history",
@@ -22114,7 +22105,7 @@
     "off_utc": "2026-12-21T14:30:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-21",
    "status": "has_history",
@@ -22630,7 +22621,7 @@
     "off_utc": "2026-12-21T14:30:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-21",
    "status": "has_history",
@@ -23748,7 +23739,7 @@
     "off_utc": "2026-12-21T14:40:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-21",
    "status": "has_history",
@@ -24682,7 +24673,7 @@
     "off_utc": "2026-12-21T14:50:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-21",
    "status": "has_history",
@@ -25631,7 +25622,7 @@
     "off_utc": "2026-12-21T14:50:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-21",
    "status": "has_history",
@@ -26040,12 +26031,12 @@
     }
    ],
    "jockey": {
-    "name": "Benjamin Macey",
-    "runs": 292,
-    "wins": 27,
-    "places": 106,
-    "win_pct": 9.2,
-    "place_pct": 36.3
+    "name": "Richard Upton(7)",
+    "runs": 22,
+    "wins": 3,
+    "places": 9,
+    "win_pct": 13.6,
+    "place_pct": 40.9
    },
    "trainer": {
     "name": "Kerry Lee",
@@ -26080,13 +26071,13 @@
     "place_pct": 75.0
    },
    "jockey_at_distance": {
-    "name": "Benjamin Macey",
+    "name": "Richard Upton(7)",
     "key": "staying",
-    "runs": 292,
-    "wins": 27,
-    "places": 106,
-    "win_pct": 9.2,
-    "place_pct": 36.3
+    "runs": 21,
+    "wins": 3,
+    "places": 9,
+    "win_pct": 14.3,
+    "place_pct": 42.9
    },
    "trainer_at_distance": {
     "name": "Kerry Lee",
@@ -26465,7 +26456,7 @@
     "off_utc": "2026-12-21T15:00:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-21",
    "status": "has_history",
@@ -27504,7 +27495,7 @@
     "off_utc": "2026-12-21T15:10:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-21",
    "status": "debut",
@@ -41771,12 +41762,12 @@
     }
    ],
    "jockey": {
-    "name": "Callum Hutchinson",
-    "runs": 1696,
-    "wins": 178,
-    "places": 522,
-    "win_pct": 10.5,
-    "place_pct": 30.8
+    "name": "Kaiya Fraser",
+    "runs": 1217,
+    "wins": 148,
+    "places": 426,
+    "win_pct": 12.2,
+    "place_pct": 35.0
    },
    "trainer": {
     "name": "Richard Phillips",
@@ -41802,23 +41793,6 @@
     "win_pct": 7.0,
     "place_pct": 24.2
    },
-   "jockey_trainer": {
-    "jockey": "Callum Hutchinson",
-    "trainer": "Richard Phillips",
-    "runs": 12,
-    "wins": 0,
-    "places": 3,
-    "win_pct": 0.0,
-    "place_pct": 25.0
-   },
-   "jockey_here": {
-    "name": "Callum Hutchinson",
-    "runs": 3,
-    "wins": 0,
-    "places": 1,
-    "win_pct": 0.0,
-    "place_pct": 33.3
-   },
    "trainer_here": {
     "name": "Richard Phillips",
     "runs": 12,
@@ -41828,22 +41802,22 @@
     "place_pct": 8.3
    },
    "jockey_at_course": {
-    "name": "Callum Hutchinson",
+    "name": "Kaiya Fraser",
     "key": "Wolverhampton (AW)",
-    "runs": 182,
-    "wins": 13,
-    "places": 42,
-    "win_pct": 7.1,
-    "place_pct": 23.1
+    "runs": 85,
+    "wins": 10,
+    "places": 30,
+    "win_pct": 11.8,
+    "place_pct": 35.3
    },
    "jockey_at_distance": {
-    "name": "Callum Hutchinson",
+    "name": "Kaiya Fraser",
     "key": "mile",
-    "runs": 644,
-    "wins": 61,
-    "places": 181,
-    "win_pct": 9.5,
-    "place_pct": 28.1
+    "runs": 515,
+    "wins": 66,
+    "places": 172,
+    "win_pct": 12.8,
+    "place_pct": 33.4
    },
    "trainer_at_course": {
     "name": "Richard Phillips",
@@ -42896,7 +42870,7 @@
     "off_utc": "2026-12-21T20:30:00+00:00",
     "going": "good",
     "distance": "mile",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-21",
    "status": "has_history",
