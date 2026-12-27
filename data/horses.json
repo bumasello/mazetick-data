@@ -1,6 +1,6 @@
 {
  "schema": "horses_v5",
- "generated_at": "2026-12-27T07:00:04Z",
+ "generated_at": "2026-12-27T12:00:03Z",
  "source": "Historical race results",
  "note": "Every figure is computed using only races run STRICTLY BEFORE the race it describes — the `as_of` date on each horse. Groups with fewer than two runs are omitted rather than shown as a rate, because a 100% strike rate over one run is noise wearing the clothes of a finding. Our archive runs to 2026-12-26: a horse that ran after that date has those runs missing here, so read `career` as what we hold, not as a complete record.",
  "history_depth": {
@@ -19,7 +19,7 @@
   "still_missing": 841,
   "note": "Sire totals count the progeny we hold. Breeding is complete for races up to 2026-07-22. After that date our live source carries it for about half of runners; we recover most of the rest from the same horse's other races, but not all. Recent races are therefore under-counted in sire totals."
  },
- "collected_through": "2026-12-27T06:00:02Z",
+ "collected_through": "2026-12-27T11:00:02Z",
  "distance_bands": [
   {
    "key": "sprint",
@@ -82,7 +82,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T11:45:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -258,7 +258,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T11:45:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -400,7 +400,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T11:45:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -508,7 +508,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T11:45:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -692,7 +692,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T11:45:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -844,7 +844,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T11:45:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -1004,7 +1004,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T11:45:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -1086,7 +1086,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T11:45:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -1203,7 +1203,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T11:45:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -1379,7 +1379,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T11:45:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -1505,7 +1505,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T11:45:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -1705,7 +1705,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T11:45:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -1812,7 +1812,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T11:45:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -1920,7 +1920,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T11:45:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -2013,7 +2013,7 @@
     "off_utc": "2026-12-27T12:07:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -3057,12 +3057,12 @@
     }
    ],
    "jockey": {
-    "name": "Kielan Woods",
-    "runs": 2253,
-    "wins": 283,
-    "places": 908,
-    "win_pct": 12.6,
-    "place_pct": 40.3
+    "name": "Robert Dunne",
+    "runs": 1619,
+    "wins": 130,
+    "places": 514,
+    "win_pct": 8.0,
+    "place_pct": 31.7
    },
    "trainer": {
     "name": "Olly Murphy",
@@ -3088,6 +3088,15 @@
     "win_pct": 11.3,
     "place_pct": 33.5
    },
+   "jockey_trainer": {
+    "jockey": "Robert Dunne",
+    "trainer": "Olly Murphy",
+    "runs": 43,
+    "wins": 4,
+    "places": 17,
+    "win_pct": 9.3,
+    "place_pct": 39.5
+   },
    "trainer_here": {
     "name": "Olly Murphy",
     "runs": 2,
@@ -3097,22 +3106,22 @@
     "place_pct": 100.0
    },
    "jockey_at_course": {
-    "name": "Kielan Woods",
+    "name": "Robert Dunne",
     "key": "Wetherby",
-    "runs": 59,
-    "wins": 10,
-    "places": 32,
-    "win_pct": 16.9,
-    "place_pct": 54.2
+    "runs": 33,
+    "wins": 2,
+    "places": 12,
+    "win_pct": 6.1,
+    "place_pct": 36.4
    },
    "jockey_at_distance": {
-    "name": "Kielan Woods",
+    "name": "Robert Dunne",
     "key": "staying",
-    "runs": 2253,
-    "wins": 283,
-    "places": 908,
-    "win_pct": 12.6,
-    "place_pct": 40.3
+    "runs": 1608,
+    "wins": 130,
+    "places": 513,
+    "win_pct": 8.1,
+    "place_pct": 31.9
    },
    "trainer_at_course": {
     "name": "Olly Murphy",
@@ -3744,7 +3753,7 @@
     "off_utc": "2026-12-27T12:07:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -4877,7 +4886,7 @@
     "off_utc": "2026-12-27T12:15:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -6498,7 +6507,7 @@
     "off_utc": "2026-12-27T12:15:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -7301,7 +7310,7 @@
     "off_utc": "2026-12-27T12:15:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "reserve"
+    "runner_status": "runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -7350,6 +7359,14 @@
      "place_pct": 33.3
     }
    ],
+   "jockey": {
+    "name": "Philip Donovan",
+    "runs": 978,
+    "wins": 45,
+    "places": 161,
+    "win_pct": 4.6,
+    "place_pct": 16.5
+   },
    "trainer": {
     "name": "Denis Gerard Hogan",
     "runs": 3577,
@@ -7373,6 +7390,33 @@
     "places": 409,
     "win_pct": 9.6,
     "place_pct": 30.7
+   },
+   "jockey_trainer": {
+    "jockey": "Philip Donovan",
+    "trainer": "Denis Gerard Hogan",
+    "runs": 60,
+    "wins": 1,
+    "places": 7,
+    "win_pct": 1.7,
+    "place_pct": 11.7
+   },
+   "jockey_at_course": {
+    "name": "Philip Donovan",
+    "key": "Leopardstown",
+    "runs": 16,
+    "wins": 0,
+    "places": 2,
+    "win_pct": 0.0,
+    "place_pct": 12.5
+   },
+   "jockey_at_distance": {
+    "name": "Philip Donovan",
+    "key": "staying",
+    "runs": 978,
+    "wins": 45,
+    "places": 161,
+    "win_pct": 4.6,
+    "place_pct": 16.5
    },
    "trainer_at_course": {
     "name": "Denis Gerard Hogan",
@@ -7614,7 +7658,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T12:20:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -7765,7 +7809,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T12:20:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -7916,7 +7960,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T12:20:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -8033,7 +8077,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T12:20:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -8175,7 +8219,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T12:20:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -8283,7 +8327,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T12:20:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -8418,7 +8462,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T12:20:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -8526,7 +8570,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T12:20:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -8669,7 +8713,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T12:20:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -8786,7 +8830,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T12:20:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -8928,7 +8972,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T12:20:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -9079,7 +9123,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T12:20:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -9188,7 +9232,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T12:20:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -9313,7 +9357,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T12:20:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -9447,7 +9491,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T12:27:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -9547,7 +9591,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T12:27:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -9664,7 +9708,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T12:27:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -9763,7 +9807,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T12:27:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -9905,7 +9949,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T12:27:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -10029,7 +10073,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T12:27:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -10179,7 +10223,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T12:27:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -10312,7 +10356,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T12:27:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -10472,7 +10516,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T12:27:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -10640,7 +10684,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T12:27:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -10757,7 +10801,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T12:27:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -10890,9 +10934,9 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T12:27:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -11024,7 +11068,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T12:27:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -11131,7 +11175,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T12:27:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -11248,7 +11292,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T12:27:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -11383,7 +11427,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T12:27:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -11526,7 +11570,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T12:27:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -11677,7 +11721,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T12:27:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -11811,7 +11855,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T12:27:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "reserve"
    },
@@ -11884,7 +11928,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T12:27:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "reserve"
    },
@@ -11958,9 +12002,9 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T12:27:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
-    "runner_status": "reserve"
+    "runner_status": "runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -11974,6 +12018,14 @@
    "by_going": [],
    "by_course": [],
    "by_distance": [],
+   "jockey": {
+    "name": "Gavin Brouder",
+    "runs": 904,
+    "wins": 49,
+    "places": 184,
+    "win_pct": 5.4,
+    "place_pct": 20.4
+   },
    "trainer": {
     "name": "Paul John Gilligan",
     "runs": 768,
@@ -11997,6 +12049,24 @@
     "places": 1304,
     "win_pct": 10.2,
     "place_pct": 29.3
+   },
+   "jockey_at_course": {
+    "name": "Gavin Brouder",
+    "key": "Limerick",
+    "runs": 83,
+    "wins": 7,
+    "places": 22,
+    "win_pct": 8.4,
+    "place_pct": 26.5
+   },
+   "jockey_at_distance": {
+    "name": "Gavin Brouder",
+    "key": "staying",
+    "runs": 896,
+    "wins": 49,
+    "places": 184,
+    "win_pct": 5.5,
+    "place_pct": 20.5
    },
    "trainer_at_course": {
     "name": "Paul John Gilligan",
@@ -12040,7 +12110,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T12:35:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -12167,7 +12237,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T12:35:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -12343,7 +12413,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T12:35:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -12451,7 +12521,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T12:35:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -12567,7 +12637,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T12:35:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -12718,7 +12788,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T12:35:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -17128,7 +17198,7 @@
     "off_utc": "2026-12-27T12:55:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -19486,7 +19556,7 @@
     "off_utc": "2026-12-27T13:02:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -19861,7 +19931,7 @@
     "off_utc": "2026-12-27T13:02:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -20050,7 +20120,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T13:10:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -20249,7 +20319,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T13:10:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -20408,7 +20478,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T13:10:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -20558,7 +20628,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T13:10:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -20725,7 +20795,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T13:10:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -20875,7 +20945,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T13:10:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -21027,7 +21097,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T13:10:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -22137,12 +22207,12 @@
     }
    ],
    "jockey": {
-    "name": "David Noonan",
-    "runs": 2286,
-    "wins": 151,
-    "places": 585,
-    "win_pct": 6.6,
-    "place_pct": 25.6
+    "name": "Lorcan Murtagh",
+    "runs": 842,
+    "wins": 48,
+    "places": 203,
+    "win_pct": 5.7,
+    "place_pct": 24.1
    },
    "trainer": {
     "name": "David Pipe",
@@ -22168,15 +22238,6 @@
     "win_pct": 14.5,
     "place_pct": 40.7
    },
-   "jockey_trainer": {
-    "jockey": "David Noonan",
-    "trainer": "David Pipe",
-    "runs": 263,
-    "wins": 23,
-    "places": 84,
-    "win_pct": 8.7,
-    "place_pct": 31.9
-   },
    "trainer_here": {
     "name": "David Pipe",
     "runs": 2,
@@ -22186,22 +22247,22 @@
     "place_pct": 50.0
    },
    "jockey_at_course": {
-    "name": "David Noonan",
+    "name": "Lorcan Murtagh",
     "key": "Wetherby",
-    "runs": 31,
-    "wins": 4,
-    "places": 17,
-    "win_pct": 12.9,
-    "place_pct": 54.8
+    "runs": 16,
+    "wins": 1,
+    "places": 4,
+    "win_pct": 6.2,
+    "place_pct": 25.0
    },
    "jockey_at_distance": {
-    "name": "David Noonan",
+    "name": "Lorcan Murtagh",
     "key": "staying",
-    "runs": 2282,
-    "wins": 150,
-    "places": 583,
-    "win_pct": 6.6,
-    "place_pct": 25.5
+    "runs": 841,
+    "wins": 48,
+    "places": 203,
+    "win_pct": 5.7,
+    "place_pct": 24.1
    },
    "trainer_at_course": {
     "name": "David Pipe",
@@ -22774,7 +22835,7 @@
     "off_utc": "2026-12-27T13:25:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -26291,7 +26352,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T13:45:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -26514,7 +26575,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T13:45:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -26698,7 +26759,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T13:45:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -26858,7 +26919,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T13:45:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -27010,7 +27071,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T13:45:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -27169,7 +27230,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T13:45:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -27361,7 +27422,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T13:45:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -27537,7 +27598,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T13:45:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -27679,7 +27740,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T13:45:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -31916,7 +31977,7 @@
     "off_utc": "2026-12-27T14:00:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -32106,7 +32167,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T14:05:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -32248,7 +32309,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T14:05:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -32432,7 +32493,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T14:05:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -32608,7 +32669,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T14:05:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -32775,7 +32836,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T14:05:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -32951,7 +33012,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T14:05:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -33119,7 +33180,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T14:05:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -33270,7 +33331,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:12:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -33420,7 +33481,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:12:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -33554,7 +33615,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:12:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -33706,7 +33767,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:12:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -33831,7 +33892,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:12:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -33956,7 +34017,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:12:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -34137,9 +34198,9 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:12:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -34296,7 +34357,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:12:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -34454,7 +34515,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:12:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -34691,7 +34752,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:12:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -34823,7 +34884,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:12:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -34949,7 +35010,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:12:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -35075,7 +35136,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:12:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -35258,7 +35319,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:12:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -35423,7 +35484,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:12:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -35621,7 +35682,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:12:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -35795,7 +35856,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:12:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -35970,7 +36031,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:12:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -36120,7 +36181,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:12:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "reserve"
    },
@@ -36269,9 +36330,9 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:12:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
-    "runner_status": "reserve"
+    "runner_status": "runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -36336,6 +36397,14 @@
      "place_pct": 50.0
     }
    ],
+   "jockey": {
+    "name": "Ms J I Stokes(7)",
+    "runs": 14,
+    "wins": 1,
+    "places": 3,
+    "win_pct": 7.1,
+    "place_pct": 21.4
+   },
    "trainer": {
     "name": "N Stokes",
     "runs": 85,
@@ -36360,6 +36429,14 @@
     "win_pct": 14.0,
     "place_pct": 39.5
    },
+   "jockey_here": {
+    "name": "Ms J I Stokes(7)",
+    "runs": 2,
+    "wins": 1,
+    "places": 1,
+    "win_pct": 50.0,
+    "place_pct": 50.0
+   },
    "trainer_here": {
     "name": "N Stokes",
     "runs": 2,
@@ -36367,6 +36444,15 @@
     "places": 1,
     "win_pct": 50.0,
     "place_pct": 50.0
+   },
+   "jockey_at_distance": {
+    "name": "Ms J I Stokes(7)",
+    "key": "staying",
+    "runs": 11,
+    "wins": 1,
+    "places": 2,
+    "win_pct": 9.1,
+    "place_pct": 18.2
    },
    "trainer_at_distance": {
     "name": "N Stokes",
@@ -36401,7 +36487,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:12:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "reserve"
    },
@@ -36542,7 +36628,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T14:20:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -36701,7 +36787,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T14:20:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -36843,7 +36929,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T14:20:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -37003,7 +37089,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T14:20:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -37169,7 +37255,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T14:20:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -37250,7 +37336,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T14:20:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -37418,7 +37504,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T14:20:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -37585,7 +37671,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T14:20:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -43456,7 +43542,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T14:40:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -43616,7 +43702,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T14:40:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -43775,7 +43861,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T14:40:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -43943,7 +44029,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T14:40:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -44103,7 +44189,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T14:40:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -44254,7 +44340,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T14:40:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -44413,7 +44499,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T14:40:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -44538,7 +44624,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T14:40:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -44745,7 +44831,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T14:40:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -44920,7 +45006,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T14:40:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -45078,7 +45164,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T14:40:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -45229,7 +45315,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T14:40:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -45413,7 +45499,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T14:40:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -45589,7 +45675,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T14:40:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -45715,7 +45801,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:47:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -45857,7 +45943,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:47:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -46025,7 +46111,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:47:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -46165,7 +46251,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:47:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -46317,7 +46403,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:47:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -46460,7 +46546,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:47:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -46612,7 +46698,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:47:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -46827,7 +46913,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:47:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -46978,7 +47064,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:47:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -47146,7 +47232,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:47:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -47288,7 +47374,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:47:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -47463,7 +47549,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:47:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -47678,7 +47764,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:47:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -47820,7 +47906,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T14:47:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -47962,7 +48048,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T14:55:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -48154,7 +48240,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T14:55:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -48370,7 +48456,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T14:55:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -48602,7 +48688,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T14:55:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -48817,7 +48903,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T14:55:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -49008,7 +49094,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T14:55:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -49215,7 +49301,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T14:55:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -49391,7 +49477,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T14:55:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -49567,7 +49653,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T14:55:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -49774,7 +49860,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T14:55:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -53915,7 +54001,7 @@
     "off_utc": "2026-12-27T15:05:00+00:00",
     "going": "good",
     "distance": "middle",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -60023,7 +60109,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T15:15:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -60166,7 +60252,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T15:15:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -60326,7 +60412,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T15:15:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -60469,7 +60555,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T15:15:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -60620,7 +60706,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T15:15:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -60763,7 +60849,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T15:15:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -60938,7 +61024,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T15:15:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -61121,7 +61207,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T15:15:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -61289,7 +61375,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T15:15:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -61489,7 +61575,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T15:15:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -61640,7 +61726,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T15:15:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -61800,7 +61886,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T15:15:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -61976,7 +62062,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T15:15:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -62101,7 +62187,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T15:15:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -62245,7 +62331,7 @@
    "race": {
     "venue": "Hereford",
     "off_utc": "2026-12-27T15:15:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -62412,7 +62498,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:22:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -62547,7 +62633,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:22:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -62674,7 +62760,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:22:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -62842,9 +62928,9 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:22:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -62984,7 +63070,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:22:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -63144,7 +63230,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:22:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -63296,7 +63382,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:22:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -63430,7 +63516,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:22:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -63605,7 +63691,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:22:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -63747,7 +63833,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:22:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -63863,7 +63949,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:22:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -64054,9 +64140,9 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:22:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -64204,7 +64290,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:22:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -64379,9 +64465,9 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:22:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -64554,7 +64640,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:22:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -64697,7 +64783,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T15:30:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -64881,7 +64967,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T15:30:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -65049,7 +65135,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T15:30:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -65225,7 +65311,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T15:30:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -65441,7 +65527,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T15:30:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -65585,7 +65671,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T15:30:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -65702,7 +65788,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T15:30:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -65836,7 +65922,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T15:30:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -65987,7 +66073,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T15:30:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -66155,7 +66241,7 @@
    "race": {
     "venue": "Kempton",
     "off_utc": "2026-12-27T15:30:00+00:00",
-    "going": "good",
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -67953,7 +68039,7 @@
     "off_utc": "2026-12-27T15:42:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -68043,7 +68129,7 @@
     "off_utc": "2026-12-27T15:42:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -69058,7 +69144,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:55:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -69148,7 +69234,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:55:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -69238,7 +69324,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:55:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -69320,7 +69406,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:55:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -69419,7 +69505,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:55:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "non_runner"
    },
@@ -69544,7 +69630,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:55:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -69678,7 +69764,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:55:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -69777,7 +69863,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:55:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -69885,7 +69971,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:55:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -69994,7 +70080,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:55:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -70143,7 +70229,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:55:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -70251,7 +70337,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:55:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -70393,7 +70479,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:55:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -70501,7 +70587,7 @@
    "race": {
     "venue": "Limerick",
     "off_utc": "2026-12-27T15:55:00+00:00",
-    "going": "soft",
+    "going": "heavy",
     "distance": "staying",
     "runner_status": "runner"
    },
