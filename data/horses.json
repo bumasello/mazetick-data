@@ -1,6 +1,6 @@
 {
  "schema": "horses_v5",
- "generated_at": "2026-12-27T12:00:03Z",
+ "generated_at": "2026-12-27T16:00:03Z",
  "source": "Historical race results",
  "note": "Every figure is computed using only races run STRICTLY BEFORE the race it describes — the `as_of` date on each horse. Groups with fewer than two runs are omitted rather than shown as a rate, because a 100% strike rate over one run is noise wearing the clothes of a finding. Our archive runs to 2026-12-26: a horse that ran after that date has those runs missing here, so read `career` as what we hold, not as a complete record.",
  "history_depth": {
@@ -19,7 +19,7 @@
   "still_missing": 841,
   "note": "Sire totals count the progeny we hold. Breeding is complete for races up to 2026-07-22. After that date our live source carries it for about half of runners; we recover most of the rest from the same horse's other races, but not all. Recent races are therefore under-counted in sire totals."
  },
- "collected_through": "2026-12-27T11:00:02Z",
+ "collected_through": "2026-12-27T15:00:02Z",
  "distance_bands": [
   {
    "key": "sprint",
@@ -11085,12 +11085,12 @@
    "by_course": [],
    "by_distance": [],
    "jockey": {
-    "name": "Conor Smithers(7)",
-    "runs": 359,
-    "wins": 21,
-    "places": 70,
-    "win_pct": 5.8,
-    "place_pct": 19.5
+    "name": "Mr R Sugrue(7)",
+    "runs": 160,
+    "wins": 6,
+    "places": 28,
+    "win_pct": 3.8,
+    "place_pct": 17.5
    },
    "trainer": {
     "name": "Seamus Neville",
@@ -11116,23 +11116,14 @@
     "win_pct": 9.7,
     "place_pct": 31.6
    },
-   "jockey_at_course": {
-    "name": "Conor Smithers(7)",
-    "key": "Limerick",
-    "runs": 23,
-    "wins": 1,
-    "places": 4,
-    "win_pct": 4.3,
-    "place_pct": 17.4
-   },
    "jockey_at_distance": {
-    "name": "Conor Smithers(7)",
+    "name": "Mr R Sugrue(7)",
     "key": "staying",
-    "runs": 359,
-    "wins": 21,
-    "places": 70,
-    "win_pct": 5.8,
-    "place_pct": 19.5
+    "runs": 160,
+    "wins": 6,
+    "places": 28,
+    "win_pct": 3.8,
+    "place_pct": 17.5
    },
    "trainer_at_distance": {
     "name": "Seamus Neville",
@@ -12790,7 +12781,7 @@
     "off_utc": "2026-12-27T12:35:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -14019,7 +14010,7 @@
     "off_utc": "2026-12-27T12:42:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -14427,12 +14418,12 @@
     }
    ],
    "jockey": {
-    "name": "Jack Kennedy",
-    "runs": 2474,
-    "wins": 466,
-    "places": 1189,
-    "win_pct": 18.8,
-    "place_pct": 48.1
+    "name": "Sam Ewing",
+    "runs": 2057,
+    "wins": 199,
+    "places": 585,
+    "win_pct": 9.7,
+    "place_pct": 28.4
    },
    "trainer": {
     "name": "Gordon Elliott",
@@ -14459,21 +14450,13 @@
     "place_pct": 36.7
    },
    "jockey_trainer": {
-    "jockey": "Jack Kennedy",
+    "jockey": "Sam Ewing",
     "trainer": "Gordon Elliott",
-    "runs": 2125,
-    "wins": 412,
-    "places": 1048,
-    "win_pct": 19.4,
-    "place_pct": 49.3
-   },
-   "jockey_here": {
-    "name": "Jack Kennedy",
-    "runs": 3,
-    "wins": 1,
-    "places": 3,
-    "win_pct": 33.3,
-    "place_pct": 100.0
+    "runs": 756,
+    "wins": 88,
+    "places": 258,
+    "win_pct": 11.6,
+    "place_pct": 34.1
    },
    "trainer_here": {
     "name": "Gordon Elliott",
@@ -14484,22 +14467,22 @@
     "place_pct": 77.8
    },
    "jockey_at_course": {
-    "name": "Jack Kennedy",
+    "name": "Sam Ewing",
     "key": "Leopardstown",
-    "runs": 149,
-    "wins": 27,
-    "places": 76,
-    "win_pct": 18.1,
-    "place_pct": 51.0
+    "runs": 114,
+    "wins": 10,
+    "places": 25,
+    "win_pct": 8.8,
+    "place_pct": 21.9
    },
    "jockey_at_distance": {
-    "name": "Jack Kennedy",
+    "name": "Sam Ewing",
     "key": "staying",
-    "runs": 2470,
-    "wins": 466,
-    "places": 1189,
-    "win_pct": 18.9,
-    "place_pct": 48.1
+    "runs": 1424,
+    "wins": 132,
+    "places": 423,
+    "win_pct": 9.3,
+    "place_pct": 29.7
    },
    "trainer_at_course": {
     "name": "Gordon Elliott",
@@ -16776,7 +16759,7 @@
     "off_utc": "2026-12-27T12:55:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -20947,7 +20930,7 @@
     "off_utc": "2026-12-27T13:10:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -22575,7 +22558,7 @@
     "off_utc": "2026-12-27T13:17:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -23649,12 +23632,12 @@
     }
    ],
    "jockey": {
-    "name": "Jack Kennedy",
-    "runs": 2474,
-    "wins": 466,
-    "places": 1189,
-    "win_pct": 18.8,
-    "place_pct": 48.1
+    "name": "Sam Ewing",
+    "runs": 2057,
+    "wins": 199,
+    "places": 585,
+    "win_pct": 9.7,
+    "place_pct": 28.4
    },
    "trainer": {
     "name": "Gordon Elliott",
@@ -23681,21 +23664,13 @@
     "place_pct": 31.9
    },
    "jockey_trainer": {
-    "jockey": "Jack Kennedy",
+    "jockey": "Sam Ewing",
     "trainer": "Gordon Elliott",
-    "runs": 2125,
-    "wins": 412,
-    "places": 1048,
-    "win_pct": 19.4,
-    "place_pct": 49.3
-   },
-   "jockey_here": {
-    "name": "Jack Kennedy",
-    "runs": 2,
-    "wins": 2,
-    "places": 2,
-    "win_pct": 100.0,
-    "place_pct": 100.0
+    "runs": 756,
+    "wins": 88,
+    "places": 258,
+    "win_pct": 11.6,
+    "place_pct": 34.1
    },
    "trainer_here": {
     "name": "Gordon Elliott",
@@ -23706,22 +23681,22 @@
     "place_pct": 80.0
    },
    "jockey_at_course": {
-    "name": "Jack Kennedy",
+    "name": "Sam Ewing",
     "key": "Leopardstown",
-    "runs": 149,
-    "wins": 27,
-    "places": 76,
-    "win_pct": 18.1,
-    "place_pct": 51.0
+    "runs": 114,
+    "wins": 10,
+    "places": 25,
+    "win_pct": 8.8,
+    "place_pct": 21.9
    },
    "jockey_at_distance": {
-    "name": "Jack Kennedy",
+    "name": "Sam Ewing",
     "key": "staying",
-    "runs": 2470,
-    "wins": 466,
-    "places": 1189,
-    "win_pct": 18.9,
-    "place_pct": 48.1
+    "runs": 1424,
+    "wins": 132,
+    "places": 423,
+    "win_pct": 9.3,
+    "place_pct": 29.7
    },
    "trainer_at_course": {
     "name": "Gordon Elliott",
@@ -26761,7 +26736,7 @@
     "off_utc": "2026-12-27T13:45:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -30084,12 +30059,12 @@
     }
    ],
    "jockey": {
-    "name": "Finley Marsh",
-    "runs": 2176,
-    "wins": 250,
-    "places": 723,
-    "win_pct": 11.5,
-    "place_pct": 33.2
+    "name": "Lewis Edmunds",
+    "runs": 3239,
+    "wins": 335,
+    "places": 1005,
+    "win_pct": 10.3,
+    "place_pct": 31.0
    },
    "trainer": {
     "name": "John Mackie",
@@ -30116,21 +30091,13 @@
     "place_pct": 28.3
    },
    "jockey_trainer": {
-    "jockey": "Finley Marsh",
+    "jockey": "Lewis Edmunds",
     "trainer": "John Mackie",
-    "runs": 23,
-    "wins": 4,
-    "places": 7,
-    "win_pct": 17.4,
-    "place_pct": 30.4
-   },
-   "jockey_here": {
-    "name": "Finley Marsh",
-    "runs": 5,
-    "wins": 1,
-    "places": 1,
-    "win_pct": 20.0,
-    "place_pct": 20.0
+    "runs": 12,
+    "wins": 2,
+    "places": 4,
+    "win_pct": 16.7,
+    "place_pct": 33.3
    },
    "trainer_here": {
     "name": "John Mackie",
@@ -30141,22 +30108,22 @@
     "place_pct": 60.4
    },
    "jockey_at_course": {
-    "name": "Finley Marsh",
+    "name": "Lewis Edmunds",
     "key": "Wolverhampton (AW)",
-    "runs": 432,
-    "wins": 57,
-    "places": 146,
-    "win_pct": 13.2,
-    "place_pct": 33.8
+    "runs": 411,
+    "wins": 46,
+    "places": 129,
+    "win_pct": 11.2,
+    "place_pct": 31.4
    },
    "jockey_at_distance": {
-    "name": "Finley Marsh",
+    "name": "Lewis Edmunds",
     "key": "mile",
-    "runs": 936,
-    "wins": 105,
-    "places": 281,
-    "win_pct": 11.2,
-    "place_pct": 30.0
+    "runs": 1416,
+    "wins": 138,
+    "places": 422,
+    "win_pct": 9.7,
+    "place_pct": 29.8
    },
    "trainer_at_course": {
     "name": "John Mackie",
@@ -33399,12 +33366,12 @@
     }
    ],
    "jockey": {
-    "name": "Miss J Walton(2)",
-    "runs": 108,
-    "wins": 16,
-    "places": 33,
-    "win_pct": 14.8,
-    "place_pct": 30.6
+    "name": "Ms J E Grant(7)",
+    "runs": 13,
+    "wins": 0,
+    "places": 1,
+    "win_pct": 0.0,
+    "place_pct": 7.7
    },
    "trainer": {
     "name": "P. J. Rothwell",
@@ -33439,13 +33406,13 @@
     "place_pct": 30.8
    },
    "jockey_at_distance": {
-    "name": "Miss J Walton(2)",
+    "name": "Ms J E Grant(7)",
     "key": "staying",
-    "runs": 98,
-    "wins": 14,
-    "places": 31,
-    "win_pct": 14.3,
-    "place_pct": 31.6
+    "runs": 13,
+    "wins": 0,
+    "places": 1,
+    "win_pct": 0.0,
+    "place_pct": 7.7
    },
    "trainer_at_course": {
     "name": "P. J. Rothwell",
@@ -36033,7 +36000,7 @@
     "off_utc": "2026-12-27T14:12:00+00:00",
     "going": "heavy",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -37673,7 +37640,7 @@
     "off_utc": "2026-12-27T14:20:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -40329,12 +40296,12 @@
    "by_course": [],
    "by_distance": [],
    "jockey": {
-    "name": "Paddy Bradley",
-    "runs": 1580,
-    "wins": 145,
-    "places": 466,
-    "win_pct": 9.2,
-    "place_pct": 29.5
+    "name": "Tyler Heard",
+    "runs": 1625,
+    "wins": 108,
+    "places": 390,
+    "win_pct": 6.6,
+    "place_pct": 24.0
    },
    "trainer": {
     "name": "Mark Usher",
@@ -40360,23 +40327,32 @@
     "win_pct": 12.1,
     "place_pct": 32.7
    },
+   "jockey_trainer": {
+    "jockey": "Tyler Heard",
+    "trainer": "Mark Usher",
+    "runs": 220,
+    "wins": 19,
+    "places": 63,
+    "win_pct": 8.6,
+    "place_pct": 28.6
+   },
    "jockey_at_course": {
-    "name": "Paddy Bradley",
+    "name": "Tyler Heard",
     "key": "Wolverhampton (AW)",
-    "runs": 188,
-    "wins": 26,
-    "places": 66,
-    "win_pct": 13.8,
-    "place_pct": 35.1
+    "runs": 284,
+    "wins": 18,
+    "places": 62,
+    "win_pct": 6.3,
+    "place_pct": 21.8
    },
    "jockey_at_distance": {
-    "name": "Paddy Bradley",
+    "name": "Tyler Heard",
     "key": "mile",
-    "runs": 710,
-    "wins": 64,
-    "places": 193,
-    "win_pct": 9.0,
-    "place_pct": 27.2
+    "runs": 670,
+    "wins": 41,
+    "places": 138,
+    "win_pct": 6.1,
+    "place_pct": 20.6
    },
    "trainer_at_course": {
     "name": "Mark Usher",
@@ -40804,12 +40780,12 @@
     }
    ],
    "jockey": {
-    "name": "Jack Kennedy",
-    "runs": 2474,
-    "wins": 466,
-    "places": 1189,
-    "win_pct": 18.8,
-    "place_pct": 48.1
+    "name": "Mark Walsh",
+    "runs": 2054,
+    "wins": 363,
+    "places": 878,
+    "win_pct": 17.7,
+    "place_pct": 42.7
    },
    "trainer": {
     "name": "Gordon Elliott",
@@ -40836,21 +40812,13 @@
     "place_pct": 44.7
    },
    "jockey_trainer": {
-    "jockey": "Jack Kennedy",
+    "jockey": "Mark Walsh",
     "trainer": "Gordon Elliott",
-    "runs": 2125,
-    "wins": 412,
-    "places": 1048,
-    "win_pct": 19.4,
-    "place_pct": 49.3
-   },
-   "jockey_here": {
-    "name": "Jack Kennedy",
-    "runs": 3,
-    "wins": 0,
-    "places": 2,
-    "win_pct": 0.0,
-    "place_pct": 66.7
+    "runs": 149,
+    "wins": 30,
+    "places": 71,
+    "win_pct": 20.1,
+    "place_pct": 47.7
    },
    "trainer_here": {
     "name": "Gordon Elliott",
@@ -40861,22 +40829,22 @@
     "place_pct": 50.0
    },
    "jockey_at_course": {
-    "name": "Jack Kennedy",
+    "name": "Mark Walsh",
     "key": "Leopardstown",
-    "runs": 149,
+    "runs": 163,
     "wins": 27,
-    "places": 76,
-    "win_pct": 18.1,
-    "place_pct": 51.0
+    "places": 62,
+    "win_pct": 16.6,
+    "place_pct": 38.0
    },
    "jockey_at_distance": {
-    "name": "Jack Kennedy",
+    "name": "Mark Walsh",
     "key": "staying",
-    "runs": 2470,
-    "wins": 466,
-    "places": 1189,
-    "win_pct": 18.9,
-    "place_pct": 48.1
+    "runs": 2054,
+    "wins": 363,
+    "places": 878,
+    "win_pct": 17.7,
+    "place_pct": 42.7
    },
    "trainer_at_course": {
     "name": "Gordon Elliott",
@@ -44031,7 +43999,7 @@
     "off_utc": "2026-12-27T14:40:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -54824,12 +54792,12 @@
     }
    ],
    "jockey": {
-    "name": "Jack Kennedy",
-    "runs": 2474,
-    "wins": 466,
-    "places": 1189,
-    "win_pct": 18.8,
-    "place_pct": 48.1
+    "name": "Kieren Buckley",
+    "runs": 1063,
+    "wins": 83,
+    "places": 278,
+    "win_pct": 7.8,
+    "place_pct": 26.2
    },
    "trainer": {
     "name": "Gordon Elliott",
@@ -54856,21 +54824,13 @@
     "place_pct": 30.9
    },
    "jockey_trainer": {
-    "jockey": "Jack Kennedy",
+    "jockey": "Kieren Buckley",
     "trainer": "Gordon Elliott",
-    "runs": 2125,
-    "wins": 412,
-    "places": 1048,
-    "win_pct": 19.4,
-    "place_pct": 49.3
-   },
-   "jockey_here": {
-    "name": "Jack Kennedy",
-    "runs": 4,
-    "wins": 4,
-    "places": 4,
-    "win_pct": 100.0,
-    "place_pct": 100.0
+    "runs": 32,
+    "wins": 1,
+    "places": 3,
+    "win_pct": 3.1,
+    "place_pct": 9.4
    },
    "trainer_here": {
     "name": "Gordon Elliott",
@@ -54881,22 +54841,22 @@
     "place_pct": 62.5
    },
    "jockey_at_course": {
-    "name": "Jack Kennedy",
+    "name": "Kieren Buckley",
     "key": "Leopardstown",
-    "runs": 149,
-    "wins": 27,
-    "places": 76,
-    "win_pct": 18.1,
-    "place_pct": 51.0
+    "runs": 23,
+    "wins": 0,
+    "places": 4,
+    "win_pct": 0.0,
+    "place_pct": 17.4
    },
    "jockey_at_distance": {
-    "name": "Jack Kennedy",
+    "name": "Kieren Buckley",
     "key": "staying",
-    "runs": 2470,
-    "wins": 466,
-    "places": 1189,
-    "win_pct": 18.9,
-    "place_pct": 48.1
+    "runs": 1061,
+    "wins": 83,
+    "places": 277,
+    "win_pct": 7.8,
+    "place_pct": 26.1
    },
    "trainer_at_course": {
     "name": "Gordon Elliott",
@@ -62542,12 +62502,12 @@
     }
    ],
    "jockey": {
-    "name": "Aidan Kelly",
-    "runs": 864,
-    "wins": 60,
-    "places": 190,
-    "win_pct": 6.9,
-    "place_pct": 22.0
+    "name": "Danny Mullins",
+    "runs": 3037,
+    "wins": 314,
+    "places": 929,
+    "win_pct": 10.3,
+    "place_pct": 30.6
    },
    "trainer": {
     "name": "Thomas Cooper",
@@ -62582,22 +62542,22 @@
     "place_pct": 20.0
    },
    "jockey_at_course": {
-    "name": "Aidan Kelly",
+    "name": "Danny Mullins",
     "key": "Limerick",
-    "runs": 65,
-    "wins": 5,
-    "places": 11,
-    "win_pct": 7.7,
-    "place_pct": 16.9
+    "runs": 144,
+    "wins": 22,
+    "places": 53,
+    "win_pct": 15.3,
+    "place_pct": 36.8
    },
    "jockey_at_distance": {
-    "name": "Aidan Kelly",
+    "name": "Danny Mullins",
     "key": "staying",
-    "runs": 864,
-    "wins": 60,
-    "places": 190,
-    "win_pct": 6.9,
-    "place_pct": 22.0
+    "runs": 3027,
+    "wins": 314,
+    "places": 925,
+    "win_pct": 10.4,
+    "place_pct": 30.6
    },
    "trainer_at_course": {
     "name": "Thomas Cooper",
@@ -62812,12 +62772,12 @@
     }
    ],
    "jockey": {
-    "name": "Niall Moore(5)",
-    "runs": 543,
-    "wins": 33,
-    "places": 107,
-    "win_pct": 6.1,
-    "place_pct": 19.7
+    "name": "Paddy Hanlon(5)",
+    "runs": 489,
+    "wins": 26,
+    "places": 122,
+    "win_pct": 5.3,
+    "place_pct": 24.9
    },
    "trainer": {
     "name": "Philip Fenton",
@@ -62843,23 +62803,6 @@
     "win_pct": 15.6,
     "place_pct": 41.3
    },
-   "jockey_trainer": {
-    "jockey": "Niall Moore(5)",
-    "trainer": "Philip Fenton",
-    "runs": 250,
-    "wins": 21,
-    "places": 65,
-    "win_pct": 8.4,
-    "place_pct": 26.0
-   },
-   "jockey_here": {
-    "name": "Niall Moore(5)",
-    "runs": 10,
-    "wins": 1,
-    "places": 2,
-    "win_pct": 10.0,
-    "place_pct": 20.0
-   },
    "trainer_here": {
     "name": "Philip Fenton",
     "runs": 10,
@@ -62869,22 +62812,22 @@
     "place_pct": 20.0
    },
    "jockey_at_course": {
-    "name": "Niall Moore(5)",
+    "name": "Paddy Hanlon(5)",
     "key": "Limerick",
-    "runs": 57,
-    "wins": 3,
-    "places": 11,
-    "win_pct": 5.3,
-    "place_pct": 19.3
+    "runs": 26,
+    "wins": 2,
+    "places": 7,
+    "win_pct": 7.7,
+    "place_pct": 26.9
    },
    "jockey_at_distance": {
-    "name": "Niall Moore(5)",
+    "name": "Paddy Hanlon(5)",
     "key": "staying",
-    "runs": 543,
-    "wins": 33,
-    "places": 107,
-    "win_pct": 6.1,
-    "place_pct": 19.7
+    "runs": 489,
+    "wins": 26,
+    "places": 122,
+    "win_pct": 5.3,
+    "place_pct": 24.9
    },
    "trainer_at_course": {
     "name": "Philip Fenton",
@@ -63592,12 +63535,12 @@
     }
    ],
    "jockey": {
-    "name": "Conor Smithers(7)",
-    "runs": 359,
-    "wins": 21,
-    "places": 70,
-    "win_pct": 5.8,
-    "place_pct": 19.5
+    "name": "Carl Millar(5)",
+    "runs": 481,
+    "wins": 35,
+    "places": 121,
+    "win_pct": 7.3,
+    "place_pct": 25.2
    },
    "trainer": {
     "name": "Ciaran Murphy",
@@ -63632,22 +63575,22 @@
     "place_pct": 0.0
    },
    "jockey_at_course": {
-    "name": "Conor Smithers(7)",
+    "name": "Carl Millar(5)",
     "key": "Limerick",
-    "runs": 23,
+    "runs": 25,
     "wins": 1,
-    "places": 4,
-    "win_pct": 4.3,
-    "place_pct": 17.4
+    "places": 5,
+    "win_pct": 4.0,
+    "place_pct": 20.0
    },
    "jockey_at_distance": {
-    "name": "Conor Smithers(7)",
+    "name": "Carl Millar(5)",
     "key": "staying",
-    "runs": 359,
-    "wins": 21,
-    "places": 70,
-    "win_pct": 5.8,
-    "place_pct": 19.5
+    "runs": 481,
+    "wins": 35,
+    "places": 121,
+    "win_pct": 7.3,
+    "place_pct": 25.2
    },
    "trainer_at_course": {
     "name": "Ciaran Murphy",
@@ -74057,7 +74000,7 @@
     "off_utc": "2026-12-27T16:45:00+00:00",
     "going": "good",
     "distance": "mile",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-27",
    "status": "has_history",
@@ -78164,12 +78107,12 @@
     }
    ],
    "jockey": {
-    "name": "Taryn Langley(5)",
-    "runs": 538,
-    "wins": 49,
-    "places": 167,
-    "win_pct": 9.1,
-    "place_pct": 31.0
+    "name": "Cieren Fallon",
+    "runs": 3914,
+    "wins": 559,
+    "places": 1532,
+    "win_pct": 14.3,
+    "place_pct": 39.1
    },
    "trainer": {
     "name": "Joey Ramsden",
@@ -78195,23 +78138,6 @@
     "win_pct": 5.0,
     "place_pct": 35.0
    },
-   "jockey_trainer": {
-    "jockey": "Taryn Langley(5)",
-    "trainer": "Joey Ramsden",
-    "runs": 24,
-    "wins": 3,
-    "places": 4,
-    "win_pct": 12.5,
-    "place_pct": 16.7
-   },
-   "jockey_here": {
-    "name": "Taryn Langley(5)",
-    "runs": 2,
-    "wins": 0,
-    "places": 0,
-    "win_pct": 0.0,
-    "place_pct": 0.0
-   },
    "trainer_here": {
     "name": "Joey Ramsden",
     "runs": 4,
@@ -78221,22 +78147,22 @@
     "place_pct": 0.0
    },
    "jockey_at_course": {
-    "name": "Taryn Langley(5)",
+    "name": "Cieren Fallon",
     "key": "Wolverhampton (AW)",
-    "runs": 95,
-    "wins": 4,
-    "places": 17,
-    "win_pct": 4.2,
-    "place_pct": 17.9
+    "runs": 381,
+    "wins": 52,
+    "places": 166,
+    "win_pct": 13.6,
+    "place_pct": 43.6
    },
    "jockey_at_distance": {
-    "name": "Taryn Langley(5)",
+    "name": "Cieren Fallon",
     "key": "sprint",
-    "runs": 154,
-    "wins": 12,
-    "places": 40,
-    "win_pct": 7.8,
-    "place_pct": 26.0
+    "runs": 1153,
+    "wins": 146,
+    "places": 411,
+    "win_pct": 12.7,
+    "place_pct": 35.6
    },
    "trainer_at_course": {
     "name": "Joey Ramsden",
