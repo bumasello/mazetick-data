@@ -1,6 +1,6 @@
 {
  "schema": "horses_v5",
- "generated_at": "2026-12-28T07:00:04Z",
+ "generated_at": "2026-12-28T12:00:04Z",
  "source": "Historical race results",
  "note": "Every figure is computed using only races run STRICTLY BEFORE the race it describes — the `as_of` date on each horse. Groups with fewer than two runs are omitted rather than shown as a rate, because a 100% strike rate over one run is noise wearing the clothes of a finding. Our archive runs to 2026-12-27: a horse that ran after that date has those runs missing here, so read `career` as what we hold, not as a complete record.",
  "history_depth": {
@@ -19,7 +19,7 @@
   "still_missing": 836,
   "note": "Sire totals count the progeny we hold. Breeding is complete for races up to 2026-07-22. After that date our live source carries it for about half of runners; we recover most of the rest from the same horse's other races, but not all. Recent races are therefore under-counted in sire totals."
  },
- "collected_through": "2026-12-28T06:00:02Z",
+ "collected_through": "2026-12-28T11:00:02Z",
  "distance_bands": [
   {
    "key": "sprint",
@@ -259,12 +259,12 @@
    "by_course": [],
    "by_distance": [],
    "jockey": {
-    "name": "Jack Kennedy",
-    "runs": 2479,
-    "wins": 466,
-    "places": 1191,
-    "win_pct": 18.8,
-    "place_pct": 48.0
+    "name": "Sean Bowen",
+    "runs": 4547,
+    "wins": 880,
+    "places": 2084,
+    "win_pct": 19.4,
+    "place_pct": 45.8
    },
    "trainer": {
     "name": "Gordon Elliott",
@@ -291,31 +291,22 @@
     "place_pct": 36.7
    },
    "jockey_trainer": {
-    "jockey": "Jack Kennedy",
+    "jockey": "Sean Bowen",
     "trainer": "Gordon Elliott",
-    "runs": 2130,
-    "wins": 412,
-    "places": 1050,
-    "win_pct": 19.3,
-    "place_pct": 49.3
-   },
-   "jockey_at_course": {
-    "name": "Jack Kennedy",
-    "key": "Leopardstown",
-    "runs": 154,
-    "wins": 27,
-    "places": 78,
-    "win_pct": 17.5,
-    "place_pct": 50.6
+    "runs": 193,
+    "wins": 54,
+    "places": 104,
+    "win_pct": 28.0,
+    "place_pct": 53.9
    },
    "jockey_at_distance": {
-    "name": "Jack Kennedy",
+    "name": "Sean Bowen",
     "key": "staying",
-    "runs": 2475,
-    "wins": 466,
-    "places": 1191,
-    "win_pct": 18.8,
-    "place_pct": 48.1
+    "runs": 4523,
+    "wins": 878,
+    "places": 2080,
+    "win_pct": 19.4,
+    "place_pct": 46.0
    },
    "trainer_at_course": {
     "name": "Gordon Elliott",
@@ -1131,7 +1122,7 @@
     "off_utc": "2026-12-28T11:40:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
@@ -1630,12 +1621,12 @@
    "by_course": [],
    "by_distance": [],
    "jockey": {
-    "name": "Conor Smithers(7)",
-    "runs": 361,
-    "wins": 21,
-    "places": 70,
-    "win_pct": 5.8,
-    "place_pct": 19.4
+    "name": "Daniel King",
+    "runs": 1577,
+    "wins": 135,
+    "places": 441,
+    "win_pct": 8.6,
+    "place_pct": 28.0
    },
    "trainer": {
     "name": "Norman Lee",
@@ -1661,23 +1652,23 @@
     "win_pct": 12.0,
     "place_pct": 34.0
    },
-   "jockey_trainer": {
-    "jockey": "Conor Smithers(7)",
-    "trainer": "Norman Lee",
-    "runs": 12,
-    "wins": 3,
-    "places": 5,
-    "win_pct": 25.0,
-    "place_pct": 41.7
+   "jockey_at_course": {
+    "name": "Daniel King",
+    "key": "Leopardstown",
+    "runs": 53,
+    "wins": 1,
+    "places": 12,
+    "win_pct": 1.9,
+    "place_pct": 22.6
    },
    "jockey_at_distance": {
-    "name": "Conor Smithers(7)",
+    "name": "Daniel King",
     "key": "staying",
-    "runs": 361,
-    "wins": 21,
-    "places": 70,
-    "win_pct": 5.8,
-    "place_pct": 19.4
+    "runs": 1290,
+    "wins": 108,
+    "places": 344,
+    "win_pct": 8.4,
+    "place_pct": 26.7
    },
    "trainer_at_distance": {
     "name": "Norman Lee",
@@ -2423,12 +2414,12 @@
     }
    ],
    "jockey": {
-    "name": "David Noonan",
-    "runs": 2287,
-    "wins": 151,
-    "places": 586,
-    "win_pct": 6.6,
-    "place_pct": 25.6
+    "name": "Stan Sheppard",
+    "runs": 1366,
+    "wins": 202,
+    "places": 549,
+    "win_pct": 14.8,
+    "place_pct": 40.2
    },
    "trainer": {
     "name": "Henry Oliver",
@@ -2454,15 +2445,6 @@
     "win_pct": 8.4,
     "place_pct": 25.3
    },
-   "jockey_trainer": {
-    "jockey": "David Noonan",
-    "trainer": "Henry Oliver",
-    "runs": 101,
-    "wins": 9,
-    "places": 40,
-    "win_pct": 8.9,
-    "place_pct": 39.6
-   },
    "trainer_here": {
     "name": "Henry Oliver",
     "runs": 2,
@@ -2472,22 +2454,22 @@
     "place_pct": 0.0
    },
    "jockey_at_course": {
-    "name": "David Noonan",
+    "name": "Stan Sheppard",
     "key": "Leicester",
-    "runs": 27,
-    "wins": 0,
-    "places": 8,
-    "win_pct": 0.0,
-    "place_pct": 29.6
+    "runs": 18,
+    "wins": 5,
+    "places": 13,
+    "win_pct": 27.8,
+    "place_pct": 72.2
    },
    "jockey_at_distance": {
-    "name": "David Noonan",
+    "name": "Stan Sheppard",
     "key": "staying",
-    "runs": 2283,
-    "wins": 150,
-    "places": 584,
-    "win_pct": 6.6,
-    "place_pct": 25.6
+    "runs": 1366,
+    "wins": 202,
+    "places": 549,
+    "win_pct": 14.8,
+    "place_pct": 40.2
    },
    "trainer_at_course": {
     "name": "Henry Oliver",
@@ -3542,7 +3524,7 @@
     "off_utc": "2026-12-28T12:00:00+00:00",
     "going": "heavy",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
@@ -5852,12 +5834,12 @@
    "by_course": [],
    "by_distance": [],
    "jockey": {
-    "name": "Niall Moore(5)",
-    "runs": 544,
-    "wins": 33,
-    "places": 107,
-    "win_pct": 6.1,
-    "place_pct": 19.7
+    "name": "Rian Lane(7)",
+    "runs": 38,
+    "wins": 1,
+    "places": 2,
+    "win_pct": 2.6,
+    "place_pct": 5.3
    },
    "trainer": {
     "name": "Donncha Duggan",
@@ -5883,32 +5865,14 @@
     "win_pct": 4.8,
     "place_pct": 14.3
    },
-   "jockey_trainer": {
-    "jockey": "Niall Moore(5)",
-    "trainer": "Donncha Duggan",
-    "runs": 24,
-    "wins": 3,
-    "places": 5,
-    "win_pct": 12.5,
-    "place_pct": 20.8
-   },
-   "jockey_at_course": {
-    "name": "Niall Moore(5)",
-    "key": "Limerick",
-    "runs": 58,
-    "wins": 3,
-    "places": 11,
-    "win_pct": 5.2,
-    "place_pct": 19.0
-   },
    "jockey_at_distance": {
-    "name": "Niall Moore(5)",
+    "name": "Rian Lane(7)",
     "key": "staying",
-    "runs": 544,
-    "wins": 33,
-    "places": 107,
-    "win_pct": 6.1,
-    "place_pct": 19.7
+    "runs": 31,
+    "wins": 1,
+    "places": 2,
+    "win_pct": 3.2,
+    "place_pct": 6.5
    },
    "trainer_at_course": {
     "name": "Donncha Duggan",
@@ -6216,7 +6180,7 @@
     "off_utc": "2026-12-28T12:00:00+00:00",
     "going": "heavy",
     "distance": "staying",
-    "runner_status": "reserve"
+    "runner_status": "runner"
    },
    "as_of": "2026-12-28",
    "status": "debut",
@@ -6230,6 +6194,14 @@
    "by_going": [],
    "by_course": [],
    "by_distance": [],
+   "jockey": {
+    "name": "Josh Williamson(3)",
+    "runs": 404,
+    "wins": 33,
+    "places": 105,
+    "win_pct": 8.2,
+    "place_pct": 26.0
+   },
    "trainer": {
     "name": "Brendan Maurice Walsh",
     "runs": 331,
@@ -6253,6 +6225,33 @@
     "places": 568,
     "win_pct": 14.2,
     "place_pct": 36.7
+   },
+   "jockey_trainer": {
+    "jockey": "Josh Williamson(3)",
+    "trainer": "Brendan Maurice Walsh",
+    "runs": 10,
+    "wins": 1,
+    "places": 1,
+    "win_pct": 10.0,
+    "place_pct": 10.0
+   },
+   "jockey_at_course": {
+    "name": "Josh Williamson(3)",
+    "key": "Limerick",
+    "runs": 28,
+    "wins": 2,
+    "places": 10,
+    "win_pct": 7.1,
+    "place_pct": 35.7
+   },
+   "jockey_at_distance": {
+    "name": "Josh Williamson(3)",
+    "key": "staying",
+    "runs": 401,
+    "wins": 33,
+    "places": 105,
+    "win_pct": 8.2,
+    "place_pct": 26.2
    },
    "trainer_at_course": {
     "name": "Brendan Maurice Walsh",
@@ -6287,7 +6286,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:05:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -6446,7 +6445,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:05:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -6589,7 +6588,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:05:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -6698,7 +6697,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:05:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -6849,7 +6848,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:05:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -6957,7 +6956,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:05:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -7100,7 +7099,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:05:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -7242,7 +7241,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:05:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -7350,7 +7349,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:05:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -7458,7 +7457,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:05:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -7609,7 +7608,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:05:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -7784,7 +7783,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:05:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -7936,7 +7935,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:05:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -8087,7 +8086,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:05:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -8186,7 +8185,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:05:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -8294,7 +8293,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:05:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -9736,7 +9735,7 @@
     "off_utc": "2026-12-28T12:15:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
@@ -9927,7 +9926,7 @@
     "off_utc": "2026-12-28T12:15:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
@@ -10469,12 +10468,12 @@
     }
    ],
    "jockey": {
-    "name": "Jack Kennedy",
-    "runs": 2479,
-    "wins": 466,
-    "places": 1191,
-    "win_pct": 18.8,
-    "place_pct": 48.0
+    "name": "Donagh Meyler",
+    "runs": 2050,
+    "wins": 164,
+    "places": 529,
+    "win_pct": 8.0,
+    "place_pct": 25.8
    },
    "trainer": {
     "name": "Gordon Elliott",
@@ -10501,21 +10500,13 @@
     "place_pct": 34.5
    },
    "jockey_trainer": {
-    "jockey": "Jack Kennedy",
+    "jockey": "Donagh Meyler",
     "trainer": "Gordon Elliott",
-    "runs": 2130,
-    "wins": 412,
-    "places": 1050,
-    "win_pct": 19.3,
-    "place_pct": 49.3
-   },
-   "jockey_here": {
-    "name": "Jack Kennedy",
-    "runs": 3,
+    "runs": 20,
     "wins": 1,
-    "places": 1,
-    "win_pct": 33.3,
-    "place_pct": 33.3
+    "places": 5,
+    "win_pct": 5.0,
+    "place_pct": 25.0
    },
    "trainer_here": {
     "name": "Gordon Elliott",
@@ -10526,22 +10517,22 @@
     "place_pct": 14.3
    },
    "jockey_at_course": {
-    "name": "Jack Kennedy",
+    "name": "Donagh Meyler",
     "key": "Leopardstown",
-    "runs": 154,
-    "wins": 27,
-    "places": 78,
-    "win_pct": 17.5,
-    "place_pct": 50.6
+    "runs": 74,
+    "wins": 5,
+    "places": 15,
+    "win_pct": 6.8,
+    "place_pct": 20.3
    },
    "jockey_at_distance": {
-    "name": "Jack Kennedy",
+    "name": "Donagh Meyler",
     "key": "staying",
-    "runs": 2475,
-    "wins": 466,
-    "places": 1191,
-    "win_pct": 18.8,
-    "place_pct": 48.1
+    "runs": 2050,
+    "wins": 164,
+    "places": 529,
+    "win_pct": 8.0,
+    "place_pct": 25.8
    },
    "trainer_at_course": {
     "name": "Gordon Elliott",
@@ -11640,7 +11631,7 @@
     "off_utc": "2026-12-28T12:15:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
@@ -12484,7 +12475,7 @@
     "off_utc": "2026-12-28T12:15:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
@@ -15330,12 +15321,12 @@
    "by_course": [],
    "by_distance": [],
    "jockey": {
-    "name": "Niall Moore(5)",
-    "runs": 544,
-    "wins": 33,
-    "places": 107,
-    "win_pct": 6.1,
-    "place_pct": 19.7
+    "name": "Paddy Hanlon(5)",
+    "runs": 491,
+    "wins": 26,
+    "places": 122,
+    "win_pct": 5.3,
+    "place_pct": 24.8
    },
    "trainer": {
     "name": "David M O'Brien",
@@ -15362,22 +15353,22 @@
     "place_pct": 35.7
    },
    "jockey_at_course": {
-    "name": "Niall Moore(5)",
+    "name": "Paddy Hanlon(5)",
     "key": "Limerick",
-    "runs": 58,
-    "wins": 3,
-    "places": 11,
-    "win_pct": 5.2,
-    "place_pct": 19.0
+    "runs": 28,
+    "wins": 2,
+    "places": 7,
+    "win_pct": 7.1,
+    "place_pct": 25.0
    },
    "jockey_at_distance": {
-    "name": "Niall Moore(5)",
+    "name": "Paddy Hanlon(5)",
     "key": "staying",
-    "runs": 544,
-    "wins": 33,
-    "places": 107,
-    "win_pct": 6.1,
-    "place_pct": 19.7
+    "runs": 491,
+    "wins": 26,
+    "places": 122,
+    "win_pct": 5.3,
+    "place_pct": 24.8
    },
    "trainer_at_course": {
     "name": "David M O'Brien",
@@ -15682,7 +15673,7 @@
     "off_utc": "2026-12-28T12:30:00+00:00",
     "going": "heavy",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
@@ -16377,7 +16368,7 @@
     "off_utc": "2026-12-28T12:30:00+00:00",
     "going": "heavy",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "debut",
@@ -16851,7 +16842,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:35:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -16994,7 +16985,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:35:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -17128,7 +17119,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:35:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -17288,7 +17279,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:35:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -17456,7 +17447,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:35:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -17638,7 +17629,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:35:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -17822,7 +17813,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:35:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -17965,7 +17956,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:35:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -18108,7 +18099,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:35:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -18258,7 +18249,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:35:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -18400,7 +18391,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:35:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -18550,7 +18541,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:35:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -18726,7 +18717,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:35:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -18878,7 +18869,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:35:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -19038,7 +19029,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:35:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -19163,7 +19154,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:35:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -19355,7 +19346,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:35:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -19515,7 +19506,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T12:35:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -20628,12 +20619,12 @@
     }
    ],
    "jockey": {
-    "name": "Jack Kennedy",
-    "runs": 2479,
-    "wins": 466,
-    "places": 1191,
-    "win_pct": 18.8,
-    "place_pct": 48.0
+    "name": "Danny Gilligan",
+    "runs": 1216,
+    "wins": 133,
+    "places": 404,
+    "win_pct": 10.9,
+    "place_pct": 33.2
    },
    "trainer": {
     "name": "Gordon Elliott",
@@ -20660,21 +20651,13 @@
     "place_pct": 44.0
    },
    "jockey_trainer": {
-    "jockey": "Jack Kennedy",
+    "jockey": "Danny Gilligan",
     "trainer": "Gordon Elliott",
-    "runs": 2130,
-    "wins": 412,
-    "places": 1050,
-    "win_pct": 19.3,
-    "place_pct": 49.3
-   },
-   "jockey_here": {
-    "name": "Jack Kennedy",
-    "runs": 5,
-    "wins": 0,
-    "places": 4,
-    "win_pct": 0.0,
-    "place_pct": 80.0
+    "runs": 567,
+    "wins": 68,
+    "places": 215,
+    "win_pct": 12.0,
+    "place_pct": 37.9
    },
    "trainer_here": {
     "name": "Gordon Elliott",
@@ -20685,22 +20668,22 @@
     "place_pct": 80.0
    },
    "jockey_at_course": {
-    "name": "Jack Kennedy",
+    "name": "Danny Gilligan",
     "key": "Leopardstown",
-    "runs": 154,
-    "wins": 27,
-    "places": 78,
-    "win_pct": 17.5,
-    "place_pct": 50.6
+    "runs": 64,
+    "wins": 4,
+    "places": 20,
+    "win_pct": 6.2,
+    "place_pct": 31.2
    },
    "jockey_at_distance": {
-    "name": "Jack Kennedy",
+    "name": "Danny Gilligan",
     "key": "staying",
-    "runs": 2475,
-    "wins": 466,
-    "places": 1191,
-    "win_pct": 18.8,
-    "place_pct": 48.1
+    "runs": 1118,
+    "wins": 127,
+    "places": 381,
+    "win_pct": 11.4,
+    "place_pct": 34.1
    },
    "trainer_at_course": {
     "name": "Gordon Elliott",
@@ -21690,14 +21673,6 @@
     "win_pct": 8.0,
     "place_pct": 25.8
    },
-   "trainer": {
-    "name": "Ross O'Sullivan",
-    "runs": 1773,
-    "wins": 142,
-    "places": 478,
-    "win_pct": 8.0,
-    "place_pct": 27.0
-   },
    "sire": {
     "name": "Diamond Boy",
     "runs": 1692,
@@ -21713,23 +21688,6 @@
     "places": 594,
     "win_pct": 11.3,
     "place_pct": 35.3
-   },
-   "jockey_trainer": {
-    "jockey": "Donagh Meyler",
-    "trainer": "Ross O'Sullivan",
-    "runs": 48,
-    "wins": 5,
-    "places": 12,
-    "win_pct": 10.4,
-    "place_pct": 25.0
-   },
-   "trainer_here": {
-    "name": "Ross O'Sullivan",
-    "runs": 3,
-    "wins": 0,
-    "places": 3,
-    "win_pct": 0.0,
-    "place_pct": 100.0
    },
    "jockey_at_course": {
     "name": "Donagh Meyler",
@@ -21748,24 +21706,6 @@
     "places": 529,
     "win_pct": 8.0,
     "place_pct": 25.8
-   },
-   "trainer_at_course": {
-    "name": "Ross O'Sullivan",
-    "key": "Leopardstown",
-    "runs": 73,
-    "wins": 2,
-    "places": 16,
-    "win_pct": 2.7,
-    "place_pct": 21.9
-   },
-   "trainer_at_distance": {
-    "name": "Ross O'Sullivan",
-    "key": "staying",
-    "runs": 1066,
-    "wins": 92,
-    "places": 306,
-    "win_pct": 8.6,
-    "place_pct": 28.7
    },
    "days_since_last_run": 673,
    "ident": {
@@ -23112,7 +23052,7 @@
     "off_utc": "2026-12-28T13:05:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
@@ -23497,12 +23437,12 @@
     }
    ],
    "jockey": {
-    "name": "Kieren Buckley",
-    "runs": 1065,
-    "wins": 83,
-    "places": 279,
-    "win_pct": 7.8,
-    "place_pct": 26.2
+    "name": "Josh Williamson",
+    "runs": 404,
+    "wins": 33,
+    "places": 105,
+    "win_pct": 8.2,
+    "place_pct": 26.0
    },
    "trainer": {
     "name": "Gordon Elliott",
@@ -23529,13 +23469,13 @@
     "place_pct": 41.3
    },
    "jockey_trainer": {
-    "jockey": "Kieren Buckley",
+    "jockey": "Josh Williamson",
     "trainer": "Gordon Elliott",
-    "runs": 32,
-    "wins": 1,
-    "places": 3,
-    "win_pct": 3.1,
-    "place_pct": 9.4
+    "runs": 145,
+    "wins": 15,
+    "places": 46,
+    "win_pct": 10.3,
+    "place_pct": 31.7
    },
    "trainer_here": {
     "name": "Gordon Elliott",
@@ -23546,21 +23486,21 @@
     "place_pct": 50.0
    },
    "jockey_at_course": {
-    "name": "Kieren Buckley",
+    "name": "Josh Williamson",
     "key": "Limerick",
-    "runs": 43,
-    "wins": 6,
-    "places": 12,
-    "win_pct": 14.0,
-    "place_pct": 27.9
+    "runs": 28,
+    "wins": 2,
+    "places": 10,
+    "win_pct": 7.1,
+    "place_pct": 35.7
    },
    "jockey_at_distance": {
-    "name": "Kieren Buckley",
+    "name": "Josh Williamson",
     "key": "staying",
-    "runs": 1063,
-    "wins": 83,
-    "places": 278,
-    "win_pct": 7.8,
+    "runs": 401,
+    "wins": 33,
+    "places": 105,
+    "win_pct": 8.2,
     "place_pct": 26.2
    },
    "trainer_at_course": {
@@ -24074,7 +24014,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T13:10:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -24282,7 +24222,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T13:10:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -24466,7 +24406,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T13:10:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -24625,7 +24565,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T13:10:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -24793,7 +24733,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T13:10:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -24953,7 +24893,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T13:10:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -25104,7 +25044,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T13:10:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -25272,7 +25212,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T13:10:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -25464,7 +25404,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T13:10:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -25640,7 +25580,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T13:10:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -25888,7 +25828,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T13:10:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -26072,7 +26012,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T13:10:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -26199,7 +26139,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T13:10:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -28663,12 +28603,12 @@
     }
    ],
    "jockey": {
-    "name": "Jack Kennedy",
-    "runs": 2479,
-    "wins": 466,
-    "places": 1191,
-    "win_pct": 18.8,
-    "place_pct": 48.0
+    "name": "Harry Cobden",
+    "runs": 3663,
+    "wins": 793,
+    "places": 1868,
+    "win_pct": 21.6,
+    "place_pct": 51.0
    },
    "trainer": {
     "name": "Gordon Elliott",
@@ -28695,21 +28635,13 @@
     "place_pct": 37.0
    },
    "jockey_trainer": {
-    "jockey": "Jack Kennedy",
+    "jockey": "Harry Cobden",
     "trainer": "Gordon Elliott",
-    "runs": 2130,
-    "wins": 412,
-    "places": 1050,
-    "win_pct": 19.3,
-    "place_pct": 49.3
-   },
-   "jockey_here": {
-    "name": "Jack Kennedy",
-    "runs": 5,
-    "wins": 4,
-    "places": 5,
-    "win_pct": 80.0,
-    "place_pct": 100.0
+    "runs": 10,
+    "wins": 0,
+    "places": 3,
+    "win_pct": 0.0,
+    "place_pct": 30.0
    },
    "trainer_here": {
     "name": "Gordon Elliott",
@@ -28720,22 +28652,22 @@
     "place_pct": 100.0
    },
    "jockey_at_course": {
-    "name": "Jack Kennedy",
+    "name": "Harry Cobden",
     "key": "Leopardstown",
-    "runs": 154,
-    "wins": 27,
-    "places": 78,
-    "win_pct": 17.5,
-    "place_pct": 50.6
+    "runs": 13,
+    "wins": 1,
+    "places": 2,
+    "win_pct": 7.7,
+    "place_pct": 15.4
    },
    "jockey_at_distance": {
-    "name": "Jack Kennedy",
+    "name": "Harry Cobden",
     "key": "staying",
-    "runs": 2475,
-    "wins": 466,
-    "places": 1191,
-    "win_pct": 18.8,
-    "place_pct": 48.1
+    "runs": 3658,
+    "wins": 792,
+    "places": 1867,
+    "win_pct": 21.7,
+    "place_pct": 51.0
    },
    "trainer_at_course": {
     "name": "Gordon Elliott",
@@ -33653,7 +33585,7 @@
     "off_utc": "2026-12-28T13:40:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
@@ -35173,14 +35105,6 @@
     "win_pct": 8.8,
     "place_pct": 26.1
    },
-   "trainer": {
-    "name": "Ross O'Sullivan",
-    "runs": 1773,
-    "wins": 142,
-    "places": 478,
-    "win_pct": 8.0,
-    "place_pct": 27.0
-   },
    "sire": {
     "name": "Ol' Man River",
     "runs": 442,
@@ -35196,14 +35120,6 @@
     "places": 111,
     "win_pct": 7.9,
     "place_pct": 25.2
-   },
-   "trainer_here": {
-    "name": "Ross O'Sullivan",
-    "runs": 5,
-    "wins": 1,
-    "places": 2,
-    "win_pct": 20.0,
-    "place_pct": 40.0
    },
    "jockey_at_course": {
     "name": "Alex Harvey",
@@ -35222,24 +35138,6 @@
     "places": 162,
     "win_pct": 8.8,
     "place_pct": 26.0
-   },
-   "trainer_at_course": {
-    "name": "Ross O'Sullivan",
-    "key": "Limerick",
-    "runs": 76,
-    "wins": 3,
-    "places": 22,
-    "win_pct": 3.9,
-    "place_pct": 28.9
-   },
-   "trainer_at_distance": {
-    "name": "Ross O'Sullivan",
-    "key": "staying",
-    "runs": 1066,
-    "wins": 92,
-    "places": 306,
-    "win_pct": 8.6,
-    "place_pct": 28.7
    },
    "recent_30d": {
     "days": 30,
@@ -35768,7 +35666,7 @@
     "off_utc": "2026-12-28T13:40:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "reserve"
+    "runner_status": "runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
@@ -35833,6 +35731,14 @@
      "place_pct": 63.6
     }
    ],
+   "jockey": {
+    "name": "John Shinnick",
+    "runs": 706,
+    "wins": 52,
+    "places": 140,
+    "win_pct": 7.4,
+    "place_pct": 19.8
+   },
    "trainer": {
     "name": "W. P. Mullins",
     "runs": 6629,
@@ -35857,6 +35763,15 @@
     "win_pct": 14.4,
     "place_pct": 37.1
    },
+   "jockey_trainer": {
+    "jockey": "John Shinnick",
+    "trainer": "W. P. Mullins",
+    "runs": 12,
+    "wins": 0,
+    "places": 1,
+    "win_pct": 0.0,
+    "place_pct": 8.3
+   },
    "trainer_here": {
     "name": "W. P. Mullins",
     "runs": 11,
@@ -35864,6 +35779,24 @@
     "places": 7,
     "win_pct": 36.4,
     "place_pct": 63.6
+   },
+   "jockey_at_course": {
+    "name": "John Shinnick",
+    "key": "Limerick",
+    "runs": 65,
+    "wins": 5,
+    "places": 16,
+    "win_pct": 7.7,
+    "place_pct": 24.6
+   },
+   "jockey_at_distance": {
+    "name": "John Shinnick",
+    "key": "staying",
+    "runs": 649,
+    "wins": 50,
+    "places": 128,
+    "win_pct": 7.7,
+    "place_pct": 19.7
    },
    "trainer_at_course": {
     "name": "W. P. Mullins",
@@ -36285,7 +36218,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T13:45:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -36452,7 +36385,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T13:45:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -36650,7 +36583,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T13:45:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -36802,7 +36735,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T13:45:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -36961,7 +36894,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T13:45:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -37078,7 +37011,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T13:45:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -37186,7 +37119,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T13:45:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -37906,7 +37839,7 @@
     "off_utc": "2026-12-28T13:52:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
@@ -38423,7 +38356,7 @@
     "off_utc": "2026-12-28T13:52:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
@@ -39754,12 +39687,12 @@
     }
    ],
    "jockey": {
-    "name": "Jack Kennedy",
-    "runs": 2479,
-    "wins": 466,
-    "places": 1191,
-    "win_pct": 18.8,
-    "place_pct": 48.0
+    "name": "Ms A M Connolly(7)",
+    "runs": 24,
+    "wins": 2,
+    "places": 8,
+    "win_pct": 8.3,
+    "place_pct": 33.3
    },
    "trainer": {
     "name": "Gordon Elliott",
@@ -39785,23 +39718,6 @@
     "win_pct": 11.1,
     "place_pct": 31.4
    },
-   "jockey_trainer": {
-    "jockey": "Jack Kennedy",
-    "trainer": "Gordon Elliott",
-    "runs": 2130,
-    "wins": 412,
-    "places": 1050,
-    "win_pct": 19.3,
-    "place_pct": 49.3
-   },
-   "jockey_here": {
-    "name": "Jack Kennedy",
-    "runs": 5,
-    "wins": 1,
-    "places": 3,
-    "win_pct": 20.0,
-    "place_pct": 60.0
-   },
    "trainer_here": {
     "name": "Gordon Elliott",
     "runs": 26,
@@ -39810,23 +39726,14 @@
     "win_pct": 19.2,
     "place_pct": 57.7
    },
-   "jockey_at_course": {
-    "name": "Jack Kennedy",
-    "key": "Leopardstown",
-    "runs": 154,
-    "wins": 27,
-    "places": 78,
-    "win_pct": 17.5,
-    "place_pct": 50.6
-   },
    "jockey_at_distance": {
-    "name": "Jack Kennedy",
+    "name": "Ms A M Connolly(7)",
     "key": "staying",
-    "runs": 2475,
-    "wins": 466,
-    "places": 1191,
-    "win_pct": 18.8,
-    "place_pct": 48.1
+    "runs": 21,
+    "wins": 1,
+    "places": 7,
+    "win_pct": 4.8,
+    "place_pct": 33.3
    },
    "trainer_at_course": {
     "name": "Gordon Elliott",
@@ -41617,7 +41524,7 @@
     "off_utc": "2026-12-28T14:00:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
@@ -42613,7 +42520,7 @@
     "off_utc": "2026-12-28T14:00:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
@@ -42694,14 +42601,6 @@
     "win_pct": 2.1,
     "place_pct": 15.3
    },
-   "trainer": {
-    "name": "Ross O'Sullivan",
-    "runs": 1773,
-    "wins": 142,
-    "places": 478,
-    "win_pct": 8.0,
-    "place_pct": 27.0
-   },
    "sire": {
     "name": "Mount Nelson",
     "runs": 2799,
@@ -42718,23 +42617,6 @@
     "win_pct": 9.4,
     "place_pct": 30.1
    },
-   "jockey_trainer": {
-    "jockey": "Shane Markey(7)",
-    "trainer": "Ross O'Sullivan",
-    "runs": 60,
-    "wins": 3,
-    "places": 13,
-    "win_pct": 5.0,
-    "place_pct": 21.7
-   },
-   "trainer_here": {
-    "name": "Ross O'Sullivan",
-    "runs": 10,
-    "wins": 2,
-    "places": 5,
-    "win_pct": 20.0,
-    "place_pct": 50.0
-   },
    "jockey_at_distance": {
     "name": "Shane Markey(7)",
     "key": "staying",
@@ -42743,24 +42625,6 @@
     "places": 15,
     "win_pct": 4.0,
     "place_pct": 20.0
-   },
-   "trainer_at_course": {
-    "name": "Ross O'Sullivan",
-    "key": "Leopardstown",
-    "runs": 73,
-    "wins": 2,
-    "places": 16,
-    "win_pct": 2.7,
-    "place_pct": 21.9
-   },
-   "trainer_at_distance": {
-    "name": "Ross O'Sullivan",
-    "key": "staying",
-    "runs": 1066,
-    "wins": 92,
-    "places": 306,
-    "win_pct": 8.6,
-    "place_pct": 28.7
    },
    "recent_30d": {
     "days": 30,
@@ -42796,7 +42660,7 @@
     "off_utc": "2026-12-28T14:00:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
@@ -44363,7 +44227,7 @@
     "off_utc": "2026-12-28T14:10:00+00:00",
     "going": "heavy",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
@@ -46541,7 +46405,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T14:20:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -46700,7 +46564,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T14:20:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -46884,7 +46748,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T14:20:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -47139,7 +47003,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T14:20:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -47331,7 +47195,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T14:20:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "non_runner"
    },
@@ -47507,7 +47371,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T14:20:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -47658,7 +47522,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T14:20:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -47842,7 +47706,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T14:20:00+00:00",
-    "going": null,
+    "going": "good",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -49623,7 +49487,7 @@
     "off_utc": "2026-12-28T14:27:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
@@ -50381,7 +50245,7 @@
     "off_utc": "2026-12-28T14:35:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
@@ -51626,7 +51490,7 @@
     "off_utc": "2026-12-28T14:35:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
@@ -52052,12 +51916,12 @@
     }
    ],
    "jockey": {
-    "name": "Jack Kennedy",
-    "runs": 2479,
-    "wins": 466,
-    "places": 1191,
-    "win_pct": 18.8,
-    "place_pct": 48.0
+    "name": "Danny Gilligan",
+    "runs": 1216,
+    "wins": 133,
+    "places": 404,
+    "win_pct": 10.9,
+    "place_pct": 33.2
    },
    "trainer": {
     "name": "W. P. Mullins",
@@ -52092,22 +51956,22 @@
     "place_pct": 37.5
    },
    "jockey_at_course": {
-    "name": "Jack Kennedy",
+    "name": "Danny Gilligan",
     "key": "Leopardstown",
-    "runs": 154,
-    "wins": 27,
-    "places": 78,
-    "win_pct": 17.5,
-    "place_pct": 50.6
+    "runs": 64,
+    "wins": 4,
+    "places": 20,
+    "win_pct": 6.2,
+    "place_pct": 31.2
    },
    "jockey_at_distance": {
-    "name": "Jack Kennedy",
+    "name": "Danny Gilligan",
     "key": "staying",
-    "runs": 2475,
-    "wins": 466,
-    "places": 1191,
-    "win_pct": 18.8,
-    "place_pct": 48.1
+    "runs": 1118,
+    "wins": 127,
+    "places": 381,
+    "win_pct": 11.4,
+    "place_pct": 34.1
    },
    "trainer_at_course": {
     "name": "W. P. Mullins",
@@ -52489,7 +52353,7 @@
     "off_utc": "2026-12-28T14:35:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
@@ -56504,7 +56368,7 @@
     "off_utc": "2026-12-28T14:45:00+00:00",
     "going": "heavy",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
@@ -57381,7 +57245,7 @@
     "off_utc": "2026-12-28T14:45:00+00:00",
     "going": "heavy",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
@@ -58912,7 +58776,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T15:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -59104,7 +58968,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T15:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -59288,7 +59152,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T15:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -59454,7 +59318,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T15:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -59638,7 +59502,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T15:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -59830,7 +59694,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T15:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -59998,7 +59862,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T15:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -60197,7 +60061,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T15:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -60381,7 +60245,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T15:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -60555,7 +60419,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T15:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -60722,7 +60586,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T15:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -60898,7 +60762,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T15:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -61073,7 +60937,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T15:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -61273,7 +61137,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T15:00:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -62936,7 +62800,7 @@
     "off_utc": "2026-12-28T15:05:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
@@ -63238,7 +63102,7 @@
     "off_utc": "2026-12-28T15:05:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
@@ -64060,7 +63924,7 @@
     "off_utc": "2026-12-28T15:10:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "debut",
@@ -68402,14 +68266,6 @@
     "win_pct": 7.1,
     "place_pct": 22.5
    },
-   "trainer": {
-    "name": "Ross O'Sullivan",
-    "runs": 1773,
-    "wins": 142,
-    "places": 478,
-    "win_pct": 8.0,
-    "place_pct": 27.0
-   },
    "sire": {
     "name": "Way To Paris",
     "runs": 21,
@@ -68417,23 +68273,6 @@
     "places": 6,
     "win_pct": 23.8,
     "place_pct": 28.6
-   },
-   "jockey_trainer": {
-    "jockey": "Conor Stone-Walsh",
-    "trainer": "Ross O'Sullivan",
-    "runs": 10,
-    "wins": 0,
-    "places": 2,
-    "win_pct": 0.0,
-    "place_pct": 20.0
-   },
-   "trainer_here": {
-    "name": "Ross O'Sullivan",
-    "runs": 3,
-    "wins": 0,
-    "places": 0,
-    "win_pct": 0.0,
-    "place_pct": 0.0
    },
    "jockey_at_course": {
     "name": "Conor Stone-Walsh",
@@ -68452,24 +68291,6 @@
     "places": 154,
     "win_pct": 5.6,
     "place_pct": 20.6
-   },
-   "trainer_at_course": {
-    "name": "Ross O'Sullivan",
-    "key": "Limerick",
-    "runs": 76,
-    "wins": 3,
-    "places": 22,
-    "win_pct": 3.9,
-    "place_pct": 28.9
-   },
-   "trainer_at_distance": {
-    "name": "Ross O'Sullivan",
-    "key": "staying",
-    "runs": 1066,
-    "wins": 92,
-    "places": 306,
-    "win_pct": 8.6,
-    "place_pct": 28.7
    },
    "recent_90d": {
     "days": 90,
@@ -71509,7 +71330,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T15:35:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -71717,7 +71538,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T15:35:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -71876,7 +71697,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T15:35:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -72060,7 +71881,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T15:35:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -72242,7 +72063,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T15:35:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -72450,7 +72271,7 @@
    "race": {
     "venue": "Chepstow",
     "off_utc": "2026-12-28T15:35:00+00:00",
-    "going": null,
+    "going": "soft",
     "distance": "staying",
     "runner_status": "runner"
    },
@@ -72628,7 +72449,7 @@
     "off_utc": "2026-12-28T15:43:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
@@ -72787,7 +72608,7 @@
     "off_utc": "2026-12-28T15:43:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
@@ -73317,7 +73138,7 @@
     "off_utc": "2026-12-28T16:00:00+00:00",
     "going": "good",
     "distance": "mile",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "debut",
@@ -77192,7 +77013,7 @@
     "off_utc": "2026-12-28T17:00:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
@@ -81213,7 +81034,7 @@
     "off_utc": "2026-12-28T18:00:00+00:00",
     "going": "good",
     "distance": "sprint",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-28",
    "status": "has_history",
