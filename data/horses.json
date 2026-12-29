@@ -1,6 +1,6 @@
 {
  "schema": "horses_v5",
- "generated_at": "2026-12-29T07:00:04Z",
+ "generated_at": "2026-12-29T12:00:04Z",
  "source": "Historical race results",
  "note": "Every figure is computed using only races run STRICTLY BEFORE the race it describes — the `as_of` date on each horse. Groups with fewer than two runs are omitted rather than shown as a rate, because a 100% strike rate over one run is noise wearing the clothes of a finding. Our archive runs to 2026-12-28: a horse that ran after that date has those runs missing here, so read `career` as what we hold, not as a complete record.",
  "history_depth": {
@@ -19,7 +19,7 @@
   "still_missing": 829,
   "note": "Sire totals count the progeny we hold. Breeding is complete for races up to 2026-07-22. After that date our live source carries it for about half of runners; we recover most of the rest from the same horse's other races, but not all. Recent races are therefore under-counted in sire totals."
  },
- "collected_through": "2026-12-29T06:00:02Z",
+ "collected_through": "2026-12-29T11:00:01Z",
  "distance_bands": [
   {
    "key": "sprint",
@@ -3994,12 +3994,12 @@
     }
    ],
    "jockey": {
-    "name": "Jack Kennedy",
-    "runs": 2485,
-    "wins": 466,
-    "places": 1192,
-    "win_pct": 18.8,
-    "place_pct": 48.0
+    "name": "Mark Walsh",
+    "runs": 2061,
+    "wins": 368,
+    "places": 883,
+    "win_pct": 17.9,
+    "place_pct": 42.8
    },
    "trainer": {
     "name": "Gordon Elliott",
@@ -4026,21 +4026,13 @@
     "place_pct": 38.1
    },
    "jockey_trainer": {
-    "jockey": "Jack Kennedy",
+    "jockey": "Mark Walsh",
     "trainer": "Gordon Elliott",
-    "runs": 2135,
-    "wins": 412,
-    "places": 1051,
-    "win_pct": 19.3,
-    "place_pct": 49.2
-   },
-   "jockey_here": {
-    "name": "Jack Kennedy",
-    "runs": 2,
-    "wins": 0,
-    "places": 1,
-    "win_pct": 0.0,
-    "place_pct": 50.0
+    "runs": 149,
+    "wins": 30,
+    "places": 71,
+    "win_pct": 20.1,
+    "place_pct": 47.7
    },
    "trainer_here": {
     "name": "Gordon Elliott",
@@ -4051,22 +4043,22 @@
     "place_pct": 50.0
    },
    "jockey_at_course": {
-    "name": "Jack Kennedy",
+    "name": "Mark Walsh",
     "key": "Leopardstown",
-    "runs": 160,
-    "wins": 27,
-    "places": 79,
-    "win_pct": 16.9,
-    "place_pct": 49.4
+    "runs": 164,
+    "wins": 28,
+    "places": 63,
+    "win_pct": 17.1,
+    "place_pct": 38.4
    },
    "jockey_at_distance": {
-    "name": "Jack Kennedy",
+    "name": "Mark Walsh",
     "key": "staying",
-    "runs": 2481,
-    "wins": 466,
-    "places": 1192,
-    "win_pct": 18.8,
-    "place_pct": 48.0
+    "runs": 2061,
+    "wins": 368,
+    "places": 883,
+    "win_pct": 17.9,
+    "place_pct": 42.8
    },
    "trainer_at_course": {
     "name": "Gordon Elliott",
@@ -4220,7 +4212,7 @@
     "off_utc": "2026-12-29T12:00:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-29",
    "status": "has_history",
@@ -4561,7 +4553,7 @@
     "off_utc": "2026-12-29T12:00:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-29",
    "status": "has_history",
@@ -8260,7 +8252,7 @@
     "off_utc": "2026-12-29T12:15:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-29",
    "status": "has_history",
@@ -9343,7 +9335,7 @@
     "off_utc": "2026-12-29T12:15:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-29",
    "status": "has_history",
@@ -9844,7 +9836,7 @@
     "off_utc": "2026-12-29T12:15:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "reserve"
+    "runner_status": "runner"
    },
    "as_of": "2026-12-29",
    "status": "has_history",
@@ -9893,6 +9885,14 @@
      "place_pct": 0.0
     }
    ],
+   "jockey": {
+    "name": "Phillip Enright",
+    "runs": 3360,
+    "wins": 220,
+    "places": 752,
+    "win_pct": 6.5,
+    "place_pct": 22.4
+   },
    "trainer": {
     "name": "Cian Collins",
     "runs": 843,
@@ -9924,6 +9924,24 @@
     "places": 0,
     "win_pct": 0.0,
     "place_pct": 0.0
+   },
+   "jockey_at_course": {
+    "name": "Phillip Enright",
+    "key": "Limerick",
+    "runs": 258,
+    "wins": 18,
+    "places": 73,
+    "win_pct": 7.0,
+    "place_pct": 28.3
+   },
+   "jockey_at_distance": {
+    "name": "Phillip Enright",
+    "key": "staying",
+    "runs": 3360,
+    "wins": 220,
+    "places": 752,
+    "win_pct": 6.5,
+    "place_pct": 22.4
    },
    "trainer_at_course": {
     "name": "Cian Collins",
@@ -11799,7 +11817,7 @@
     "off_utc": "2026-12-29T12:30:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-29",
    "status": "has_history",
@@ -11983,12 +12001,12 @@
     }
    ],
    "jockey": {
-    "name": "Jack Kennedy",
-    "runs": 2485,
-    "wins": 466,
-    "places": 1192,
-    "win_pct": 18.8,
-    "place_pct": 48.0
+    "name": "Danny Gilligan",
+    "runs": 1220,
+    "wins": 133,
+    "places": 405,
+    "win_pct": 10.9,
+    "place_pct": 33.2
    },
    "trainer": {
     "name": "Gordon Elliott",
@@ -12015,13 +12033,13 @@
     "place_pct": 37.5
    },
    "jockey_trainer": {
-    "jockey": "Jack Kennedy",
+    "jockey": "Danny Gilligan",
     "trainer": "Gordon Elliott",
-    "runs": 2135,
-    "wins": 412,
-    "places": 1051,
-    "win_pct": 19.3,
-    "place_pct": 49.2
+    "runs": 571,
+    "wins": 68,
+    "places": 216,
+    "win_pct": 11.9,
+    "place_pct": 37.8
    },
    "trainer_here": {
     "name": "Gordon Elliott",
@@ -12032,22 +12050,22 @@
     "place_pct": 100.0
    },
    "jockey_at_course": {
-    "name": "Jack Kennedy",
+    "name": "Danny Gilligan",
     "key": "Leopardstown",
-    "runs": 160,
-    "wins": 27,
-    "places": 79,
-    "win_pct": 16.9,
-    "place_pct": 49.4
+    "runs": 68,
+    "wins": 4,
+    "places": 21,
+    "win_pct": 5.9,
+    "place_pct": 30.9
    },
    "jockey_at_distance": {
-    "name": "Jack Kennedy",
+    "name": "Danny Gilligan",
     "key": "staying",
-    "runs": 2481,
-    "wins": 466,
-    "places": 1192,
-    "win_pct": 18.8,
-    "place_pct": 48.0
+    "runs": 1122,
+    "wins": 127,
+    "places": 382,
+    "win_pct": 11.3,
+    "place_pct": 34.0
    },
    "trainer_at_course": {
     "name": "Gordon Elliott",
@@ -12385,12 +12403,12 @@
     }
    ],
    "jockey": {
-    "name": "Aidan Kelly",
-    "runs": 867,
-    "wins": 60,
-    "places": 190,
-    "win_pct": 6.9,
-    "place_pct": 21.9
+    "name": "Peter Smithers(5)",
+    "runs": 373,
+    "wins": 25,
+    "places": 85,
+    "win_pct": 6.7,
+    "place_pct": 22.8
    },
    "trainer": {
     "name": "Jarlath P Fahey",
@@ -12417,13 +12435,13 @@
     "place_pct": 45.8
    },
    "jockey_trainer": {
-    "jockey": "Aidan Kelly",
+    "jockey": "Peter Smithers(5)",
     "trainer": "Jarlath P Fahey",
-    "runs": 69,
-    "wins": 3,
-    "places": 9,
-    "win_pct": 4.3,
-    "place_pct": 13.0
+    "runs": 58,
+    "wins": 2,
+    "places": 16,
+    "win_pct": 3.4,
+    "place_pct": 27.6
    },
    "trainer_here": {
     "name": "Jarlath P Fahey",
@@ -12433,23 +12451,14 @@
     "win_pct": 0.0,
     "place_pct": 42.9
    },
-   "jockey_at_course": {
-    "name": "Aidan Kelly",
-    "key": "Leopardstown",
-    "runs": 37,
-    "wins": 0,
-    "places": 7,
-    "win_pct": 0.0,
-    "place_pct": 18.9
-   },
    "jockey_at_distance": {
-    "name": "Aidan Kelly",
+    "name": "Peter Smithers(5)",
     "key": "staying",
-    "runs": 867,
-    "wins": 60,
-    "places": 190,
-    "win_pct": 6.9,
-    "place_pct": 21.9
+    "runs": 373,
+    "wins": 25,
+    "places": 85,
+    "win_pct": 6.7,
+    "place_pct": 22.8
    },
    "trainer_at_course": {
     "name": "Jarlath P Fahey",
@@ -13348,7 +13357,7 @@
     "off_utc": "2026-12-29T12:37:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-29",
    "status": "no_record",
@@ -14894,12 +14903,12 @@
    "by_course": [],
    "by_distance": [],
    "jockey": {
-    "name": "Paul O'Brien",
-    "runs": 1576,
-    "wins": 206,
-    "places": 600,
-    "win_pct": 13.1,
-    "place_pct": 38.1
+    "name": "Patrick Wadge",
+    "runs": 857,
+    "wins": 104,
+    "places": 305,
+    "win_pct": 12.1,
+    "place_pct": 35.6
    },
    "trainer": {
     "name": "Jackie Stephen",
@@ -14925,23 +14934,32 @@
     "win_pct": 13.6,
     "place_pct": 38.6
    },
+   "jockey_trainer": {
+    "jockey": "Patrick Wadge",
+    "trainer": "Jackie Stephen",
+    "runs": 10,
+    "wins": 0,
+    "places": 1,
+    "win_pct": 0.0,
+    "place_pct": 10.0
+   },
    "jockey_at_course": {
-    "name": "Paul O'Brien",
+    "name": "Patrick Wadge",
     "key": "Kelso",
-    "runs": 14,
-    "wins": 3,
-    "places": 7,
-    "win_pct": 21.4,
-    "place_pct": 50.0
+    "runs": 116,
+    "wins": 21,
+    "places": 45,
+    "win_pct": 18.1,
+    "place_pct": 38.8
    },
    "jockey_at_distance": {
-    "name": "Paul O'Brien",
+    "name": "Patrick Wadge",
     "key": "staying",
-    "runs": 1572,
-    "wins": 206,
-    "places": 599,
-    "win_pct": 13.1,
-    "place_pct": 38.1
+    "runs": 857,
+    "wins": 104,
+    "places": 305,
+    "win_pct": 12.1,
+    "place_pct": 35.6
    },
    "trainer_at_course": {
     "name": "Jackie Stephen",
@@ -18214,7 +18232,7 @@
     "off_utc": "2026-12-29T12:50:00+00:00",
     "going": "heavy",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-29",
    "status": "has_history",
@@ -20290,7 +20308,7 @@
     "off_utc": "2026-12-29T12:55:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-29",
    "status": "has_history",
@@ -21465,12 +21483,12 @@
    "by_course": [],
    "by_distance": [],
    "jockey": {
-    "name": "Jack Kennedy",
-    "runs": 2485,
-    "wins": 466,
-    "places": 1192,
-    "win_pct": 18.8,
-    "place_pct": 48.0
+    "name": "Danny Gilligan",
+    "runs": 1220,
+    "wins": 133,
+    "places": 405,
+    "win_pct": 10.9,
+    "place_pct": 33.2
    },
    "trainer": {
     "name": "Gordon Elliott",
@@ -21497,31 +21515,31 @@
     "place_pct": 38.6
    },
    "jockey_trainer": {
-    "jockey": "Jack Kennedy",
+    "jockey": "Danny Gilligan",
     "trainer": "Gordon Elliott",
-    "runs": 2135,
-    "wins": 412,
-    "places": 1051,
-    "win_pct": 19.3,
-    "place_pct": 49.2
+    "runs": 571,
+    "wins": 68,
+    "places": 216,
+    "win_pct": 11.9,
+    "place_pct": 37.8
    },
    "jockey_at_course": {
-    "name": "Jack Kennedy",
+    "name": "Danny Gilligan",
     "key": "Leopardstown",
-    "runs": 160,
-    "wins": 27,
-    "places": 79,
-    "win_pct": 16.9,
-    "place_pct": 49.4
+    "runs": 68,
+    "wins": 4,
+    "places": 21,
+    "win_pct": 5.9,
+    "place_pct": 30.9
    },
    "jockey_at_distance": {
-    "name": "Jack Kennedy",
+    "name": "Danny Gilligan",
     "key": "staying",
-    "runs": 2481,
-    "wins": 466,
-    "places": 1192,
-    "win_pct": 18.8,
-    "place_pct": 48.0
+    "runs": 1122,
+    "wins": 127,
+    "places": 382,
+    "win_pct": 11.3,
+    "place_pct": 34.0
    },
    "trainer_at_course": {
     "name": "Gordon Elliott",
@@ -22321,7 +22339,7 @@
     "off_utc": "2026-12-29T13:05:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-29",
    "status": "has_history",
@@ -29327,7 +29345,7 @@
     "off_utc": "2026-12-29T13:25:00+00:00",
     "going": "heavy",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-29",
    "status": "has_history",
@@ -29493,7 +29511,7 @@
     "off_utc": "2026-12-29T13:25:00+00:00",
     "going": "heavy",
     "distance": "staying",
-    "runner_status": "reserve"
+    "runner_status": "runner"
    },
    "as_of": "2026-12-29",
    "status": "has_history",
@@ -29566,6 +29584,14 @@
      "place_pct": 25.0
     }
    ],
+   "jockey": {
+    "name": "Mr B T Stone(7)",
+    "runs": 114,
+    "wins": 10,
+    "places": 34,
+    "win_pct": 8.8,
+    "place_pct": 29.8
+   },
    "trainer": {
     "name": "Eoin Doyle",
     "runs": 789,
@@ -29597,6 +29623,15 @@
     "places": 3,
     "win_pct": 8.3,
     "place_pct": 25.0
+   },
+   "jockey_at_distance": {
+    "name": "Mr B T Stone(7)",
+    "key": "staying",
+    "runs": 113,
+    "wins": 10,
+    "places": 33,
+    "win_pct": 8.8,
+    "place_pct": 29.2
    },
    "trainer_at_course": {
     "name": "Eoin Doyle",
@@ -31897,7 +31932,7 @@
     "off_utc": "2026-12-29T13:37:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-29",
    "status": "has_history",
@@ -33290,7 +33325,7 @@
     "off_utc": "2026-12-29T13:37:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-29",
    "status": "has_history",
@@ -35736,7 +35771,7 @@
     "off_utc": "2026-12-29T13:45:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-29",
    "status": "has_history",
@@ -37074,7 +37109,7 @@
     "off_utc": "2026-12-29T13:50:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-29",
    "status": "has_history",
@@ -37845,7 +37880,7 @@
     "off_utc": "2026-12-29T14:00:00+00:00",
     "going": "heavy",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-29",
    "status": "has_history",
@@ -43634,7 +43669,7 @@
     "off_utc": "2026-12-29T14:22:00+00:00",
     "going": "good",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-29",
    "status": "has_history",
@@ -47307,12 +47342,12 @@
     }
    ],
    "jockey": {
-    "name": "Jack Kennedy",
-    "runs": 2485,
-    "wins": 466,
-    "places": 1192,
-    "win_pct": 18.8,
-    "place_pct": 48.0
+    "name": "Mark Walsh",
+    "runs": 2061,
+    "wins": 368,
+    "places": 883,
+    "win_pct": 17.9,
+    "place_pct": 42.8
    },
    "trainer": {
     "name": "Gordon Elliott",
@@ -47339,21 +47374,13 @@
     "place_pct": 33.5
    },
    "jockey_trainer": {
-    "jockey": "Jack Kennedy",
+    "jockey": "Mark Walsh",
     "trainer": "Gordon Elliott",
-    "runs": 2135,
-    "wins": 412,
-    "places": 1051,
-    "win_pct": 19.3,
-    "place_pct": 49.2
-   },
-   "jockey_here": {
-    "name": "Jack Kennedy",
-    "runs": 2,
-    "wins": 1,
-    "places": 2,
-    "win_pct": 50.0,
-    "place_pct": 100.0
+    "runs": 149,
+    "wins": 30,
+    "places": 71,
+    "win_pct": 20.1,
+    "place_pct": 47.7
    },
    "trainer_here": {
     "name": "Gordon Elliott",
@@ -47364,22 +47391,22 @@
     "place_pct": 100.0
    },
    "jockey_at_course": {
-    "name": "Jack Kennedy",
+    "name": "Mark Walsh",
     "key": "Leopardstown",
-    "runs": 160,
-    "wins": 27,
-    "places": 79,
-    "win_pct": 16.9,
-    "place_pct": 49.4
+    "runs": 164,
+    "wins": 28,
+    "places": 63,
+    "win_pct": 17.1,
+    "place_pct": 38.4
    },
    "jockey_at_distance": {
-    "name": "Jack Kennedy",
+    "name": "Mark Walsh",
     "key": "staying",
-    "runs": 2481,
-    "wins": 466,
-    "places": 1192,
-    "win_pct": 18.8,
-    "place_pct": 48.0
+    "runs": 2061,
+    "wins": 368,
+    "places": 883,
+    "win_pct": 17.9,
+    "place_pct": 42.8
    },
    "trainer_at_course": {
     "name": "Gordon Elliott",
@@ -51982,7 +52009,7 @@
     "off_utc": "2026-12-29T15:03:00+00:00",
     "going": "heavy",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-29",
    "status": "has_history",
@@ -53465,7 +53492,7 @@
     "off_utc": "2026-12-29T15:14:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-29",
    "status": "has_history",
@@ -53738,12 +53765,12 @@
     }
    ],
    "jockey": {
-    "name": "Jack Kennedy",
-    "runs": 2485,
-    "wins": 466,
-    "places": 1192,
-    "win_pct": 18.8,
-    "place_pct": 48.0
+    "name": "Danny Gilligan",
+    "runs": 1220,
+    "wins": 133,
+    "places": 405,
+    "win_pct": 10.9,
+    "place_pct": 33.2
    },
    "trainer": {
     "name": "Gordon Elliott",
@@ -53770,13 +53797,13 @@
     "place_pct": 36.6
    },
    "jockey_trainer": {
-    "jockey": "Jack Kennedy",
+    "jockey": "Danny Gilligan",
     "trainer": "Gordon Elliott",
-    "runs": 2135,
-    "wins": 412,
-    "places": 1051,
-    "win_pct": 19.3,
-    "place_pct": 49.2
+    "runs": 571,
+    "wins": 68,
+    "places": 216,
+    "win_pct": 11.9,
+    "place_pct": 37.8
    },
    "trainer_here": {
     "name": "Gordon Elliott",
@@ -53787,22 +53814,22 @@
     "place_pct": 0.0
    },
    "jockey_at_course": {
-    "name": "Jack Kennedy",
+    "name": "Danny Gilligan",
     "key": "Leopardstown",
-    "runs": 160,
-    "wins": 27,
-    "places": 79,
-    "win_pct": 16.9,
-    "place_pct": 49.4
+    "runs": 68,
+    "wins": 4,
+    "places": 21,
+    "win_pct": 5.9,
+    "place_pct": 30.9
    },
    "jockey_at_distance": {
-    "name": "Jack Kennedy",
+    "name": "Danny Gilligan",
     "key": "staying",
-    "runs": 2481,
-    "wins": 466,
-    "places": 1192,
-    "win_pct": 18.8,
-    "place_pct": 48.0
+    "runs": 1122,
+    "wins": 127,
+    "places": 382,
+    "win_pct": 11.3,
+    "place_pct": 34.0
    },
    "trainer_at_course": {
     "name": "Gordon Elliott",
@@ -57859,7 +57886,7 @@
     "off_utc": "2026-12-29T15:30:00+00:00",
     "going": "soft",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-29",
    "status": "has_history",
@@ -61373,7 +61400,7 @@
     "off_utc": "2026-12-29T15:33:00+00:00",
     "going": "heavy",
     "distance": "staying",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-29",
    "status": "has_history",
@@ -65904,7 +65931,7 @@
     "off_utc": "2026-12-29T18:00:00+00:00",
     "going": "good",
     "distance": "sprint",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2026-12-29",
    "status": "has_history",
