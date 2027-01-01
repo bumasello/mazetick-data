@@ -1,6 +1,6 @@
 {
  "schema": "horses_v5",
- "generated_at": "2027-01-01T16:00:04Z",
+ "generated_at": "2027-01-01T21:30:03Z",
  "source": "Historical race results",
  "note": "Every figure is computed using only races run STRICTLY BEFORE the race it describes — the `as_of` date on each horse. Groups with fewer than two runs are omitted rather than shown as a rate, because a 100% strike rate over one run is noise wearing the clothes of a finding. Our archive runs to 2026-12-31: a horse that ran after that date has those runs missing here, so read `career` as what we hold, not as a complete record.",
  "history_depth": {
@@ -19,7 +19,7 @@
   "still_missing": 825,
   "note": "Sire totals count the progeny we hold. Breeding is complete for races up to 2026-07-22. After that date our live source carries it for about half of runners; we recover most of the rest from the same horse's other races, but not all. Recent races are therefore under-counted in sire totals."
  },
- "collected_through": "2027-01-01T15:00:03Z",
+ "collected_through": "2027-01-01T19:00:01Z",
  "distance_bands": [
   {
    "key": "sprint",
@@ -84661,12 +84661,12 @@
     }
    ],
    "jockey": {
-    "name": "Cieren Fallon",
-    "runs": 3929,
-    "wins": 562,
-    "places": 1539,
-    "win_pct": 14.3,
-    "place_pct": 39.2
+    "name": "Edward Greatrex",
+    "runs": 1322,
+    "wins": 164,
+    "places": 465,
+    "win_pct": 12.4,
+    "place_pct": 35.2
    },
    "trainer": {
     "name": "Philip McBride",
@@ -84692,23 +84692,6 @@
     "win_pct": 11.2,
     "place_pct": 34.1
    },
-   "jockey_trainer": {
-    "jockey": "Cieren Fallon",
-    "trainer": "Philip McBride",
-    "runs": 29,
-    "wins": 5,
-    "places": 13,
-    "win_pct": 17.2,
-    "place_pct": 44.8
-   },
-   "jockey_here": {
-    "name": "Cieren Fallon",
-    "runs": 3,
-    "wins": 2,
-    "places": 3,
-    "win_pct": 66.7,
-    "place_pct": 100.0
-   },
    "trainer_here": {
     "name": "Philip McBride",
     "runs": 15,
@@ -84718,22 +84701,22 @@
     "place_pct": 73.3
    },
    "jockey_at_course": {
-    "name": "Cieren Fallon",
+    "name": "Edward Greatrex",
     "key": "Southwell (AW)",
-    "runs": 196,
-    "wins": 26,
-    "places": 74,
-    "win_pct": 13.3,
-    "place_pct": 37.8
+    "runs": 114,
+    "wins": 13,
+    "places": 38,
+    "win_pct": 11.4,
+    "place_pct": 33.3
    },
    "jockey_at_distance": {
-    "name": "Cieren Fallon",
+    "name": "Edward Greatrex",
     "key": "sprint",
-    "runs": 1157,
-    "wins": 147,
-    "places": 414,
-    "win_pct": 12.7,
-    "place_pct": 35.8
+    "runs": 408,
+    "wins": 50,
+    "places": 137,
+    "win_pct": 12.3,
+    "place_pct": 33.6
    },
    "trainer_at_course": {
     "name": "Philip McBride",
@@ -86886,7 +86869,7 @@
     "off_utc": "2027-01-01T17:30:00+00:00",
     "going": "good",
     "distance": "sprint",
-    "runner_status": "runner"
+    "runner_status": "non_runner"
    },
    "as_of": "2027-01-01",
    "status": "has_history",
